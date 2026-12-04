@@ -28,6 +28,7 @@ type Study = { ref: string; pmid?: string; doi?: string; result: string; species
 export type Active = {
   id: string; name: string; aliases: string[]; context?: string; evidence: string; effectiveDose: Dose | null;
   studies: Study[]; safety?: string; verdict: string; extrapolation?: string;
+  kind?: "aditivo"; role?: string; // additive or vehicle: no effect to prove, only legal status and limit
 };
 
 export const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
@@ -88,7 +89,7 @@ const NUT: [RegExp, Nutrient][] = [
   [/^vitamina a\b/, "vitA"], [/^vitamina d3?\b/, "vitD"], [/^vitamina e\b/, "vitE"],
   [/^(tiamina|vitamina b1)\b/, "thiamin"], [/^(riboflavina|vitamina b2)\b/, "riboflavin"], [/^gordura|^oleo vegetal/, "de"],
 ];
-const CHELATE = /quelad|quelat|organic|proteinato|glicinato/;
+const CHELATE = /quelad|quelat|organic|proteinato|glicinato|aminoacid/;
 const MINERAL = new Set<Nutrient>(["ca", "p", "mg", "k", "na", "cl", "s", "co", "cu", "i", "fe", "mn", "zn", "se"]);
 const EXCIPIENT = /qsp|veiculo|^base\b|melac|melass|dextrose|aromatizante|dioxido de silicio|soro de leite|glicerin|maltodextrina|sucralose|\bbht\b|bioadesivo|^gordura/;
 const GUARANTEE = /^(umidade|materia mineral|materia seca|total de ativos|proteina bruta|extrato etereo|fibra)/;
@@ -97,7 +98,7 @@ const FORMS = new Set(["quelados", "selenio-organico", "vitamina-e-natural", "ma
 const UNPROVABLE = /unic[oa] no mercado|mais complet[oa] do mercado|o melhor|garantid/;
 
 export function nutrientOf(name: string): { n: Nutrient; f: number | null; salt: boolean } | null {
-  const t = norm(name);
+  const t = norm(name).replace(/^complexo /, ""); // "Complexo zinco aminoácido" is zinc
   for (const [re, n, f] of SALTS) if (re.test(t)) return { n, f, salt: true };
   for (const [re, n] of NUT) if (re.test(t)) return { n, f: null, salt: CHELATE.test(t) };
   return null;
@@ -198,8 +199,10 @@ export function analyze(label: Label, ctxIn?: Ctx | null): Report {
     add("errado", `CRMV do responsável técnico: o rótulo traz "${label.rtCrmv}"; o registro do Renato é ${RT.shown}.`);
   if (blank(label.netContent)) add("falta", "Conteúdo ou peso líquido.", { refs: [`${IN22}, Art. 3, VII`] });
   if (!label.doseG) add("falta", "Modo de usar com a dose diária em gramas.", { refs: [`${IN22}, Art. 3, XI`] });
-  if (!label.items.length && label.qualitative.length)
-    add("errado", `Os ingredientes ativos aparecem sem quantidade (${label.qualitative.join(", ")}). Sem níveis de garantia não há como avaliar dose.`, { refs: [`${IN22}, Art. 3, VI`, `${IN15}, Art. 17`] });
+  const productText = [label.name, label.category, ...label.claims].join(" ");
+  const noQty = label.qualitative.filter((n) => !EXCIPIENT.test(norm(n)) && matchActive(n, productText)?.kind !== "aditivo"); // vehicles need no guarantee
+  if (!label.items.length && noQty.length)
+    add("errado", `Os ingredientes ativos aparecem sem quantidade (${noQty.join(", ")}). Sem níveis de garantia não há como avaliar dose.`, { refs: [`${IN22}, Art. 3, VI`, `${IN15}, Art. 17`] });
   add("falta", "Conferir na arte final os itens obrigatórios que a transcrição não captura: CNPJ, endereço, SAC, \"Indústria Brasileira\", lote, fabricação, validade e conservação.", { refs: [`${IN22}, Art. 3`] });
 
   for (const c of label.claims) {
@@ -209,7 +212,6 @@ export function analyze(label: Label, ctxIn?: Ctx | null): Report {
   }
 
   // ---------- ingredients
-  const productText = [label.name, label.category, ...label.claims].join(" ");
   type Row = { it: Item; qual: boolean; q: Qty | null; nut: ReturnType<typeof nutrientOf>; act: Active | null };
   const rows: Row[] = [
     ...label.items.map((it) => ({ it, qual: false })),
@@ -241,7 +243,7 @@ export function analyze(label: Label, ctxIn?: Ctx | null): Report {
     const pureElement = nut && MINERAL.has(nut.n) && nut.f == null && !nut.salt;
     if (q?.u === "g" && !GUARANTEE.test(t) && !pureElement) {
       mass += q.v;
-      if (!EXCIPIENT.test(t)) activeMass += q.v;
+      if (!EXCIPIENT.test(t) && act?.kind !== "aditivo") activeMass += q.v;
     }
     if (nut && q) {
       const v = toNutrient(nut.n, q, nut.f);
@@ -334,6 +336,15 @@ export function analyze(label: Label, ctxIn?: Ctx | null): Report {
   // ---------- evidence for actives outside the NRC
   for (const { it, q, nut, act } of rows) {
     if (!act) continue;
+    if (act.kind === "aditivo") {
+      const refs = act.studies.map(studyRef);
+      refs.forEach((r) => sources.add(r));
+      const extra = { item: it.name, note: act.safety, refs, active: act.id };
+      if (act.aliases.some((k) => hit(claimsText, norm(k))))
+        add("errado", `${it.name}: ${act.role}, não é ativo, e as alegações o citam. Aditivo ou veículo não tem efeito a alegar no rótulo.`, extra);
+      else add("correto", `${it.name}: ${act.verdict}`, extra);
+      continue;
+    }
     const d = act.effectiveDose;
     const target = d ? (d.perKgBW != null ? d.perKgBW * bw : d.perDay!) : null;
     const amount = q && d && q.u === d.unit ? q.v : null;

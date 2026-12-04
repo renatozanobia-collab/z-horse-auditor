@@ -57,7 +57,8 @@ function dose(d) {
 }
 function source(s) {
   const links = [s.pmid && `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(s.pmid)}/" target="_blank" rel="noopener">PMID ${esc(s.pmid)}</a>`,
-    s.doi && `<a href="https://doi.org/${esc(s.doi)}" target="_blank" rel="noopener">doi</a>`].filter(Boolean).join(" · ");
+    s.doi && `<a href="https://doi.org/${esc(s.doi)}" target="_blank" rel="noopener">doi</a>`,
+    s.url && `<a href="${esc(s.url)}" target="_blank" rel="noopener">documento</a>`].filter(Boolean).join(" · ");
   return `${esc(s.ref)}${links ? `<br><span class="note">${links}</span>` : ""}`;
 }
 function searchBlock(s) {
@@ -73,7 +74,7 @@ function card(a) {
     <td>${esc(s.result)}</td><td>${esc(s.access)}</td></tr>`).join("");
   const other = a.studies.some((s) => s.species);
   return `<section id="${esc(a.id)}" data-q="${esc(norm([a.name, a.claim, ...a.aliases].join(" ")))}">
-    <h2>${esc(a.name)}</h2><span class="tag">${esc(a.group)}</span> <span class="tag">evidência ${esc(a.evidence)}</span> <span class="tag">${esc(a.status)}</span>
+    <h2>${esc(a.name)}</h2><span class="tag">${esc(a.group)}</span> <span class="tag">${a.kind === "aditivo" ? `aditivo/veículo: ${esc(a.role)}` : `evidência ${esc(a.evidence)}`}</span> <span class="tag">${esc(a.status)}</span>
     <dl><dt>Alegação</dt><dd>${esc(a.claim)}</dd>
       <dt>Dose de referência</dt><dd>${esc(dose(a.effectiveDose))}${a.effectiveDose?.note ? `<div class="note">${esc(a.effectiveDose.note)}</div>` : ""}</dd>
       <dt>Extrapolação</dt><dd>${esc(a.extrapolation ?? "")}</dd>
@@ -93,7 +94,8 @@ fetch("/api/evidence").then((r) => r.json()).then(({ actives }) => {
   $("idx").innerHTML = Object.entries(groups).map(([g, as]) => `<h3>${esc(g)}</h3><ul>${as.map((a) => `<li><a href="#${esc(a.id)}">${esc(a.name)}</a></li>`).join("")}</ul>`).join("");
   $("list").innerHTML = actives.map(card).join("");
   const n = actives.reduce((t, a) => t + a.studies.length, 0);
-  $("totals").textContent = `${actives.length} ativos · ${n} estudos · ${new Set(actives.flatMap((a) => a.studies.map((s) => s.country))).size} origens`;
+  const adds = actives.filter((a) => a.kind === "aditivo").length;
+  $("totals").textContent = `${actives.length - adds} ativos · ${adds} aditivos e veículos · ${n} estudos e normas · ${new Set(actives.flatMap((a) => a.studies.map((s) => s.country))).size} origens`;
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 });
 $("q").oninput = (e) => {

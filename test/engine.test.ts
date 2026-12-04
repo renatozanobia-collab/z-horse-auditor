@@ -192,6 +192,33 @@ describe("evidence after the Vencedor dossier check (2026-12-03)", () => {
   });
 });
 
+describe("label names that had no entry (2026-12-04)", () => {
+  const NAMES = ["Ácido aspártico", "Ácido glutâmico", "Alanina", "Betaglucana", "Cistina", "Colina", "Creatina", "Cromo", "Fenilalanina",
+    "Gama-orizanol", "Histidina", "Ômega 6", "Prolina", "Serina", "Tirosina", "EPA", "Amido de milho",
+    "Levedura de cana de açúcar inativada e desidratada", "Levedura de cana de açúcar hidrolisada e desidratada", "Óleo de farelo de arroz bruto",
+    "Proteína texturizada de soja", "Acesulfame de potássio", "Aroma de feno grego", "B.H.T (Butilhidroxitolueno)", "Cloreto de colina",
+    "Creatina monohidratada", "Complexo zinco aminoácido"];
+  const base: Label = { name: "T", species: "equino", category: "equino adulto (500 kg)", doseG: 50, basis: "dose", items: [], qualitative: NAMES, claims: [] };
+  test("every one is an active or an additive, never 'sem registro'", () => {
+    const f = analyze(base).findings;
+    expect(f.filter((x) => x.text.includes("sem registro")).map((x) => x.item)).toEqual([]);
+    expect(matchActive("Betaglucana")?.id).toBe("beta-glucano");
+    expect(matchActive("EPA")?.id).toBe("omega-3");
+    expect(matchActive("Alanina")?.id).not.toBe("beta-alanina");
+    expect(nutrientOf("Complexo zinco aminoácido")).toEqual({ n: "zn", f: null, salt: true });
+    const noQty = f.find((x) => x.text.startsWith("Os ingredientes ativos aparecem sem quantidade"))!.text;
+    expect(noQty).toContain("Creatina");
+    expect(noQty).not.toContain("Amido de milho");
+    expect(noQty).not.toContain("B.H.T");
+  });
+  test("an additive is shown as such, and flagged only when the claims name it", () => {
+    const one = (claims: string[]) => analyze({ ...base, qualitative: ["Aroma de feno grego"], claims }).findings.find((x) => x.active === "aroma-feno-grego")!;
+    expect(one([])).toMatchObject({ bucket: "correto" });
+    expect(one([]).text).toContain("aditivo/veículo");
+    expect(one(["Feno grego estimula o apetite"]).bucket).toBe("errado");
+  });
+});
+
 describe("evidence review", () => {
   test("a study in another species is flagged in the reference, and findings carry the extrapolation", () => {
     const met = matchActive("DL-Metionina")!;

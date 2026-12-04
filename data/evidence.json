@@ -724,6 +724,143 @@
       }
     },
     {
+      "id": "levedura-inativada",
+      "name": "Levedura inativada e desidratada",
+      "aliases": [
+        "levedura inativada",
+        "levedura de cana de açúcar inativada",
+        "levedura de cana-de-açúcar inativada",
+        "levedura de cana",
+        "levedura seca",
+        "levedura desidratada",
+        "levedura de cerveja",
+        "dried yeast",
+        "inactivated yeast"
+      ],
+      "group": "intestinal",
+      "claim": "fonte de proteína e vitaminas do complexo B; saúde intestinal",
+      "evidence": "fraca",
+      "effectiveDose": null,
+      "noEffect": [],
+      "studies": [
+        {
+          "ref": "Winkler B, Tosi H, Webster AJF et al. Livest Sci 2011;137:168-77",
+          "doi": "10.1016/j.livsci.2010.11.004",
+          "country": "Brasil",
+          "design": "2 ensaios (digestibilidade e crescimento), levedura seca no lugar de 0, 25, 50, 75 ou 100% do farelo de soja",
+          "dose": "concentrado a 2% do PV/dia",
+          "result": "digestibilidade da matéria seca e da energia igual; ganho de peso, perímetro e altura iguais; consumo de concentrado caiu com mais levedura (dado via Perplexity)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Indah SN, Sudarman A, Amrozi et al. Biotropia 2026;34:1-12",
+          "doi": "10.11598/btb.2027.34.1.2756",
+          "country": "não informado",
+          "n": 3,
+          "design": "éguas de 2 a 3 anos, cruzado em 3 períodos: controle, levedura ou óleo de coco",
+          "dose": "levedura (S. cerevisiae, forma não informada) a 5 g/kg da dieta",
+          "result": "triglicerídeos menores; menos E. coli e bactérias láticas no ceco",
+          "access": "resumo"
+        }
+      ],
+      "safety": "-",
+      "verdict": "Levedura seca é fonte de proteína: em potros de 12 a 14 meses substituiu até 100% do farelo de soja do concentrado sem mudar o ganho de peso nem a digestibilidade da matéria seca e da energia (Brasil). Isso pede centenas de gramas por dia. Para saúde intestinal ou imunidade não há ensaio com levedura inativada em equinos; os componentes da parede (MOS, β-glucano) e os nucleotídeos têm entradas próprias.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "Potros de 12 a 14 meses (Brasil), como fonte de proteína. Nada em adulto, égua ou atleta.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 13,
+          "Europe PMC fora do MEDLINE": 0,
+          "J-STAGE": 8,
+          "Crossref": 51,
+          "Perplexity": 1
+        },
+        "terms": "inactivated yeast[tiab] OR dead yeast[tiab] OR heat-killed yeast[tiab] OR dried yeast[tiab] OR brewer's yeast[tiab] OR brewers yeast[tiab] OR sugarcane yeast[tiab] OR spent yeast[tiab] OR yeast protein[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 56,
+        "kept": "2 estudos (Brasil e 1 sem país informado). Furtado 2010 (RBZ) usa levedura viva e fica nas entradas de probiótico.",
+        "notRead": [
+          "Whitaker 1995, Rev Soc Bras Zootec 24:1008-15, levedura seca de álcool de cana em rações para equinos: citado via Perplexity, não conferido"
+        ]
+      }
+    },
+    {
+      "id": "levedura-hidrolisada",
+      "name": "Levedura hidrolisada e desidratada",
+      "aliases": [
+        "levedura hidrolisada",
+        "levedura de cana de açúcar hidrolisada",
+        "levedura de cana-de-açúcar hidrolisada",
+        "levedura de cana hidrolisada",
+        "hidrolisado de levedura",
+        "levedura autolisada",
+        "yeast hydrolysate",
+        "hydrolyzed yeast"
+      ],
+      "group": "intestinal",
+      "claim": "saúde intestinal e imunidade (MOS, β-glucano, nucleotídeos)",
+      "evidence": "fraca",
+      "effectiveDose": null,
+      "noEffect": [],
+      "studies": [
+        {
+          "ref": "Jacobs RD, Gordon ME, Cassells M. J Equine Vet Sci 2023;124:104317 (resumo de congresso)",
+          "doi": "10.1016/j.jevs.2023.104317",
+          "country": "não informado",
+          "n": 10,
+          "design": "QM idosos, cruzado com controle, desafio articular com LPS no dia 42",
+          "dose": "0,45 kg/dia de pélete com o derivado de levedura (quantidade do derivado não informada)",
+          "duration": "42 dias por período",
+          "result": "amiloide A sérica não subiu (no controle +37%, P<0,001); IL-6 e TNF-α articulares menores (P=0,02 e 0,01)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Gordon ME, Jacobs RD, Vineyard K. J Equine Vet Sci 2023;124:104319 (resumo de congresso)",
+          "doi": "10.1016/j.jevs.2023.104319",
+          "country": "não informado",
+          "n": 10,
+          "design": "QM castrados idosos, cruzado com controle",
+          "dose": "0,45 kg/dia de pélete com o derivado de levedura (quantidade do derivado não informada)",
+          "duration": "42 dias por período",
+          "result": "área da insulina após a refeição menor (P=0,02); glicose igual",
+          "access": "resumo"
+        },
+        {
+          "ref": "Wen Z, Li Z et al. Int J Mol Sci 2026;27:10.3390/ijms27167171",
+          "pmid": "42653178",
+          "doi": "10.3390/ijms27167171",
+          "country": "China",
+          "species": "asinino",
+          "design": "jumentas no fim da gestação e lactação, controle e levedura hidrolisada",
+          "dose": "0,5 g/kg da dieta",
+          "result": "mudou a composição do leite e lipídios do sangue dos filhotes",
+          "access": "resumo"
+        }
+      ],
+      "safety": "-",
+      "verdict": "Não há ensaio com levedura de cana hidrolisada em cavalos. Um derivado de levedura comercial (ActivAge®), em 10 QM idosos por 42 dias, segurou a amiloide A sérica, baixou IL-6 e TNF-α num desafio articular e baixou a insulina após a refeição (2 resumos de congresso, dose do derivado não informada). Em jumentas, 0,5 g/kg da dieta mudou o leite (China; outra espécie). Os componentes têm entradas próprias: MOS, β-glucano e nucleotídeos.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "Cavalos idosos, com um produto de composição não informada. O resultado em jumentas não serve de dose para éguas.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 66,
+          "Europe PMC fora do MEDLINE": 2,
+          "J-STAGE": 20,
+          "Crossref": 34,
+          "Perplexity": 1
+        },
+        "terms": "hydrolyzed yeast[tiab] OR hydrolysed yeast[tiab] OR yeast hydrolysate[tiab] OR yeast extract[tiab] OR autolyzed yeast[tiab] OR autolysed yeast[tiab] OR yeast cell wall[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 110,
+        "kept": "3 estudos (2 resumos sem país informado e 1 em jumentas na China)",
+        "notRead": [
+          "Resumo de 2025 sobre fração rica em manana e microbioma equino: não lido (ver MOS)"
+        ]
+      }
+    },
+    {
       "id": "saccharomyces-boulardii",
       "name": "Saccharomyces boulardii",
       "aliases": [
@@ -802,7 +939,8 @@
         "β-glucan",
         "beta-glucan",
         "beta-1,3",
-        "immunowall"
+        "immunowall",
+        "betaglucan"
       ],
       "group": "imunidade",
       "claim": "imunidade inata; mucosa gástrica",
@@ -889,7 +1027,8 @@
         "β-glucan",
         "beta-glucan",
         "beta-1,3",
-        "immunowall"
+        "immunowall",
+        "betaglucan"
       ],
       "context": "\\b(gesta|egua|matriz|lactacao)",
       "group": "imunidade",
@@ -1531,7 +1670,9 @@
         "magnésio quelatado",
         "magnesio quelatado",
         "magnésio aspartato",
-        "magnesio aspartato"
+        "magnesio aspartato",
+        "aspartato de magnésio",
+        "aspartato de magnesio"
       ],
       "group": "calmante",
       "claim": "reduzir reatividade e comportamento de estresse",
@@ -2861,6 +3002,41 @@
       }
     },
     {
+      "id": "colina",
+      "name": "Colina",
+      "aliases": [
+        "colina",
+        "choline",
+        "cloreto de colina",
+        "bitartarato de colina",
+        "citrato de colina"
+      ],
+      "group": "hepático",
+      "claim": "função do fígado e metabolismo de gordura",
+      "evidence": "nenhuma",
+      "effectiveDose": null,
+      "noEffect": [],
+      "studies": [],
+      "safety": "-",
+      "verdict": "Nenhum ensaio oral de colina em equinos foi achado em PubMed, Europe PMC, J-STAGE, Crossref ou via Perplexity. A alegação vem de outras espécies (aves, suínos, ruminantes). O cavalo sintetiza colina no fígado.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "Sem estudo em equinos: nada a extrapolar.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 447,
+          "Europe PMC fora do MEDLINE": 12,
+          "J-STAGE": 8,
+          "Crossref": 1,
+          "Perplexity": 1
+        },
+        "terms": "choline[tiab] OR phosphatidylcholine[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 463,
+        "kept": "nenhum ensaio. Um estudo de 2026 achou um transportador de colina reduzido no intestino com colite (PMID 42034131): hipótese, sem suplementação"
+      }
+    },
+    {
       "id": "astaxantina",
       "name": "Astaxantina",
       "aliases": [
@@ -3681,7 +3857,9 @@
         "omega-3",
         "omega 3",
         "epa/dha",
-        "óleo de peixe"
+        "óleo de peixe",
+        "epa",
+        "eicosapentaenoico"
       ],
       "group": "articular",
       "claim": "anti-inflamatório articular",
@@ -3960,7 +4138,9 @@
         "omega 3",
         "epa/dha",
         "óleo de peixe",
-        "dha"
+        "dha",
+        "epa",
+        "eicosapentaenoico"
       ],
       "context": "\\b(respir|vias aereas|pulm|tosse|asma|orva|bronq)",
       "group": "respiratório",
@@ -4056,7 +4236,9 @@
         "óleo de linhaça",
         "oleo de linhaca",
         "linhaça",
-        "linhaca"
+        "linhaca",
+        "epa",
+        "eicosapentaenoico"
       ],
       "context": "\\b(pele\\b|pelagem|derm|prurid|coceira|culicoides|alerg|crina)",
       "group": "pele",
@@ -4166,7 +4348,9 @@
         "omega 3",
         "epa/dha",
         "óleo de peixe",
-        "dha"
+        "dha",
+        "epa",
+        "eicosapentaenoico"
       ],
       "context": "\\b(gesta|egua|matriz|lactacao)",
       "group": "reprodução",
@@ -4396,6 +4580,105 @@
       }
     },
     {
+      "id": "omega-6",
+      "name": "Ômega-6 (ácido linoleico, GLA)",
+      "aliases": [
+        "ômega 6",
+        "omega 6",
+        "ômega-6",
+        "omega-6",
+        "ácido linoleico",
+        "acido linoleico",
+        "linoleico",
+        "ácido gama-linolênico",
+        "acido gama-linolenico",
+        "óleo de prímula",
+        "oleo de primula",
+        "óleo de borragem",
+        "oleo de borragem"
+      ],
+      "group": "pele",
+      "claim": "pele e pelagem; anti-inflamatório (GLA)",
+      "evidence": "fraca",
+      "effectiveDose": null,
+      "noEffect": [
+        "Craig 1997: óleo de prímula + óleo de peixe por 24 semanas sem diferença no prurido sazonal.",
+        "Reilly 1998: mistura com óleo de prímula sem diferença no crescimento do casco.",
+        "Frank 2005: 240 mL/dia de óleo de milho não preveniu úlcera não glandular."
+      ],
+      "studies": [
+        {
+          "ref": "Craig JM, Lloyd DH et al. Vet Dermatol 1997;8:177-182",
+          "pmid": "34644846",
+          "doi": "10.1046/j.1365-3164.1997.d01-11.x",
+          "country": "Reino Unido",
+          "n": 33,
+          "design": "duplo-cego, placebo de óleo de coco hidrogenado",
+          "dose": "mistura: óleo de prímula + óleo de peixe em cápsulas",
+          "duration": "24 semanas",
+          "result": "prurido igual ao placebo; DGLA e ALA do plasma subiram",
+          "access": "resumo"
+        },
+        {
+          "ref": "Reilly JD, Hopegood L et al. Equine Vet J Suppl 1998;(26):58-65",
+          "pmid": "9932095",
+          "doi": "10.1111/j.2042-3306.1998.tb05123.x",
+          "country": "Reino Unido",
+          "n": 12,
+          "design": "controlado e cego",
+          "dose": "mistura com óleo de prímula, 30 mL/dia",
+          "result": "crescimento do casco sem diferença entre grupos; mudou só lipídios do perióplo",
+          "access": "resumo"
+        },
+        {
+          "ref": "Cargile JL, Burrow JA et al. J Vet Intern Med 2004;18:545-9",
+          "pmid": "15320596",
+          "doi": "10.1892/0891-6640(2004)18<545:eodcos>2.0.co;2",
+          "country": "EUA",
+          "n": 4,
+          "design": "pôneis com cânula gástrica, antes e depois",
+          "dose": "45 mL/dia de óleo de milho (~60% linoleico)",
+          "duration": "5 semanas",
+          "result": "menos ácido e mais PGE2 e sódio no suco gástrico (significativo)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Frank N, Andrews FM et al. Am J Vet Res 2005;66:2006-11",
+          "pmid": "16334963",
+          "doi": "10.2460/ajvr.2005.66.2006",
+          "country": "EUA",
+          "n": 8,
+          "design": "éguas, quadrado latino 4×4 em modelo de indução de úlcera",
+          "dose": "240 mL/dia de óleo de milho (ou de arroz)",
+          "duration": "6 semanas por período",
+          "result": "nenhum óleo preveniu úlcera não glandular",
+          "access": "resumo"
+        }
+      ],
+      "safety": "-",
+      "verdict": "Não há ensaio de ômega-6 isolado para pele em cavalos. As misturas com óleo de prímula (GLA) não melhoraram prurido nem casco (Reino Unido). Óleo de milho, rico em linoleico: 45 mL/dia baixou a acidez e subiu a PGE2 do estômago em 4 pôneis (EUA), mas 240 mL/dia não preveniu úlcera não glandular em 8 éguas. Forragem e grãos já trazem ácido linoleico.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "Adultos com prurido sazonal (Reino Unido), pôneis com cânula gástrica e éguas em modelo de úlcera (EUA). Nada em potro.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 185,
+          "Europe PMC fora do MEDLINE": 29,
+          "J-STAGE": 17,
+          "Crossref": 6,
+          "Perplexity": 1
+        },
+        "terms": "omega-6[tiab] OR n-6 fatty[tiab] OR linoleic acid[tiab] OR gamma-linolenic[tiab] OR evening primrose[tiab] OR borage oil[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 228,
+        "kept": "4 estudos (Reino Unido, EUA); 2 são misturas. CLA (PMID 22829604, 29385470, 33539534) é outro ingrediente e ficou fora.",
+        "notRead": [
+          "Mikešová 2014, Czech J Anim Sci (doi 10.17221/7712-cjas), óleo de prímula em PSI em treino máximo: sem resumo acessível",
+          "2 resumos JEVS 2023 sobre GLA (titulação de dose e DGLA nas hemácias): não lidos"
+        ]
+      }
+    },
+    {
       "id": "biotina",
       "name": "Biotina",
       "aliases": [
@@ -4594,6 +4877,289 @@
         "kept": "2 ensaios (já na base); demais registros medem carnosina sem suplementar",
         "notRead": [
           "J-STAGE 10.51029/jtnrs.32.0_49 (2015), revisão japonesa sobre carnosina em PSI, sem resumo"
+        ]
+      }
+    },
+    {
+      "id": "creatina",
+      "name": "Creatina",
+      "aliases": [
+        "creatina",
+        "creatine",
+        "creatina monohidratada",
+        "creatina mono-hidratada",
+        "creatina monoidratada",
+        "monoidrato de creatina"
+      ],
+      "group": "desempenho",
+      "claim": "força e energia muscular (fosfocreatina)",
+      "evidence": "contrária",
+      "effectiveDose": null,
+      "noEffect": [
+        "Schuback 2000: 50 g/dia por 6,5 dias não subiu a creatina do músculo.",
+        "D'Angelis 2005: 75 g/dia por 90 dias não mudou as fibras do glúteo.",
+        "Teixeira 2016: 28 g/100 kg PV por 45 dias sem ganho de desempenho em tambor."
+      ],
+      "studies": [
+        {
+          "ref": "Schuback K, Essén-Gustavsson B et al. Equine Vet J 2000;32:533-40",
+          "pmid": "11093628",
+          "doi": "10.2746/042516400777584578",
+          "country": "Suécia",
+          "n": 6,
+          "design": "Standardbred, cruzado com placebo, teste máximo em esteira",
+          "dose": "50 g/dia (25 g 2×/dia)",
+          "duration": "6,5 dias",
+          "result": "creatina do plasma e do músculo não subiu; ATP, fosfocreatina e lactato iguais ao placebo",
+          "access": "resumo"
+        },
+        {
+          "ref": "D'Angelis FH, Ferraz GC et al. J Anim Sci 2005;83:579-85",
+          "pmid": "15705754",
+          "doi": "10.2527/2005.833579x",
+          "country": "Brasil",
+          "n": 12,
+          "design": "Árabes em treino aeróbico, com e sem creatina",
+          "dose": "75 g/dia",
+          "duration": "90 dias",
+          "result": "o treino mudou as fibras do glúteo médio; a creatina não acrescentou nada",
+          "access": "resumo"
+        },
+        {
+          "ref": "Ferraz GC, Teixeira-Neto AR, D'Angelis FHF et al. Ciênc Rural 2006;36:514-9",
+          "doi": "10.1590/s0103-84782006000200023",
+          "country": "Brasil",
+          "n": 12,
+          "design": "mesmos Árabes em treino aeróbico, com e sem creatina",
+          "dose": "75 g/dia de creatina mono-hidratada",
+          "duration": "90 dias",
+          "result": "V4 (velocidade com lactato de 4 mmol/L) maior com 60 dias ou mais de creatina (P<0,05); hemograma igual",
+          "access": "resumo"
+        },
+        {
+          "ref": "Fagundes AC, Almeida FQ, Godoi FN et al. Rev Bras Zootec 2011;40:1933-40",
+          "doi": "10.1590/s1516-35982011000900013",
+          "country": "Brasil",
+          "n": 20,
+          "design": "cavalos de CCE em treino, creatina e maltodextrina",
+          "dose": "20 ou 40 g/dia",
+          "duration": "56 dias",
+          "result": "20 g/dia baixou o lactato no exercício (dado via Perplexity)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Teixeira FA, Araújo AL et al. J Anim Physiol Anim Nutr (Berl) 2016;100:513-9",
+          "pmid": "26613801",
+          "doi": "10.1111/jpn.12411",
+          "country": "Brasil",
+          "n": 10,
+          "design": "QM de tambor, antes e depois, sem controle",
+          "dose": "28 g/100 kg PV/dia",
+          "duration": "45 dias",
+          "result": "tempo, frequência cardíaca e lactato iguais antes e depois: sem ganho de desempenho",
+          "access": "resumo"
+        },
+        {
+          "ref": "Peterson R, Dietrich J. BMC Vet Res 2026;22:10.1186/s12917-026-05493-w",
+          "pmid": "42010598",
+          "doi": "10.1186/s12917-026-05493-w",
+          "country": "EUA",
+          "n": 6,
+          "design": "mistura: eletrólitos + glicerol + creatina, cruzado com água",
+          "dose": "mistura (dose de creatina não isolável)",
+          "duration": "1 dia por condição",
+          "result": "volume plasmático e peso mantidos melhor na reidratação (p=0,033 e 0,004); o efeito não é da creatina sozinha",
+          "access": "resumo"
+        }
+      ],
+      "safety": "Sem efeito adverso relatado com até 75 g/dia por 90 dias.",
+      "verdict": "Em cavalos a creatina oral quase não chega ao músculo: 50 g/dia não subiu a creatina do plasma nem do músculo (Suécia), e 75 g/dia por 90 dias não mudou as fibras do glúteo (Brasil). Os sinais a favor são indiretos: V4 maior após 60 dias com 75 g/dia (Ferraz 2006) e lactato menor com 20 g/dia em cavalos de CCE (Fagundes 2011, dado via Perplexity). Em tambor, 28 g/100 kg PV por 45 dias não melhorou tempo, frequência cardíaca nem lactato. Doses de poucos gramas não têm base.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "Adultos em treino: Standardbred (Suécia), Árabes (Brasil), QM de tambor (Brasil), cavalos de CCE (Brasil). Nada em potro, égua ou garanhão.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 492,
+          "Europe PMC fora do MEDLINE": 67,
+          "J-STAGE": 14,
+          "Crossref": 22,
+          "Perplexity": 1
+        },
+        "terms": "creatine[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 551,
+        "kept": "6 estudos (Suécia, Brasil, EUA); 1 é mistura",
+        "notRead": [
+          "Liu 2022 (China), ácido guanidinoacético 50 mg/kg PV, precursor da creatina: visto só via Perplexity, não conferido",
+          "Estudo de 2007 do grupo de D'Angelis (JEVS) sobre creatina e o músculo longuíssimo: citado via Perplexity, não localizado"
+        ]
+      }
+    },
+    {
+      "id": "gama-orizanol",
+      "name": "Gama-orizanol",
+      "aliases": [
+        "gama-orizanol",
+        "gama orizanol",
+        "gamma oryzanol",
+        "gamma-oryzanol",
+        "γ-orizanol",
+        "orizanol",
+        "oryzanol"
+      ],
+      "group": "desempenho",
+      "claim": "massa muscular e recuperação",
+      "evidence": "fraca",
+      "effectiveDose": {
+        "perDay": 3,
+        "unit": "g",
+        "duration": "16 semanas",
+        "note": "Ostaszewski 2012: 3 g/dia em PSI de corrida; mediu só CK e lactato, não massa muscular nem tempo."
+      },
+      "noEffect": [],
+      "studies": [
+        {
+          "ref": "Ostaszewski P, Kowalska A, Szarska E et al. J Equine Vet Sci 2012;32:542-51",
+          "doi": "10.1016/j.jevs.2012.01.002",
+          "country": "Polônia",
+          "design": "PSI de corrida: placebo, γ-orizanol, HMB ou os dois; 32 semanas, suplemento nas 16 primeiras",
+          "dose": "γ-orizanol 3 g/dia (HMB 15 g/dia nos outros grupos)",
+          "duration": "16 semanas",
+          "result": "CK após o exercício subiu menos que no placebo (P<0,05) e lactato logo após o exercício menor, no treino e na temporada",
+          "access": "resumo"
+        },
+        {
+          "ref": "Oliveira KM, Bannwart-Castro CF, Souza AF et al. Rev Educ Contin Med Vet Zootec CRMV-SP 2019;17:40-6",
+          "doi": "10.36440/recmvz.v17i2.37920",
+          "country": "Brasil",
+          "design": "mistura: γ-orizanol + L-carnitina (Energy Horse®), QM de tambor, tratados e não tratados",
+          "dose": "200 mL/dia do produto (dose de orizanol não informada)",
+          "duration": "60 dias",
+          "result": "peso corporal e tempo de prova melhores que nos não tratados; o efeito não é do orizanol sozinho",
+          "access": "resumo"
+        }
+      ],
+      "safety": "MAPA: gama-orizanol consta no Anexo I, item 315, aprovado para uso em equídeos (lista de 19/11/2026).",
+      "verdict": "Um ensaio com placebo (Polônia): 3 g/dia por 16 semanas em PSI de corrida segurou a subida da CK após o exercício e baixou o lactato logo após, no treino e na temporada. Não mediu massa muscular nem tempo de prova. O estudo brasileiro em QM de tambor usou mistura com L-carnitina (Energy Horse®, 200 mL/dia) e não isola o orizanol.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "PSI de corrida em treino (Polônia). Nada em potro, égua ou garanhão; nada sobre ganho de massa muscular.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 65,
+          "Europe PMC fora do MEDLINE": 18,
+          "J-STAGE": 4,
+          "Crossref": 5,
+          "Perplexity": 1
+        },
+        "terms": "oryzanol[tiab] OR gamma-oryzanol[tiab] OR ferulic acid[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 88,
+        "kept": "2 estudos (Polônia, Brasil); 1 é mistura. Estudos de células satélite (PMID 30513813, 27482297) são in vitro e ficaram fora.",
+        "notRead": [
+          "Tese USP 2008 (doi 10.11606/d.10.2008.tde-23012009-155240), óleo de arroz rico em γ-orizanol para garanhões: sem resumo acessível",
+          "Capítulo de anais de 2010 (Wageningen), cavalos de enduro com 2 g/500 kg/dia, testosterona dentro dos limites da FEI: visto só via Perplexity, não conferido"
+        ]
+      }
+    },
+    {
+      "id": "oleo-farelo-arroz",
+      "name": "Óleo de farelo de arroz",
+      "aliases": [
+        "óleo de farelo de arroz",
+        "oleo de farelo de arroz",
+        "óleo de arroz",
+        "oleo de arroz",
+        "farelo de arroz",
+        "rice bran"
+      ],
+      "group": "desempenho",
+      "claim": "energia e condição corporal; proteção gástrica e muscular",
+      "evidence": "fraca",
+      "effectiveDose": null,
+      "noEffect": [
+        "Frank 2005 (AJVR): 240 mL/dia de óleo bruto ou refinado não preveniu úlcera não glandular.",
+        "Mowry 2022: óleo bruto em 25% das calorias do concentrado por 60 dias não baixou a CK após o exercício."
+      ],
+      "studies": [
+        {
+          "ref": "Frank N, Andrews FM et al. J Anim Sci 2005;83:2509-18",
+          "pmid": "16230647",
+          "doi": "10.2527/2005.83112509x",
+          "country": "EUA",
+          "n": 8,
+          "design": "éguas, quadrado latino 4×4: água, óleo de milho, óleo de arroz refinado ou bruto",
+          "dose": "óleo na dieta (quantidade não lida no resumo)",
+          "duration": "5 semanas por período",
+          "result": "óleo bruto baixou os triglicerídeos (−14,2 contra −5,3 mg/dL com água, P<0,05); glicose e sensibilidade à insulina iguais",
+          "access": "resumo"
+        },
+        {
+          "ref": "Frank N, Andrews FM et al. Am J Vet Res 2005;66:2006-11",
+          "pmid": "16334963",
+          "doi": "10.2460/ajvr.2005.66.2006",
+          "country": "EUA",
+          "n": 8,
+          "design": "éguas, quadrado latino 4×4 em modelo de indução de úlcera",
+          "dose": "240 mL/dia de óleo de milho, de arroz refinado ou bruto",
+          "duration": "6 semanas por período",
+          "result": "nenhum óleo preveniu úlcera não glandular",
+          "access": "resumo"
+        },
+        {
+          "ref": "Mowry KC, Thomson-Parker TL et al. Animals (Basel) 2022;12:10.3390/ani12213006",
+          "pmid": "36359130",
+          "doi": "10.3390/ani12213006",
+          "country": "EUA",
+          "n": 12,
+          "design": "cavalos jovens em treino leve: controle, óleo de linhaça ou óleo bruto de arroz",
+          "dose": "óleo em 25% das calorias do concentrado",
+          "duration": "60 dias",
+          "result": "IL-1β subiu só no controle; CK após o exercício não baixou com óleo de arroz (baixou com linhaça)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Filipiak W, Cieślak A, Gogulski M et al. Ann Anim Sci 2023;23:173-83",
+          "doi": "10.2478/aoas-2022-0051",
+          "country": "Polônia",
+          "n": 6,
+          "design": "farelo de arroz integral (não o óleo), idosos, feno e depois feno + farelo",
+          "dose": "0,5 kg/dia de farelo integral",
+          "duration": "4 meses",
+          "result": "escore de condição +1,17 ponto (escala de 9); mais bactérias e metanogênicas nas fezes",
+          "access": "resumo"
+        },
+        {
+          "ref": "Zeyner A, Hoffmeister C et al. Equine Vet J Suppl 2006;(36):643-7",
+          "pmid": "17402498",
+          "doi": "10.1111/j.2042-3306.2006.tb05619.x",
+          "country": "Alemanha",
+          "design": "QM, concentrados ricos em gordura e pobres em amido, um deles com farelo de arroz",
+          "dose": "concentrado com farelo de arroz",
+          "result": "farelo de arroz, polpa de beterraba, farelo de grama e óleo de soja deram baixa resposta de glicose e insulina",
+          "access": "resumo"
+        }
+      ],
+      "safety": "-",
+      "verdict": "É óleo: fonte de energia (cerca de 9 kcal/g), e ganhar condição pede centenas de mL por dia. Em 8 éguas, o óleo bruto baixou os triglicerídeos do sangue mais que água, sem mudar a glicose, e 240 mL/dia não preveniu úlcera não glandular (EUA). Em cavalos jovens, impediu a subida de IL-1β no treino mas não baixou a CK (Mowry 2022). Farelo de arroz integral, 0,5 kg/dia por 4 meses, subiu 1,17 ponto de condição em 6 idosos, sem grupo controle paralelo (Polônia). Doses de suplemento, de poucos mL, não têm efeito demonstrado.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "Éguas adultas (EUA), cavalos jovens em treino leve (EUA), idosos (Polônia), QM (Alemanha). Nada em potro, égua gestante ou garanhão.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 15,
+          "Europe PMC fora do MEDLINE": 12,
+          "J-STAGE": 2,
+          "Crossref": 4,
+          "Perplexity": 1
+        },
+        "terms": "rice bran[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 28,
+        "kept": "5 estudos (EUA, Polônia, Alemanha); 1 com farelo integral",
+        "notRead": [
+          "Mowry 2022, resumo ASAS (doi 10.1093/jas/skac028.025): mesmo ensaio do artigo",
+          "Tese USP 2008 (doi 10.11606/d.10.2008.tde-23012009-155240), óleo de arroz para garanhões: sem resumo acessível"
         ]
       }
     },
@@ -5592,6 +6158,396 @@
       }
     },
     {
+      "id": "acido-aspartico",
+      "name": "Ácido aspártico",
+      "aliases": [
+        "ácido aspártico",
+        "acido aspartico",
+        "aspartato",
+        "aspartic acid"
+      ],
+      "group": "desempenho",
+      "claim": "aminoácido: músculo e recuperação",
+      "evidence": "nenhuma",
+      "effectiveDose": null,
+      "noEffect": [],
+      "studies": [],
+      "safety": "-",
+      "verdict": "Nenhum ensaio de ácido aspártico ou aspartato isolado em equinos. O aspartato de magnésio foi testado em síndrome metabólica como fonte de magnésio. Não é aminoácido essencial: o cavalo o produz.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "Sem ensaio do aminoácido isolado em equinos: nada a extrapolar.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 92,
+          "Europe PMC fora do MEDLINE": 69,
+          "J-STAGE": 15,
+          "Crossref": 23,
+          "Perplexity": 1
+        },
+        "terms": "aspartic acid[tiab] OR aspartate[tiab] OR asparagine[tiab]) AND (supplement*[tiab] OR dietary[tiab] OR oral*[tiab] OR fed[tiab] OR feeding[tiab] OR diet[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 189,
+        "kept": "nenhum ensaio do aminoácido isolado; os registros tratam de exercício, de aspartato aminotransferase ou de infusão venosa (2001, fora: via não oral)",
+        "notRead": [
+          "Winter 2016, Pferdeheilkunde (doi 10.21836/pem20160410), aspartato-cloridrato de magnésio em síndrome metabólica: sem resumo acessível; o efeito seria do magnésio"
+        ]
+      }
+    },
+    {
+      "id": "acido-glutamico",
+      "name": "Ácido glutâmico",
+      "aliases": [
+        "ácido glutâmico",
+        "acido glutamico",
+        "glutamato",
+        "glutamic acid"
+      ],
+      "group": "desempenho",
+      "claim": "aminoácido: músculo e recuperação",
+      "evidence": "nenhuma",
+      "effectiveDose": null,
+      "noEffect": [],
+      "studies": [],
+      "safety": "-",
+      "verdict": "Nenhum ensaio de glutamato isolado com desfecho em equinos. Nos estudos de cinética de aminoácidos, 55 mg/kg PV/dia de glutamato serviu de controle isonitrogenado (EUA). A glutamina tem entrada própria. Não é essencial.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "Sem ensaio do aminoácido isolado em equinos: nada a extrapolar.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 50,
+          "Europe PMC fora do MEDLINE": 27,
+          "J-STAGE": 27,
+          "Crossref": 16,
+          "Perplexity": 1
+        },
+        "terms": "glutamic acid[tiab] OR glutamate[tiab] OR monosodium glutamate[tiab]) AND (supplement*[tiab] OR dietary[tiab] OR oral*[tiab] OR fed[tiab] OR feeding[tiab] OR diet[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 118,
+        "kept": "nenhum ensaio; o glutamato aparece só como controle (Urschel 2012, PMID 22259192; Mastellar 2016, PMID 26639820) e junto com glutamina (entrada glutamina)"
+      }
+    },
+    {
+      "id": "alanina",
+      "name": "Alanina",
+      "aliases": [
+        "alanina",
+        "alanine"
+      ],
+      "group": "desempenho",
+      "claim": "aminoácido: músculo e recuperação",
+      "evidence": "nenhuma",
+      "effectiveDose": null,
+      "noEffect": [],
+      "studies": [
+        {
+          "ref": "van den Hoven R, Bauer A et al. J Anim Physiol Anim Nutr (Berl) 2010;94:455-64",
+          "pmid": "19663973",
+          "doi": "10.1111/j.1439-0396.2009.00929.x",
+          "country": "Áustria",
+          "n": 9,
+          "design": "mistura de proteína e aminoácidos após o exercício, 2 períodos de 3 semanas",
+          "dose": "mistura (dose de alanina não informada)",
+          "duration": "3 semanas",
+          "result": "alanina, isoleucina, metionina e tirosina do músculo maiores 4 h após o exercício",
+          "access": "resumo"
+        }
+      ],
+      "safety": "-",
+      "verdict": "Nenhum ensaio de alanina isolada em equinos. Uma mistura de proteína e aminoácidos dada após o exercício subiu a alanina do músculo (9 cavalos, Áustria). Não é essencial. A β-alanina é outro composto, com entrada própria.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "Sem ensaio do aminoácido isolado em equinos: nada a extrapolar.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 63,
+          "Europe PMC fora do MEDLINE": 31,
+          "J-STAGE": 16,
+          "Crossref": 2,
+          "Perplexity": 1
+        },
+        "terms": "alanine[tiab] NOT beta-alanine[tiab]) AND (supplement*[tiab] OR dietary[tiab] OR oral*[tiab] OR fed[tiab] OR feeding[tiab] OR diet[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 107,
+        "kept": "1 estudo com mistura (Áustria); o colágeno hidrolisado sobe a alanina do plasma (PMC12609581, entrada colágeno)"
+      }
+    },
+    {
+      "id": "cistina",
+      "name": "Cistina",
+      "aliases": [
+        "cistina",
+        "l-cistina",
+        "cystine"
+      ],
+      "group": "desempenho",
+      "claim": "aminoácido sulfurado: casco, pelo e antioxidante",
+      "evidence": "nenhuma",
+      "effectiveDose": null,
+      "noEffect": [],
+      "studies": [
+        {
+          "ref": "Garrett BJ, Holtan DW et al. Am J Vet Res 1984;45:459-64",
+          "pmid": "6711974",
+          "doi": "",
+          "country": "não informado",
+          "design": "mistura em pôneis com Senecio jacobaea a 10% da dieta",
+          "dose": "cisteína 1% da dieta + BHA 0,75% + B12 + ácido fólico",
+          "result": "sobrevida, lesão do fígado, depuração de BSP e GGT iguais: sem proteção",
+          "access": "resumo"
+        }
+      ],
+      "safety": "-",
+      "verdict": "Nenhum ensaio de cistina em equinos. Cisteína a 1% da dieta, junto com BHA, vitamina B12 e ácido fólico, não protegeu pôneis da intoxicação por Senecio (1984). A N-acetilcisteína e a metionina têm entradas próprias.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "Sem ensaio do aminoácido isolado em equinos: nada a extrapolar.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 41,
+          "Europe PMC fora do MEDLINE": 29,
+          "J-STAGE": 29,
+          "Crossref": 3,
+          "Perplexity": 1
+        },
+        "terms": "cystine[tiab] OR cysteine[tiab]) AND (supplement*[tiab] OR dietary[tiab] OR oral*[tiab] OR fed[tiab] OR feeding[tiab] OR diet[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 97,
+        "kept": "1 estudo com mistura de cisteína (1984)"
+      }
+    },
+    {
+      "id": "fenilalanina",
+      "name": "Fenilalanina",
+      "aliases": [
+        "fenilalanina",
+        "phenylalanine"
+      ],
+      "group": "desempenho",
+      "claim": "aminoácido: músculo e recuperação",
+      "evidence": "nenhuma",
+      "effectiveDose": null,
+      "noEffect": [],
+      "studies": [
+        {
+          "ref": "Urschel KL, Geor RJ et al. J Nutr 2012;142:461-9",
+          "pmid": "22259192",
+          "doi": "10.3945/jn.111.149906",
+          "country": "EUA",
+          "n": 28,
+          "design": "Árabes castrados, controle ou + glutamato, leucina, lisina ou fenilalanina (equimolares), infusão de isótopo",
+          "dose": "+ fenilalanina 62 mg/kg PV/dia (glutamato 55 mg/kg PV/dia)",
+          "result": "fenilalanina do plasma +36%, fluxo +20% e oxidação +110% (P<0,05); síntese e quebra de proteína iguais",
+          "access": "resumo"
+        }
+      ],
+      "safety": "-",
+      "verdict": "Nenhum ensaio com desfecho de saúde ou desempenho. Em Árabes castrados, 62 mg/kg PV/dia de fenilalanina subiu a fenilalanina do plasma em 36% e a oxidação em 110%, sem mudar a síntese nem a quebra de proteína (EUA): o excesso foi queimado.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "Sem ensaio do aminoácido isolado em equinos: nada a extrapolar.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 34,
+          "Europe PMC fora do MEDLINE": 10,
+          "J-STAGE": 11,
+          "Crossref": 4,
+          "Perplexity": 1
+        },
+        "terms": "phenylalanine[tiab]) AND (supplement*[tiab] OR dietary[tiab] OR oral*[tiab] OR fed[tiab] OR feeding[tiab] OR diet[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 58,
+        "kept": "1 estudo de cinética (EUA); os outros usam fenilalanina como marcador"
+      }
+    },
+    {
+      "id": "histidina",
+      "name": "Histidina",
+      "aliases": [
+        "histidina",
+        "histidine"
+      ],
+      "group": "desempenho",
+      "claim": "aminoácido: músculo (carnosina) e recuperação",
+      "evidence": "nenhuma",
+      "effectiveDose": null,
+      "noEffect": [],
+      "studies": [
+        {
+          "ref": "Dunnett M, Harris RC. Equine Vet J Suppl 1999;(30):499-504",
+          "pmid": "10659307",
+          "doi": "10.1111/j.2042-3306.1999.tb05273.x",
+          "country": "Reino Unido",
+          "n": 6,
+          "design": "mistura: β-alanina + histidina, PSI",
+          "dose": "β-alanina 100 mg/kg + histidina 12,5 mg/kg, 3×/dia",
+          "duration": "30 dias",
+          "result": "carnosina das fibras IIB subiu em 5 de 6 cavalos",
+          "access": "resumo"
+        }
+      ],
+      "safety": "-",
+      "verdict": "Nenhum ensaio de histidina isolada em equinos. Junto com β-alanina (histidina 12,5 mg/kg 3×/dia), a carnosina do músculo subiu em 5 de 6 PSI (Reino Unido); o efeito é atribuído à β-alanina, que tem entrada própria.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "Sem ensaio do aminoácido isolado em equinos: nada a extrapolar.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 36,
+          "Europe PMC fora do MEDLINE": 20,
+          "J-STAGE": 28,
+          "Crossref": 4,
+          "Perplexity": 1
+        },
+        "terms": "histidine[tiab] OR carnosine[tiab]) AND (supplement*[tiab] OR dietary[tiab] OR oral*[tiab] OR fed[tiab] OR feeding[tiab] OR diet[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 79,
+        "kept": "1 estudo com mistura (Reino Unido, já na entrada β-alanina)"
+      }
+    },
+    {
+      "id": "prolina",
+      "name": "Prolina",
+      "aliases": [
+        "prolina",
+        "proline"
+      ],
+      "group": "desempenho",
+      "claim": "aminoácido: crescimento, colágeno e articulação",
+      "evidence": "fraca",
+      "effectiveDose": {
+        "perKgBW": 0.04,
+        "unit": "g",
+        "duration": "60 dias",
+        "note": "Meng 2025: 40 mg/kg PV/dia em potros desmamados de ~5 meses; 20 e 60 mg/kg também testados. Em adulto não há ensaio."
+      },
+      "noEffect": [],
+      "studies": [
+        {
+          "ref": "Meng C, Wang J et al. Microorganisms 2025;13:10.3390/microorganisms13112598",
+          "pmid": "41304282",
+          "doi": "10.3390/microorganisms13112598",
+          "country": "China",
+          "n": 28,
+          "design": "potros desmamados, controle e 3 doses, aleatorizado",
+          "dose": "20, 40 ou 60 mg/kg PV/dia",
+          "duration": "60 dias",
+          "result": "peso maior conforme a dose (p=0,002); antioxidantes e imunidade melhores; prolina e arginina do plasma menores nas doses média e alta",
+          "access": "resumo"
+        },
+        {
+          "ref": "Coenen M, Appelt K et al. Equine Vet J Suppl 2006;(36):606-10",
+          "pmid": "17402491",
+          "doi": "10.1111/j.2042-3306.2006.tb05612.x",
+          "country": "Alemanha",
+          "n": 12,
+          "design": "Standardbred em treino, com e sem gelatina",
+          "dose": "60 g/dia de gelatina (fonte de prolina e glicina)",
+          "duration": "64 dias",
+          "result": "glicina, prolina e arginina do plasma maiores após a refeição; sem desfecho clínico",
+          "access": "resumo"
+        }
+      ],
+      "safety": "-",
+      "verdict": "Um ensaio na China: em 28 potros desmamados, 20 a 60 mg/kg PV/dia por 60 dias aumentou o ganho de peso conforme a dose (p=0,002), com melhor equilíbrio em 40 mg/kg. Em adultos só há gelatina (60 g/dia), que subiu prolina e glicina do plasma sem desfecho clínico (Alemanha). Não é essencial.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "Potros desmamados de ~5 meses (China). Para adulto, égua ou atleta não há base; 40 mg/kg equivale a 20 g/dia para 500 kg.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 51,
+          "Europe PMC fora do MEDLINE": 16,
+          "J-STAGE": 11,
+          "Crossref": 0,
+          "Perplexity": 1
+        },
+        "terms": "proline[tiab] OR hydroxyproline[tiab]) AND (supplement*[tiab] OR dietary[tiab] OR oral*[tiab] OR fed[tiab] OR feeding[tiab] OR diet[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 76,
+        "kept": "2 estudos (China, Alemanha); 1 com gelatina"
+      }
+    },
+    {
+      "id": "serina",
+      "name": "Serina",
+      "aliases": [
+        "serina",
+        "l-serina",
+        "serine"
+      ],
+      "group": "desempenho",
+      "claim": "aminoácido: músculo e recuperação",
+      "evidence": "nenhuma",
+      "effectiveDose": null,
+      "noEffect": [],
+      "studies": [],
+      "safety": "-",
+      "verdict": "Nenhum ensaio de serina em equinos. Não é essencial: o cavalo a produz.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "Sem ensaio do aminoácido isolado em equinos: nada a extrapolar.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 33,
+          "Europe PMC fora do MEDLINE": 27,
+          "J-STAGE": 13,
+          "Crossref": 1,
+          "Perplexity": 1
+        },
+        "terms": "serine[tiab]) AND (supplement*[tiab] OR dietary[tiab] OR oral*[tiab] OR fed[tiab] OR feeding[tiab] OR diet[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 73,
+        "kept": "nenhum ensaio; o colágeno hidrolisado sobe a serina do plasma (PMC12609581, entrada colágeno)"
+      }
+    },
+    {
+      "id": "tirosina",
+      "name": "Tirosina",
+      "aliases": [
+        "tirosina",
+        "l-tirosina",
+        "tyrosine"
+      ],
+      "group": "desempenho",
+      "claim": "aminoácido: músculo e recuperação",
+      "evidence": "nenhuma",
+      "effectiveDose": null,
+      "noEffect": [],
+      "studies": [
+        {
+          "ref": "van den Hoven R, Bauer A et al. J Anim Physiol Anim Nutr (Berl) 2011;95:664-75",
+          "pmid": "21121963",
+          "doi": "10.1111/j.1439-0396.2010.01097.x",
+          "country": "Áustria",
+          "n": 9,
+          "design": "mistura de proteína e aminoácidos após o exercício, 2 períodos de 3 semanas",
+          "dose": "mistura (dose de tirosina não informada)",
+          "duration": "3 semanas",
+          "result": "tirosina do músculo e do plasma mudaram com a mistura; expressão de ubiquitina menor 4 h após o exercício",
+          "access": "resumo"
+        }
+      ],
+      "safety": "-",
+      "verdict": "Nenhum ensaio de tirosina isolada em equinos. Uma mistura de proteína e aminoácidos dada após o exercício subiu a tirosina do músculo (Áustria). Os estudos de 2025 com inibidor da tirosina hidroxilase usam um fármaco e ficaram fora. Não é essencial: o cavalo a forma a partir da fenilalanina.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "Sem ensaio do aminoácido isolado em equinos: nada a extrapolar.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 64,
+          "Europe PMC fora do MEDLINE": 41,
+          "J-STAGE": 12,
+          "Crossref": 3,
+          "Perplexity": 1
+        },
+        "terms": "tyrosine[tiab]) AND (supplement*[tiab] OR dietary[tiab] OR oral*[tiab] OR fed[tiab] OR feeding[tiab] OR diet[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 115,
+        "kept": "1 estudo com mistura (Áustria)"
+      }
+    },
+    {
       "id": "metionina",
       "name": "DL-Metionina",
       "aliases": [
@@ -5798,7 +6754,10 @@
       "aliases": [
         "quelad",
         "quelat",
-        "proteinato"
+        "proteinato",
+        "zinco aminoácido",
+        "cobre aminoácido",
+        "manganês aminoácido"
       ],
       "group": "mineral",
       "claim": "maior absorção que a forma inorgânica",
@@ -6106,6 +7065,153 @@
           "Calamari 2007 e 2009, Ital J Anim Sci (resumos de congresso, sem resumo disponível)",
           "Figueira Y, dissertação USP 2009: transferência placentária e colostral de Se orgânico e inorgânico em éguas (página não carregou)",
           "Kienzle 2006, J Nutr 136:2045S, vitamina E ou Se em cavalos com problema muscular, duplo-cego com placebo (sem resumo)"
+        ]
+      }
+    },
+    {
+      "id": "cromo",
+      "name": "Cromo",
+      "aliases": [
+        "cromo",
+        "chromium",
+        "picolinato de cromo",
+        "tripicolinato de cromo",
+        "propionato de cromo",
+        "levedura de cromo",
+        "cromo levedura",
+        "cromo quelatado"
+      ],
+      "group": "mineral",
+      "claim": "sensibilidade à insulina e metabolismo da glicose",
+      "evidence": "limitada",
+      "effectiveDose": {
+        "perDay": 0.002,
+        "unit": "g",
+        "duration": "28 a 42 dias",
+        "note": "Spears 2020: 2 e 4 mg de cromo/dia (como propionato) melhoraram a resposta à insulina em 48 QM; 8 mg/dia não. Em resistentes à insulina, 25 µg de Cr/kg PV/dia (12,5 mg para 500 kg, levedura de cromo) por 4 semanas baixou o pico de insulina (Vervuert 2010). A dose é do elemento cromo: o rótulo que declara o sal (picolinato, propionato) declara outro peso."
+      },
+      "noEffect": [
+        "Vervuert 2006: 4,15 e 8,3 mg/dia por 21 dias sem efeito em Standardbred sadios em exercício.",
+        "Chameroy 2011: mistura com 5 mg de Cr e magnésio por 16 semanas não mudou insulina nem medidas em obesos laminíticos.",
+        "Spears 2020: 8 mg/dia não teve o efeito de 2 e 4 mg.",
+        "Ott 1999: tripicolinato não mudou a sensibilidade à insulina em sobreanos."
+      ],
+      "studies": [
+        {
+          "ref": "Ott EA, Kivipelto J. J Anim Sci 1999;77:3022-30",
+          "pmid": "10568473",
+          "doi": "10.2527/1999.77113022x",
+          "country": "EUA",
+          "n": 24,
+          "design": "sobreanos PSI e QM em dieta rica em concentrado, controle e 2 doses",
+          "dose": "até 420 µg de Cr/kg da dieta (tripicolinato)",
+          "duration": "112 dias",
+          "result": "glicose caiu mais rápido após a injeção com a dose alta (P=0,037); sensibilidade à insulina igual (P>0,10)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Gentry LR, Thompson DL, Fernandez JM et al. J Equine Vet Sci 1999;19:259-65",
+          "doi": "10.1016/s0737-0806(99)80330-x",
+          "country": "EUA",
+          "n": 12,
+          "design": "éguas adultas, com e sem cromo",
+          "dose": "5 mg/dia de Cr como tripicolinato",
+          "duration": "36 dias",
+          "result": "efeitos marginais em hormônios, metabólitos e imunidade (dado via Perplexity)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Vervuert I, Cuddeford D, Coenen M. Equine Comp Exerc Physiol 2006;3:19-27",
+          "doi": "10.1079/ecp200574",
+          "country": "Alemanha",
+          "n": 5,
+          "design": "Standardbred em exercício, levedura sem Cr (controle) ou com Cr, ordem aleatória",
+          "dose": "4,15 ou 8,3 mg/dia de Cr (levedura)",
+          "duration": "21 dias",
+          "result": "sem benefício: insulina igual; lactato e glicose mais altos com 8,3 mg em alta velocidade",
+          "access": "resumo"
+        },
+        {
+          "ref": "Vervuert I, Oßwald B, Cuddeford D et al. Pferdeheilkunde 2010;26:245-50",
+          "doi": "10.21836/pem20100221",
+          "country": "Alemanha",
+          "n": 27,
+          "design": "pôneis e cavalos resistentes à insulina, cromo (15) ou placebo (12)",
+          "dose": "25 µg de Cr/kg PV/dia (levedura de cromo)",
+          "duration": "4 semanas",
+          "result": "pico e área da insulina após a refeição menores (P<0,05); glicose igual (dado via Perplexity)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Chameroy KA, Frank N et al. Equine Vet J 2011;43:494-9",
+          "pmid": "21496075",
+          "doi": "10.1111/j.2042-3306.2010.00302.x",
+          "country": "EUA",
+          "n": 14,
+          "design": "obesos laminíticos, antes e depois",
+          "dose": "mistura: 5 mg de Cr + magnésio e outros nutracêuticos",
+          "duration": "16 semanas",
+          "result": "medidas, glicose, insulina e sensibilidade à insulina iguais; insulina de repouso subiu (P=0,018)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Fonseca LA, Girardi FM, Coelho CS et al. Arq Bras Med Vet Zootec 2011;63:1175-80",
+          "doi": "10.1590/s0102-09352011000500019",
+          "country": "Brasil",
+          "n": 11,
+          "design": "garanhões da polícia, antes e depois, sem controle",
+          "dose": "11 mg de Cr/400 kg PV/dia",
+          "duration": "30 dias",
+          "result": "lactato após o exercício menor no dia 30 (13,1 para 7,6 mg/dL)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Spears JW, Lloyd KE et al. J Anim Sci 2020;98:10.1093/jas/skaa095",
+          "pmid": "32211767",
+          "doi": "10.1093/jas/skaa095",
+          "country": "EUA",
+          "n": 48,
+          "design": "QM castrados, 0, 2, 4 ou 8 mg de Cr/dia, aleatorizado",
+          "dose": "2, 4 ou 8 mg de Cr/dia (propionato)",
+          "duration": "42 dias",
+          "result": "2 e 4 mg/dia baixaram glicose e melhoraram a resposta à insulina (P<0,05); 8 mg/dia igual ao controle",
+          "access": "resumo"
+        },
+        {
+          "ref": "Pazmiño Galarza F, Romero Celleri L, Grijalva Olmedo J. Rev Alfa 2021;5:227-36",
+          "doi": "10.33996/revistaalfa.v5i14.113",
+          "country": "Equador",
+          "n": 15,
+          "design": "cavalos de esporte: controle, levedura de cromo ou tripicolinato",
+          "dose": "20 mg/dia de Cr",
+          "duration": "30 dias",
+          "result": "cortisol e insulina após o exercício menores (P<0,05 e P<0,01); glicose igual",
+          "access": "resumo"
+        }
+      ],
+      "safety": "Sem efeito adverso relatado de 2 a 20 mg de Cr/dia. MAPA: tripicolinato de cromo consta como aditivo (lista de 19/11/2026).",
+      "verdict": "Em cavalos sadios, 2 a 4 mg de cromo/dia (propionato) por 28 a 42 dias melhoraram a resposta à insulina (EUA, 48 cavalos); 8 mg não. Em pôneis e cavalos resistentes à insulina, 25 µg/kg PV/dia por 4 semanas baixou o pico e a área da insulina sem mudar a glicose (Alemanha). Em atletas sadios não houve efeito (Vervuert 2006) ou o efeito veio de estudos sem controle (Fonseca 2011). A resposta não cresce com a dose.",
+      "checked": "resumo PubMed + Europe PMC + Crossref + Perplexity",
+      "status": "rascunho",
+      "extrapolation": "Adultos: QM castrados sadios (EUA), pôneis e cavalos resistentes à insulina (Alemanha), sobreanos em crescimento (EUA), éguas adultas (EUA), atletas (Alemanha, Brasil, Equador). Nada em égua gestante nem em potro.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 109,
+          "Europe PMC fora do MEDLINE": 10,
+          "J-STAGE": 2,
+          "Crossref": 13,
+          "Perplexity": 1
+        },
+        "terms": "chromium[tiab] OR chromium picolinate[tiab] OR chromium yeast[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 125,
+        "kept": "8 estudos (EUA, Alemanha, Brasil, Equador); 1 é mistura",
+        "notRead": [
+          "Vervuert 2005, Pferdeheilkunde (doi 10.21836/pem20050747): resumo não acessível",
+          "Spears 2022, segurança do propionato de cromo em cavalos (resumo, doi 10.1016/j.jevs.2021.103506): não lido",
+          "Socha 2002, TEMA 10 (doi 10.1007/0-306-47466-2_167): não lido",
+          "Uyanik 2008 (Turquia), 0,2 e 0,4 mg/dia: visto só via Perplexity",
+          "Pagan 1995, anais do KER: citado de segunda mão"
         ]
       }
     },
@@ -7473,6 +8579,270 @@
         "unique": 53,
         "kept": "1 registro novo (EUA, observacional)"
       }
+    },
+    {
+      "id": "amido-milho",
+      "name": "Amido de milho",
+      "aliases": [
+        "amido de milho",
+        "fécula de milho"
+      ],
+      "group": "aditivo/veículo",
+      "claim": "veículo; fonte de energia",
+      "kind": "aditivo",
+      "role": "veículo (ingrediente)",
+      "studies": [
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo I (ingredientes e veículos), item 146",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite de uso",
+          "result": "Ingrediente autorizado: produto extraído por via úmida do endosperma do grão de milho. Garantias: umidade máx., matéria mineral máx., amido mín."
+        }
+      ],
+      "safety": "Sem limite de uso no MAPA.",
+      "verdict": "aditivo/veículo: ingrediente autorizado pelo MAPA, usado como veículo. Não é ativo; não há efeito a provar.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "MAPA, lista de 19/11/2026": 1
+        },
+        "terms": "amido de milho; milho (Zea mays), amido",
+        "unique": 1,
+        "kept": "a lista do MAPA; é matéria-prima, fora do registro de aditivos da UE"
+      },
+      "evidence": "não se aplica",
+      "effectiveDose": null,
+      "noEffect": [],
+      "status": "rascunho",
+      "extrapolation": "Não se aplica: aditivo ou veículo, sem efeito a extrapolar."
+    },
+    {
+      "id": "proteina-texturizada-soja",
+      "name": "Proteína texturizada de soja",
+      "aliases": [
+        "proteína texturizada de soja",
+        "proteína de soja texturizada"
+      ],
+      "group": "aditivo/veículo",
+      "claim": "veículo; fonte de proteína",
+      "kind": "aditivo",
+      "role": "veículo (ingrediente proteico)",
+      "studies": [
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo I (ingredientes e veículos), item 219",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite de uso",
+          "result": "Ingrediente autorizado: farinha desengordurada de soja submetida a extrusão. Garantias: umidade máx., fibra bruta máx., proteína bruta mín., extrato etéreo mín., matéria mineral máx."
+        }
+      ],
+      "safety": "Sem limite de uso no MAPA.",
+      "verdict": "aditivo/veículo: ingrediente autorizado pelo MAPA, usado como veículo. Na dose de um suplemento a proteína que traz é desprezível perto da exigência; não é ativo.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "MAPA, lista de 19/11/2026": 1
+        },
+        "terms": "proteína texturizada de soja; soja (Glycine max), proteína texturizada",
+        "unique": 1,
+        "kept": "a lista do MAPA; é matéria-prima, fora do registro de aditivos da UE"
+      },
+      "evidence": "não se aplica",
+      "effectiveDose": null,
+      "noEffect": [],
+      "status": "rascunho",
+      "extrapolation": "Não se aplica: aditivo ou veículo, sem efeito a extrapolar."
+    },
+    {
+      "id": "acesulfame-k",
+      "name": "Acesulfame de potássio",
+      "aliases": [
+        "acesulfame",
+        "acessulfame"
+      ],
+      "group": "aditivo/veículo",
+      "claim": "adoçante (palatabilidade)",
+      "kind": "aditivo",
+      "role": "adoçante",
+      "studies": [
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos), item 352",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Aditivo autorizado, função edulcorante (CAS 55589-62-3); garantia 'acesulfame de potássio, mín.'."
+        },
+        {
+          "ref": "Comissão Europeia. Registro de Aditivos para Alimentação Animal (Reg. (CE) 1831/2003), lista de modificações, edições 1 a 249 (2017), e busca de 2026",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://food.ec.europa.eu/document/download/e8d3edfd-ebf1-4661-9368-dbb11520cd0b_en?filename=animal-feed-eu-reg-comm_register_feed_additives_1831-03_annex3e.pdf",
+          "design": "norma: registro oficial",
+          "dose": "-",
+          "result": "Acesulfame não aparece. Os adoçantes registrados são sacarina sódica (E 954) e neo-hesperidina di-hidrochalcona (2b959, para suínos, bezerros, ovinos, peixes e cães; não para equinos)."
+        },
+        {
+          "ref": "EUA. 21 CFR 172.800 (acesulfame potássio)",
+          "country": "EUA",
+          "access": "resumo",
+          "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-172/subpart-I/section-172.800",
+          "design": "norma: aditivo de alimento humano",
+          "dose": "-",
+          "result": "Aprovado para alimentos humanos; não achei aprovação para ração (dado visto via Perplexity)."
+        }
+      ],
+      "safety": "MAPA: sem limite máximo. UE: sem autorização como aditivo de ração; produto para exportação à UE não pode levar.",
+      "verdict": "aditivo/veículo: adoçante para palatabilidade, permitido pelo MAPA sem limite. Não é ativo; não há efeito a provar.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "MAPA, lista de 19/11/2026": 1,
+          "Registro de Aditivos da UE": 1,
+          "eCFR (EUA)": 1,
+          "Perplexity": 1
+        },
+        "terms": "acesulfame de potássio; acesulfame potassium; acesulfame K feed additive",
+        "unique": 3,
+        "kept": "MAPA (autorizado), registro da UE (não consta), 21 CFR 172.800 (só alimento humano)"
+      },
+      "evidence": "não se aplica",
+      "effectiveDose": null,
+      "noEffect": [],
+      "status": "rascunho",
+      "extrapolation": "Não se aplica: aditivo ou veículo, sem efeito a extrapolar."
+    },
+    {
+      "id": "aroma-feno-grego",
+      "name": "Aroma de feno grego",
+      "aliases": [
+        "aroma de feno grego",
+        "aromatizante de feno grego",
+        "extrato de feno grego",
+        "oleorresina de feno grego",
+        "feno grego",
+        "feno-grego",
+        "fenugreek",
+        "trigonella"
+      ],
+      "group": "aditivo/veículo",
+      "claim": "aromatizante (palatabilidade)",
+      "kind": "aditivo",
+      "role": "aromatizante",
+      "studies": [
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos), item 166 (extrato) e seguintes",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Extrato, óleo essencial e oleorresina de feno grego (Trigonella foenum-graecum, CAS 84625-40-1) autorizados como aromatizante; a semente de feno grego consta do Anexo I como ingrediente."
+        },
+        {
+          "ref": "Comissão Europeia. Registro de Aditivos para Alimentação Animal (Reg. (CE) 1831/2003): Trigonella foenum-graecum L., absoluto, extrato, oleorresina e tintura de feno grego (CoE 460), grupo 2b",
+          "country": "União Europeia",
+          "access": "resumo",
+          "url": "https://data.food.gov.uk/regulated-products/feed_authorisations/feedadd-1039",
+          "design": "norma: registro oficial",
+          "dose": "sem limite máximo",
+          "result": "Aromatizante para todas as espécies, autorização antiga (Diretiva 70/524/CEE) em reavaliação; não achei parecer da EFSA."
+        }
+      ],
+      "safety": "Sem limite máximo no MAPA nem na UE.",
+      "verdict": "aditivo/veículo: aromatizante para palatabilidade, permitido pelo MAPA e pela UE. Não é ativo; não há efeito a provar.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 10,
+          "Europe PMC fora do MEDLINE": 5,
+          "J-STAGE": 4,
+          "Crossref": 6,
+          "MAPA, lista de 19/11/2026": 1,
+          "Registro de Aditivos da UE": 1,
+          "Perplexity": 1
+        },
+        "terms": "fenugreek[tiab] OR trigonella[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 21,
+        "kept": "MAPA (aromatizante e ingrediente) e registro da UE. Em equinos só há misturas com feno grego (DigestaWell NRG: PMID 33993938 e resumos ASAS 2018 e 2019), que não isolam o feno grego; como aromatizante não há efeito a provar."
+      },
+      "evidence": "não se aplica",
+      "effectiveDose": null,
+      "noEffect": [],
+      "status": "rascunho",
+      "extrapolation": "Não se aplica: aditivo ou veículo, sem efeito a extrapolar."
+    },
+    {
+      "id": "bht",
+      "name": "BHT (butil-hidroxitolueno)",
+      "aliases": [
+        "bht",
+        "b.h.t",
+        "butilhidroxitolueno",
+        "butil-hidroxitolueno",
+        "butil hidroxitolueno",
+        "hidroxitolueno butilado",
+        "butylated hydroxytoluene"
+      ],
+      "group": "aditivo/veículo",
+      "claim": "conservante (antioxidante da gordura)",
+      "kind": "aditivo",
+      "role": "conservante (antioxidante)",
+      "studies": [
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos), item 54",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "máximo de 150 mg/kg na dieta total",
+          "result": "Aditivo autorizado, função antioxidante (CAS 128-37-0); garantia 'BHT, mín.'."
+        },
+        {
+          "ref": "Comissão Europeia. Registro de Aditivos para Alimentação Animal (Reg. (CE) 1831/2003): E 321, butil-hidroxitolueno; Reg. (CE) 2316/98 (Diretiva 70/524/CEE)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:1998:289:0004:0015:EN:PDF",
+          "design": "norma: registro oficial",
+          "dose": "máximo de 150 mg/kg de ração completa (12% de umidade), sozinho ou somado a BHA e etoxiquina",
+          "result": "Autorizado para todas as espécies, exceto cães com regra própria; em reavaliação."
+        },
+        {
+          "ref": "EFSA Panel on Additives and Products or Substances used in Animal Feed (FEEDAP), Bampidis V et al. EFSA J 2022;20:e07287",
+          "pmid": "35582370",
+          "doi": "10.2903/j.efsa.2022.7287",
+          "country": "União Europeia (EFSA, Itália)",
+          "access": "texto completo",
+          "design": "parecer científico (FEEDAP)",
+          "dose": "150 mg/kg de ração completa",
+          "result": "Seguro para frangos de corte e leitões desmamados a 150 mg/kg; sem dados para as outras espécies, equinos incluídos, a EFSA não concluiu sobre a segurança nelas."
+        }
+      ],
+      "safety": "Limite: 150 mg/kg da dieta total (MAPA) ou da ração completa a 12% de umidade (UE), somado a BHA e etoxiquina. Um cavalo de 500 kg que come cerca de 10 kg por dia pode receber até 1,5 g de BHT por dia no total; um suplemento fica muito abaixo. A EFSA (2022) não concluiu sobre a segurança em equinos, por falta de dados.",
+      "verdict": "aditivo/veículo: conservante que protege a gordura da oxidação, permitido pelo MAPA e pela UE até 150 mg/kg da dieta total. Não é ativo; não há efeito a provar.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "MAPA, lista de 19/11/2026": 1,
+          "Registro de Aditivos da UE": 1,
+          "EFSA Journal (PubMed)": 2,
+          "Perplexity": 1
+        },
+        "terms": "BHT; butilhidroxitolueno; butylated hydroxytoluene feed additive",
+        "unique": 4,
+        "kept": "MAPA (150 mg/kg), registro da UE (150 mg/kg), parecer EFSA 2022 (Katyon); o parecer gêmeo da Lanxess (EFSA J 2022;20:7286) diz o mesmo"
+      },
+      "evidence": "não se aplica",
+      "effectiveDose": null,
+      "noEffect": [],
+      "status": "rascunho",
+      "extrapolation": "Não se aplica: aditivo ou veículo, sem efeito a extrapolar."
     }
   ]
 }
