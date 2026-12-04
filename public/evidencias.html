@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banco de evidências · Z-Horse Auditor</title>
+<style>
+  :root { --ink:#1c1c1c; --grey:#6e6e6e; --line:#e2e2e2; --bg:#f7f6f3; --card:#fff; --accent:#29629b; --warn:#a85a00; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  header { padding:20px 32px; border-bottom:1px solid var(--line); background:var(--card); }
+  header h1 { margin:0; font-size:20px; } header p { margin:2px 0 0; color:var(--grey); font-size:13px; }
+  main { max-width:1180px; margin:0 auto; padding:24px 32px 64px; display:grid; gap:20px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:20px 24px; scroll-margin-top:12px; }
+  section:target { outline:2px solid var(--accent); }
+  h2 { margin:0 0 4px; font-size:17px; } h3 { margin:16px 0 6px; font-size:14px; }
+  a { color:var(--accent); }
+  input { font:inherit; font-size:14px; width:100%; padding:6px 8px; border:1px solid #ccc; border-radius:6px; }
+  dl { display:grid; grid-template-columns:150px 1fr; gap:4px 14px; margin:10px 0 0; font-size:14px; }
+  dt { color:var(--grey); } dd { margin:0; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th { text-align:left; font-size:12px; color:var(--grey); font-weight:600; padding:6px; border-bottom:1px solid var(--line); }
+  td { padding:5px 6px; border-bottom:1px solid #f0f0f0; vertical-align:top; } td.num { text-align:right; }
+  .tag { display:inline-block; border-radius:99px; padding:1px 9px; font-size:12px; background:#eef2f6; }
+  .other { color:var(--warn); font-weight:600; }
+  .note { font-size:12px; color:var(--grey); }
+  .idx { columns:3 220px; font-size:14px; } .idx h3 { break-after:avoid; } .idx ul { margin:0 0 10px; padding-left:18px; }
+  .hidden { display:none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Banco de evidências dos ativos</h1>
+  <p>Estudos em equinos de todo o mundo, a dose de referência, a extrapolação e o registro de cada busca. <a href="/">Voltar ao auditor</a> · <a href="/revisao">Relatório da revisão</a></p>
+</header>
+<main>
+  <section>
+    <label for="q" class="note">Filtrar por ativo, apelido ou alegação</label>
+    <input id="q" type="search" autocomplete="off">
+    <p class="note" id="totals"></p>
+    <div class="idx" id="idx"></div>
+  </section>
+  <div id="list" style="display:grid;gap:20px"></div>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const num = (v) => v.toLocaleString("pt-BR", { maximumFractionDigits: 4 });
+const norm = (s) => String(s ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+
+function dose(d) {
+  if (!d) return "sem dose de referência";
+  const amt = d.perKgBW != null
+    ? (d.unit === "g" ? `${num(d.perKgBW * 1000)} mg/kg PV por dia (${num(d.perKgBW * 500)} g para 500 kg)` : `${num(d.perKgBW)} ${d.unit}/kg PV por dia`)
+    : `${num(d.perDay)} ${d.unit} por dia`;
+  return `${amt}${d.duration ? `, ${d.duration}` : ""}`;
+}
+function source(s) {
+  const links = [s.pmid && `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(s.pmid)}/" target="_blank" rel="noopener">PMID ${esc(s.pmid)}</a>`,
+    s.doi && `<a href="https://doi.org/${esc(s.doi)}" target="_blank" rel="noopener">doi</a>`].filter(Boolean).join(" · ");
+  return `${esc(s.ref)}${links ? `<br><span class="note">${links}</span>` : ""}`;
+}
+function searchBlock(s) {
+  if (!s) return `<p class="note">Sem registro de busca.</p>`;
+  const bases = Object.entries(s.bases).map(([k, v]) => `${esc(k)} ${v}`).join(" · ");
+  return `<dl><dt>Data</dt><dd>${esc(s.date)}</dd><dt>Bases (registros)</dt><dd>${bases}</dd>
+    <dt>Termos</dt><dd><code style="font-size:12px">${esc(s.terms)}</code></dd><dt>Registros únicos</dt><dd>${s.unique}</dd>
+    <dt>Mantidos</dt><dd>${esc(s.kept)}</dd>${s.notRead?.length ? `<dt>Não lidos</dt><dd><ul style="margin:0;padding-left:18px">${s.notRead.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></dd>` : ""}</dl>`;
+}
+function card(a) {
+  const rows = a.studies.map((s) => `<tr><td>${s.species ? `<span class="other">outra espécie: ${esc(s.species)}</span><br>` : ""}${esc(s.country)}</td>
+    <td>${source(s)}</td><td>${esc(s.design)}</td><td class="num">${esc(s.n ?? "")}</td><td>${esc(s.dose)}</td><td>${esc(s.duration ?? "")}</td>
+    <td>${esc(s.result)}</td><td>${esc(s.access)}</td></tr>`).join("");
+  const other = a.studies.some((s) => s.species);
+  return `<section id="${esc(a.id)}" data-q="${esc(norm([a.name, a.claim, ...a.aliases].join(" ")))}">
+    <h2>${esc(a.name)}</h2><span class="tag">${esc(a.group)}</span> <span class="tag">evidência ${esc(a.evidence)}</span> <span class="tag">${esc(a.status)}</span>
+    <dl><dt>Alegação</dt><dd>${esc(a.claim)}</dd>
+      <dt>Dose de referência</dt><dd>${esc(dose(a.effectiveDose))}${a.effectiveDose?.note ? `<div class="note">${esc(a.effectiveDose.note)}</div>` : ""}</dd>
+      <dt>Extrapolação</dt><dd>${esc(a.extrapolation ?? "")}</dd>
+      ${a.safety && a.safety.trim() !== "-" ? `<dt>Segurança</dt><dd>${esc(a.safety)}</dd>` : ""}
+      <dt>Veredito</dt><dd>${esc(a.verdict)}</dd>
+      ${a.noEffect?.length ? `<dt>Sem efeito</dt><dd><ul style="margin:0;padding-left:18px">${a.noEffect.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></dd>` : ""}
+      ${a.context ? `<dt>Vale só quando</dt><dd>o produto fala em <code>${esc(a.context)}</code></dd>` : ""}</dl>
+    <h3>Estudos (${a.studies.length})</h3>
+    ${a.studies.length ? `<table><thead><tr><th>País</th><th>Estudo</th><th>Desenho</th><th class="num">n</th><th>Dose</th><th>Duração</th><th>Resultado</th><th>Lido</th></tr></thead><tbody>${rows}</tbody></table>
+      ${other ? `<p class="note">Estudo marcado "outra espécie" fica como contexto e nunca serve de referência de dose.</p>` : ""}` : `<p class="note">Nenhum estudo em equinos encontrado.</p>`}
+    <h3>Busca</h3>${searchBlock(a.searched)}
+  </section>`;
+}
+
+fetch("/api/evidence").then((r) => r.json()).then(({ actives }) => {
+  const groups = Object.groupBy(actives, (a) => a.group);
+  $("idx").innerHTML = Object.entries(groups).map(([g, as]) => `<h3>${esc(g)}</h3><ul>${as.map((a) => `<li><a href="#${esc(a.id)}">${esc(a.name)}</a></li>`).join("")}</ul>`).join("");
+  $("list").innerHTML = actives.map(card).join("");
+  const n = actives.reduce((t, a) => t + a.studies.length, 0);
+  $("totals").textContent = `${actives.length} ativos · ${n} estudos · ${new Set(actives.flatMap((a) => a.studies.map((s) => s.country))).size} origens`;
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+});
+$("q").oninput = (e) => {
+  const q = norm(e.target.value.trim());
+  for (const s of $("list").children) s.classList.toggle("hidden", !!q && !s.dataset.q.includes(q));
+};
+</script>
+</body>
+</html>

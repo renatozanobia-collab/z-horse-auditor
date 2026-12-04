@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Z-Horse Auditor</title>
+<style>
+  :root { --ink:#1c1c1c; --grey:#6e6e6e; --line:#e2e2e2; --bg:#f7f6f3; --card:#fff; --accent:#29629b;
+    --errado:#c0392b; --falta:#d35400; --ajustar:#29629b; --irrelevante:#787878; --semEfeito:#8e44ad; --correto:#27844a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  header { padding:20px 32px; border-bottom:1px solid var(--line); background:var(--card); }
+  header h1 { margin:0; font-size:20px; } header p { margin:2px 0 0; color:var(--grey); font-size:13px; }
+  main { max-width:1080px; margin:0 auto; padding:24px 32px 64px; display:grid; gap:20px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:20px 24px; }
+  h2 { margin:0 0 12px; font-size:16px; } h2 .n { color:var(--grey); font-weight:500; margin-right:6px; }
+  label { font-size:12px; color:var(--grey); display:block; }
+  input, select, textarea { font:inherit; font-size:14px; width:100%; padding:6px 8px; border:1px solid #ccc; border-radius:6px; background:#fff; }
+  textarea { min-height:72px; resize:vertical; }
+  button { font:inherit; font-size:14px; padding:8px 14px; border-radius:6px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; }
+  button.ghost { background:#fff; color:var(--accent); } button:disabled { opacity:.5; cursor:default; }
+  button.x { border:none; background:none; color:var(--grey); padding:4px 8px; font-size:16px; }
+  .row { display:flex; gap:12px; align-items:end; flex-wrap:wrap; } .row > * { flex:1; min-width:140px; }
+  .grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:10px 14px; }
+  .span2 { grid-column:span 2; } .span4 { grid-column:span 4; }
+  #drop { border:2px dashed #bbb; border-radius:10px; padding:28px; text-align:center; color:var(--grey); cursor:pointer; }
+  #drop.over { border-color:var(--accent); background:#eef4fa; }
+  .msg { margin-top:10px; font-size:14px; } .msg.err { color:var(--errado); }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th { text-align:left; font-size:12px; color:var(--grey); font-weight:600; padding:6px; border-bottom:1px solid var(--line); }
+  td { padding:4px 6px; border-bottom:1px solid #f0f0f0; vertical-align:top; }
+  td.num { text-align:right; white-space:nowrap; } th.num { text-align:right; }
+  #items td input { padding:4px 6px; }
+  .light { display:inline-flex; align-items:center; gap:6px; font-weight:600; white-space:nowrap; }
+  .light::before { content:""; width:11px; height:11px; border-radius:50%; background:currentColor; }
+  .s-ok { color:var(--correto); } .s-falta { color:var(--falta); } .s-teto { color:var(--errado); }
+  .summary { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:8px; }
+  .chip { border-radius:99px; padding:3px 10px; font-size:13px; color:#fff; text-decoration:none; }
+  .bucket { border-left:4px solid; padding:4px 0 4px 14px; margin:18px 0 0; }
+  .bucket h3 { margin:0 0 6px; font-size:15px; }
+  .bucket ul { margin:0; padding-left:18px; } .bucket li { margin:6px 0; }
+  .refs, .note { font-size:12px; color:var(--grey); }
+  .hidden { display:none; }
+  .ctx .opt { display:none; } .ctx[data-cat="exercise"] .o-work, .ctx[data-cat="growing"] .o-work,
+  .ctx[data-cat="stallion"] .o-breed, .ctx[data-cat="pregnancy"] .o-month, .ctx[data-cat="lactation"] .o-month,
+  .ctx[data-cat="growing"] .o-age { display:block; }
+  .out { background:#fdf3e7; border:1px solid #f0d3ad; padding:12px 16px; border-radius:8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Z-Horse Auditor</h1>
+  <p>Auditoria de rótulos de suplementos para equinos: NRC 2007, normas do MAPA e <a href="/evidencias" target="_blank">banco de evidências dos ativos</a>.</p>
+</header>
+<main>
+  <section id="s1">
+    <h2><span class="n">1</span>Rótulo</h2>
+    <div id="drop" tabindex="0" role="button" aria-label="Enviar foto ou PDF do rótulo">
+      <strong>Arraste aqui a foto ou o PDF do rótulo</strong><br>ou clique para escolher o arquivo (JPG, PNG, WEBP ou PDF)
+      <input id="file" type="file" accept="image/jpeg,image/png,image/webp,image/gif,application/pdf" class="hidden">
+    </div>
+    <div class="row" style="margin-top:14px">
+      <div><label for="sample">Ou abra um dos rótulos já transcritos</label><select id="sample"><option value="">Escolher…</option></select></div>
+      <div style="flex:0"><button class="ghost" id="blank">Preencher à mão</button></div>
+    </div>
+    <div id="m1" class="msg" role="status"></div>
+  </section>
+
+  <section id="s2" class="hidden">
+    <h2><span class="n">2</span>Confira os números antes da análise</h2>
+    <div class="grid">
+      <div class="span2"><label for="f-name">Produto</label><input id="f-name"></div>
+      <div><label for="f-brand">Marca</label><input id="f-brand"></div>
+      <div><label for="f-species">Espécie</label><input id="f-species"></div>
+      <div class="span2"><label for="f-category">Categoria indicada</label><input id="f-category"></div>
+      <div><label for="f-doseG">Dose diária</label><input id="f-doseG" type="number" step="any" min="0"></div>
+      <div><label for="f-basis">Garantias expressas</label><select id="f-basis"><option value="dose">por dose</option><option value="kg">por kg do produto</option></select></div>
+      <div class="span4"><label for="f-doseText">Modo de usar</label><input id="f-doseText"></div>
+      <div><label for="f-mapaReg">Registro MAPA</label><input id="f-mapaReg"></div>
+      <div><label for="f-rtName">Responsável técnico</label><input id="f-rtName"></div>
+      <div><label for="f-rtCrmv">CRMV do RT</label><input id="f-rtCrmv"></div>
+      <div><label for="f-netContent">Conteúdo líquido</label><input id="f-netContent"></div>
+    </div>
+    <h3 style="font-size:14px;margin:18px 0 6px">Níveis de garantia</h3>
+    <table id="items"><thead><tr><th>Item</th><th class="num" style="width:110px">Quantidade</th><th style="width:90px">Unidade</th><th style="width:100px">Tipo</th><th style="width:40px"></th></tr></thead><tbody></tbody></table>
+    <datalist id="units"><option>g</option><option>mg</option><option>mcg</option><option>UI</option><option>UFC</option><option>%</option><option>mL</option><option>qsp</option></datalist>
+    <button class="ghost" id="add-item" style="margin-top:8px">+ Linha</button>
+    <div class="grid" style="margin-top:16px">
+      <div class="span2"><label for="f-qualitative">Composição básica (um por linha)</label><textarea id="f-qualitative"></textarea></div>
+      <div class="span2"><label for="f-claims">Alegações e indicações (uma por linha)</label><textarea id="f-claims"></textarea></div>
+      <div class="span2"><label for="f-citations">Referências citadas no rótulo (uma por linha)</label><textarea id="f-citations"></textarea></div>
+      <div class="span2"><label for="f-packText">Outros textos da embalagem (um por linha)</label><textarea id="f-packText"></textarea></div>
+    </div>
+    <div style="margin-top:16px"><button id="go">Confirmar e analisar</button></div>
+    <div id="m2" class="msg" role="status"></div>
+  </section>
+
+  <section id="s3" class="hidden">
+    <h2><span class="n">3</span>Animal e dieta (NRC 2007)</h2>
+    <div class="row ctx" id="ctx">
+      <div><label for="c-cat">Categoria</label><select id="c-cat">
+        <option value="maintenance">Manutenção</option><option value="exercise">Exercício</option><option value="stallion">Garanhão</option>
+        <option value="pregnancy">Gestação</option><option value="lactation">Lactação</option><option value="growing">Crescimento</option></select></div>
+      <div class="opt o-work"><label for="c-work">Trabalho</label><select id="c-work"><option value="">nenhum</option><option value="light">leve</option><option value="moderate">moderado</option><option value="heavy">intenso</option><option value="veryHeavy">muito intenso</option></select></div>
+      <div class="opt o-breed"><label for="c-breed">Fase</label><select id="c-breed"><option value="0">fora de monta</option><option value="1">em monta</option></select></div>
+      <div class="opt o-month"><label for="c-month">Mês</label><input id="c-month" type="number" min="1" max="11"></div>
+      <div class="opt o-age"><label for="c-age">Idade (meses)</label><input id="c-age" type="number" min="1" max="36"></div>
+      <div><label for="c-bw" id="c-bw-l">Peso vivo (kg)</label><input id="c-bw" type="number" min="50" max="1200"></div>
+      <div><label for="c-intake">Consumo de MS (% do PV)</label><input id="c-intake" type="number" step="0.1" min="1" max="4" placeholder="padrão"></div>
+    </div>
+    <p class="note" id="ctx-note"></p>
+  </section>
+
+  <section id="s4" class="hidden">
+    <div class="row" style="align-items:center">
+      <h2 style="margin:0"><span class="n">4</span>Resultado: <span id="r-name"></span></h2>
+      <div style="flex:0"><button id="pdf">Baixar PDF</button></div>
+    </div>
+    <div id="report"></div>
+  </section>
+</main>
+
+<script>
+const BUCKETS = { errado: "O que está errado", falta: "O que falta", ajustar: "O que ajustar",
+  irrelevante: "O que é irrelevante", semEfeito: "O que não tem efeito", correto: "O que está correto" };
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const num = (v) => v.toLocaleString("pt-BR", { maximumFractionDigits: Math.abs(v) >= 100 ? 0 : Math.abs(v) >= 10 ? 1 : 2 });
+const FIELDS = ["name", "brand", "species", "category", "doseG", "basis", "doseText", "mapaReg", "rtName", "rtCrmv", "netContent"];
+const LISTS = ["qualitative", "claims", "citations", "packText"];
+let samples = [], base = {}, ctx = null;
+
+function say(id, text, err = false) { $(id).textContent = text; $(id).className = "msg" + (err ? " err" : ""); }
+
+// ---------- step 1: get a label
+fetch("/api/labels").then((r) => r.json()).then((ls) => {
+  samples = ls;
+  $("sample").innerHTML += ls.map((l, i) => `<option value="${i}">${esc(l.name)}${l.brand ? " · " + esc(l.brand) : ""}</option>`).join("");
+});
+$("sample").onchange = (e) => { if (e.target.value !== "") { say("m1", ""); fill(structuredClone(samples[e.target.value])); } };
+$("blank").onclick = () => fill({ name: "", species: "equino", basis: "dose", doseG: null, items: [{ name: "", amount: null, unit: "g" }], qualitative: [], claims: [] });
+const drop = $("drop");
+drop.onclick = () => $("file").click();
+drop.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); $("file").click(); } };
+drop.ondragover = (e) => { e.preventDefault(); drop.classList.add("over"); };
+drop.ondragleave = () => drop.classList.remove("over");
+drop.ondrop = (e) => { e.preventDefault(); drop.classList.remove("over"); if (e.dataTransfer.files[0]) send(e.dataTransfer.files[0]); };
+$("file").onchange = (e) => { if (e.target.files[0]) send(e.target.files[0]); e.target.value = ""; };
+
+async function send(file) {
+  say("m1", `Lendo ${file.name}… (leva cerca de meio minuto)`);
+  const fd = new FormData(); fd.append("file", file);
+  let r, data;
+  try { r = await fetch("/api/read", { method: "POST", body: fd }); data = await r.json(); }
+  catch { return say("m1", "A conexão com o servidor caiu durante a leitura. Confira se o auditor está ligado e tente de novo.", true); }
+  if (!r.ok) return say("m1", data.error, true);
+  say("m1", "Rótulo lido. Confira cada número abaixo antes de analisar.");
+  fill(data);
+}
+
+// ---------- step 2: review form
+function fill(l) {
+  base = l; ctx = null;
+  for (const f of FIELDS) $("f-" + f).value = l[f] ?? "";
+  for (const f of LISTS) $("f-" + f).value = (l[f] ?? []).join("\n");
+  $("items").tBodies[0].innerHTML = "";
+  (l.items.length ? l.items : [{ name: "", amount: null, unit: "" }]).forEach(addItem);
+  $("s2").classList.remove("hidden"); $("s3").classList.add("hidden"); $("s4").classList.add("hidden");
+  say("m2", "");
+  $("s2").scrollIntoView({ behavior: "smooth" });
+}
+function addItem(it = {}) {
+  const tr = document.createElement("tr");
+  tr.innerHTML = `<td><input aria-label="Item" class="i-name"></td><td><input aria-label="Quantidade" class="i-amount" type="number" step="any" style="text-align:right"></td>
+    <td><input aria-label="Unidade" class="i-unit" list="units"></td>
+    <td><select aria-label="Tipo" class="i-kind"><option value="">—</option><option value="min">mínimo</option><option value="max">máximo</option></select></td>
+    <td><button class="x" title="Remover linha" aria-label="Remover linha">×</button></td>`;
+  tr.querySelector(".i-name").value = it.name ?? "";
+  tr.querySelector(".i-amount").value = it.amount ?? "";
+  tr.querySelector(".i-unit").value = it.unit ?? "";
+  tr.querySelector(".i-kind").value = it.kind ?? "";
+  tr.dataset.note = it.note ?? "";
+  tr.querySelector(".x").onclick = () => tr.remove();
+  $("items").tBodies[0].append(tr);
+}
+$("add-item").onclick = () => addItem();
+
+function readForm() {
+  const l = { ...base };
+  for (const f of FIELDS) { const v = $("f-" + f).value.trim(); l[f] = v === "" ? null : v; }
+  l.doseG = l.doseG == null ? null : Number(l.doseG);
+  l.basis = l.basis ?? "dose"; l.name = l.name ?? ""; l.species = l.species ?? "";
+  for (const f of LISTS) l[f] = $("f-" + f).value.split("\n").map((s) => s.trim()).filter(Boolean);
+  l.items = [...$("items").tBodies[0].rows].map((tr) => {
+    const name = tr.querySelector(".i-name").value.trim(), a = tr.querySelector(".i-amount").value;
+    const it = { name, amount: a === "" ? null : Number(a), unit: tr.querySelector(".i-unit").value.trim() || null };
+    const kind = tr.querySelector(".i-kind").value; if (kind) it.kind = kind;
+    if (tr.dataset.note) it.note = tr.dataset.note;
+    return it;
+  }).filter((it) => it.name);
+  return l;
+}
+$("go").onclick = () => {
+  const l = readForm();
+  if (!l.name) return say("m2", "Falta o nome do produto.", true);
+  if (!l.species) return say("m2", "Falta a espécie.", true);
+  say("m2", ""); run(true);
+};
+
+// ---------- step 3: NRC context
+function ctxToForm(c) {
+  $("ctx").dataset.cat = c.cat; $("c-cat").value = c.cat;
+  $("c-work").value = c.work ?? ""; $("c-breed").value = c.breeding ? "1" : "0";
+  $("c-month").value = c.month ?? ""; $("c-age").value = c.ageMonths ?? "";
+  $("c-bw").value = c.cat === "growing" ? c.matureBw : c.bw;
+  $("c-intake").value = c.intakePct ?? "";
+  $("c-bw-l").textContent = c.cat === "growing" ? "Peso adulto (kg)" : "Peso vivo (kg)";
+}
+function formToCtx() {
+  const cat = $("c-cat").value, bw = Number($("c-bw").value) || 500, intake = $("c-intake").value;
+  const month = Number($("c-month").value) || (cat === "pregnancy" ? 9 : 1);
+  const c = { maintenance: { cat, bw }, exercise: { cat, work: $("c-work").value || "moderate", bw },
+    stallion: { cat, breeding: $("c-breed").value === "1", bw }, pregnancy: { cat, month, bw }, lactation: { cat, month, bw },
+    growing: { cat, ageMonths: Number($("c-age").value) || 12, matureBw: bw, ...($("c-work").value ? { work: $("c-work").value } : {}) } }[cat];
+  if (intake) c.intakePct = Number(intake);
+  return c;
+}
+$("ctx").onchange = () => { ctx = formToCtx(); ctxToForm(ctx); run(); };
+
+// ---------- step 4: report
+async function run(scroll = false) {
+  const r = await fetch("/api/analyze", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ label: readForm(), ctx }) });
+  const rep = await r.json();
+  if (!r.ok) return say("m2", rep.error, true);
+  $("r-name").textContent = rep.product;
+  if (rep.ctx) { ctx = rep.ctx; ctxToForm(ctx); $("ctx-note").textContent = `${rep.ctxLabel}. Consumo de matéria seca: ${num(rep.dmKg)} kg/dia, com o feno de Tifton-85 como base. A dose do rótulo é tomada como a dose diária.`; }
+  $("s3").classList.toggle("hidden", !rep.ctx);
+  $("report").innerHTML = rep.outOfScope ? `<p class="out">${esc(rep.outOfScope)}</p>` : render(rep);
+  $("pdf").disabled = false;
+  $("s4").classList.remove("hidden");
+  if (scroll) $("s4").scrollIntoView({ behavior: "smooth" });
+}
+function render(rep) {
+  const u = (v, unit) => (v == null ? "sem dado" : `${num(v)} ${unit}`);
+  const st = { ok: "ok", falta: "falta", teto: "acima do teto" };
+  const counts = Object.keys(BUCKETS).map((b) => [b, rep.findings.filter((f) => f.bucket === b).length]).filter(([, n]) => n);
+  let h = `<div class="summary">${counts.map(([b, n]) => `<a class="chip" href="#b-${b}" style="background:var(--${b})">${BUCKETS[b]}: ${n}</a>`).join("")}</div>`;
+  if (rep.nutrients.length) {
+    h += `<h3 style="font-size:15px;margin:18px 0 6px">Nutrientes do NRC na dose do rótulo</h3><table id="nutrients"><thead><tr><th>Nutriente</th><th class="num">Exigência</th><th class="num">Feno base</th><th class="num">Suplemento</th><th class="num">Total</th><th class="num">Teto</th><th>Situação</th></tr></thead><tbody>`
+      + rep.nutrients.map((n) => `<tr><td>${esc(n.label)}</td><td class="num">${u(n.requirement, n.unit)}</td><td class="num">${u(n.forage, n.unit)}</td><td class="num">${u(n.supplement, n.unit)}</td><td class="num">${u(n.total, n.unit)}</td><td class="num">${u(n.ceiling, n.unit)}</td><td>${n.status === "falta" && n.forage == null ? `<span class="note" title="Sem o valor do feno não dá para fechar a conta">sem dado do feno</span>` : `<span class="light s-${n.status}">${st[n.status]}</span>`}</td></tr>`).join("")
+      + `</tbody></table>`;
+    if (rep.ratios.length) h += `<p class="note">${rep.ratios.map((q) => `${esc(q.name)} ${num(q.value)}:1 (${esc(q.note)})`).join(" · ")}</p>`;
+  }
+  for (const [b] of counts) {
+    h += `<div class="bucket" id="b-${b}" style="border-color:var(--${b})"><h3 style="color:var(--${b})">${BUCKETS[b]}</h3><ul>`
+      + rep.findings.filter((f) => f.bucket === b).map((f) => `<li>${esc(f.text)}${f.note ? `<div class="note">Segurança: ${esc(f.note)}</div>` : ""}${f.extrapolation ? `<div class="note">Extrapolação: ${esc(f.extrapolation)}</div>` : ""}${f.refs?.length ? `<div class="refs">Fonte: ${f.refs.map(esc).join("; ")}</div>` : ""}${f.active ? `<div class="refs"><a href="/evidencias#${esc(f.active)}" target="_blank">Ver os estudos e a busca deste ativo</a></div>` : ""}</li>`).join("")
+      + `</ul></div>`;
+  }
+  h += `<details style="margin-top:18px"><summary>Fontes (${rep.sources.length})</summary><ol class="refs">${rep.sources.map((s) => `<li>${esc(s)}</li>`).join("")}</ol></details>`;
+  return h;
+}
+
+$("pdf").onclick = async () => {
+  $("pdf").disabled = true;
+  const r = await fetch("/api/pdf", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ label: readForm(), ctx }) });
+  $("pdf").disabled = false;
+  if (!r.ok) return alert((await r.json()).error);
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(await r.blob());
+  a.download = decodeURIComponent(r.headers.get("content-disposition").match(/filename="(.+)"/)[1]);
+  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+</script>
+</body>
+</html>
