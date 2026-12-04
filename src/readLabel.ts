@@ -4,7 +4,9 @@ import type { Label } from "./analyze";
 
 export class NoKeyError extends Error {}
 
-const str = { type: ["string", "null"] };
+// Nullable fields use anyOf: the API rejected type ["string", "null"] combined with enum (400 "Enum value 'min' does not match declared type").
+const orNull = (s: object) => ({ anyOf: [s, { type: "null" }] });
+const str = orNull({ type: "string" });
 const strList = { type: "array", items: { type: "string" } };
 const SCHEMA = {
   type: "object",
@@ -13,14 +15,14 @@ const SCHEMA = {
     "items", "qualitative", "claims", "citations", "packText", "mapaReg", "rtName", "rtCrmv", "netContent"],
   properties: {
     name: { type: "string" }, brand: str, species: { type: "string" }, classification: str, category: str, form: str,
-    doseG: { type: ["number", "null"] }, doseUnit: str, doseText: str, basis: { type: "string", enum: ["dose", "kg"] },
+    doseG: orNull({ type: "number" }), doseUnit: str, doseText: str, basis: { type: "string", enum: ["dose", "kg"] },
     items: {
       type: "array",
       items: {
         type: "object", additionalProperties: false, required: ["name", "amount", "unit", "kind", "note"],
         properties: {
-          name: { type: "string" }, amount: { type: ["number", "null"] }, unit: str,
-          kind: { type: ["string", "null"], enum: ["min", "max", null] }, note: str,
+          name: { type: "string" }, amount: orNull({ type: "number" }), unit: str,
+          kind: orNull({ type: "string", enum: ["min", "max"] }), note: str,
         },
       },
     },

@@ -29,6 +29,7 @@ test("sends the image with the schema and returns the label", async () => {
   expect(l.items[0].name).toBe("Biotina");
   expect(body.model).toBe("claude-opus-5-5");
   expect(body.output_config.format.type).toBe("json_schema");
+  expect(JSON.stringify(body.output_config.format.schema)).not.toContain('"type":['); // nullable fields must use anyOf
   expect(body.messages[0].content[0]).toMatchObject({ type: "image", source: { media_type: "image/png", data: "AQID" } });
 });
 
