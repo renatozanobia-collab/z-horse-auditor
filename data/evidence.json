@@ -2762,13 +2762,25 @@
           "result": "citocinas menores; sem efeito antioxidante",
           "country": "Itália",
           "access": "resumo"
+        },
+        {
+          "ref": "Harbowy RM, Robison CI et al. Animals (Basel) 2026;16:10.3390/ani16081230",
+          "pmid": "42071996",
+          "doi": "10.3390/ani16081230",
+          "country": "EUA",
+          "n": 40,
+          "access": "texto completo",
+          "duration": "6 semanas",
+          "design": "capões de 18 anos (média) com claudicação crônica grau 2 a 4, placebo x suplemento articular (Cosequin ASU)",
+          "dose": "32,4 g/dia por 4 semanas e 16,2 g/dia por 2 (cavalos de 272 a 544 kg); cada 32,4 g: 14,4 g de glicosamina HCl, 2,4 g de condroitina, 10 g de MSM, 2,1 g de ASU e 0,56 g de boswellia",
+          "result": "comprimento da passada, grau de claudicação e simetria sem efeito do tratamento; só efeito do dia"
         }
       ],
       "safety": "EFSA: seguro até 100 mg de extrato por kg de ração completa (≈1 g/dia para 500 kg com 10 kg de MS). Acima disso não há avaliação.",
       "verdict": "Sem estudo de Boswellia isolada em equinos. Conferir se a dose diária passa de ~100 mg/kg de MS total.",
       "checked": "resumo PubMed",
       "status": "rascunho",
-      "extrapolation": "Só cavalos de salto (Itália, 10 dias) e só em mistura com cúrcuma e Verbascum. Nada com Boswellia isolada, em potro, égua ou garanhão.",
+      "extrapolation": "Só cavalos de salto (Itália, 10 dias) e só em mistura com cúrcuma e Verbascum; outra mistura com Boswellia, glicosamina e condroitina não mudou a claudicação de capões idosos (EUA, 2026). Nada com Boswellia isolada, em potro, égua ou garanhão.",
       "searched": {
         "date": "2026-12-03",
         "bases": {
@@ -2780,7 +2792,7 @@
         },
         "terms": "boswellia*[tiab] OR frankincense[tiab] OR \"boswellic acid*\"[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
         "unique": 7,
-        "kept": "nenhum ensaio novo em equinos",
+        "kept": "nenhum ensaio novo em equinos; 2026-12-04: Harbowy 2026 (mistura, sem efeito) achado na busca de glicosamina",
         "notRead": [
           "Beghelli D, Angeloni C et al. Anais SISVet 2018 (Boswellia isolada, resposta imune ex vivo; anais não indexados, citado por site de fabricante)"
         ]
@@ -3650,7 +3662,8 @@
       },
       "noEffect": [
         "Barshick 2025: 21 g/dia sem efeito em IL-6, IL-8, IL-10, TNFα plasmáticos nem na capacidade antioxidante.",
-        "Higler 2014: glicosamina + condroitina + MSM por 3 meses não mudou a passada de cavalos idosos."
+        "Higler 2014: glicosamina + condroitina + MSM por 3 meses não mudou a passada de cavalos idosos.",
+        "Harbowy 2026: mistura com glicosamina, condroitina, MSM, ASU e Boswellia por 6 semanas não mudou a claudicação de capões idosos."
       ],
       "studies": [
         {
@@ -3712,18 +3725,31 @@
           "doi": "10.1186/s12917-022-03323-3",
           "country": "Brasil",
           "n": 16,
-          "design": "osteoartrite induzida por artroscopia no boleto, tratado x controle",
-          "dose": "composto oral de condroitina, glicosamina e MSM (dose diária não lida)",
+          "design": "16 éguas, osteoartrite induzida por artroscopia no boleto, tratado x controle sem tratamento",
+          "dose": "10 g 2×/dia do composto por 90 dias, depois 10 g/dia por 30 (cada 10 g: 1,9 g de condroitina, 4 g de glicosamina e 2 g de MSM)",
           "duration": "120 dias",
           "result": "claudicação visual, PGE2 sinovial e ultrassom melhores em alguns pontos; marcador de degradação do colágeno tipo II igual",
-          "access": "resumo"
+          "access": "texto completo",
+          "pmid": "35681208"
+        },
+        {
+          "ref": "Harbowy RM, Robison CI et al. Animals (Basel) 2026;16:10.3390/ani16081230",
+          "pmid": "42071996",
+          "doi": "10.3390/ani16081230",
+          "country": "EUA",
+          "n": 40,
+          "access": "texto completo",
+          "duration": "6 semanas",
+          "design": "capões de 18 anos (média) com claudicação crônica grau 2 a 4, placebo x suplemento articular (Cosequin ASU)",
+          "dose": "32,4 g/dia por 4 semanas e 16,2 g/dia por 2 (cavalos de 272 a 544 kg); cada 32,4 g: 14,4 g de glicosamina HCl, 2,4 g de condroitina, 10 g de MSM, 2,1 g de ASU e 0,56 g de boswellia",
+          "result": "comprimento da passada, grau de claudicação e simetria sem efeito do tratamento; só efeito do dia"
         }
       ],
       "safety": "Proibido em corridas (IFHA): limite residual internacional de 1.200 µg/mL na urina. Com ~30 g/dia por 6 dias ficou acima do limite até ~4,5 dias após a última dose (Wong 2025, 2 cavalos): suspender antes de prova com controle antidoping. Sem efeito adverso relatado nos ensaios.",
       "verdict": "Base de ~8 mg/kg/dia para marcadores oxidativos. Sem estudo de dor ou claudicação com MSM isolado.",
       "checked": "resumo PubMed + Crossref + Perplexity",
       "status": "rascunho",
-      "extrapolation": "Cavalos de salto em competição (Espanha, 8 mg/kg) e PSI (EUA, 21 g/dia): desfechos oxidativos e de expressão gênica. Nada em dor ou claudicação com MSM isolado; misturas com glicosamina e condroitina em cavalos idosos (Países Baixos) não mudaram a passada. Nada em potro ou égua.",
+      "extrapolation": "Cavalos de salto em competição (Espanha, 8 mg/kg) e PSI (EUA, 21 g/dia): desfechos oxidativos e de expressão gênica. Nada em dor ou claudicação com MSM isolado; misturas com glicosamina e condroitina em cavalos idosos (Países Baixos; EUA, 2026) não mudaram a passada nem a claudicação. Nada em potro ou égua.",
       "searched": {
         "date": "2026-12-03",
         "bases": {
@@ -3735,9 +3761,516 @@
         },
         "terms": "methylsulfonylmethane[tiab] OR \"methyl sulfonyl methane\"[tiab] OR MSM[tiab] OR \"dimethyl sulfone\"[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
         "unique": 23,
-        "kept": "3 novos: 1 eliminação para doping (China), 2 misturas (Países Baixos, Brasil); 2 estudos in vitro excluídos",
+        "kept": "3 novos: 1 eliminação para doping (China), 2 misturas (Países Baixos, Brasil); 2 estudos in vitro excluídos; 2026-12-04: Harbowy 2026 (mistura, sem efeito) achado na busca de glicosamina",
         "notRead": [
           "Tariq A, Akbar H, Safdar A. Egypt J Vet Sci 2026 (DMSO x MSM em tendinite do flexor superficial; via e dose desconhecidas, sem resumo nas bases)"
+        ]
+      }
+    },
+    {
+      "id": "glicosamina",
+      "name": "Glicosamina",
+      "aliases": [
+        "glicosamina",
+        "glucosamina",
+        "glucosamine",
+        "cloridrato de glicosamina",
+        "hidrocloreto de glicosamina",
+        "sulfato de glicosamina"
+      ],
+      "group": "articular",
+      "claim": "proteção da cartilagem e conforto articular",
+      "evidence": "fraca",
+      "effectiveDose": {
+        "perKgBW": 0.03,
+        "unit": "g",
+        "duration": "98 dias",
+        "note": "30 mg/kg PV de glicosamina HCl por dia (≈15 g para 500 kg) baixou PGE2 e C2C sinoviais após inflamação induzida em potros de 1 ano. O resumo diz '30 mg/kg PV ... a cada 12 h'; lido como total diário (via Perplexity); se for por refeição, a dose dobra. 8 g/dia por 48 semanas não mudou marcadores séricos."
+      },
+      "noEffect": [
+        "Caron 2002: 8 g/dia de glicosamina HCl por 48 semanas, em Standardbreds no início do treino, não mudou marcadores de osso e cartilagem.",
+        "Fenton 1999: 4 a 11 g/dia por 8 semanas, em potros de 1 ano, não mudou marcadores séricos.",
+        "Higler 2014 e Harbowy 2026: misturas com glicosamina, condroitina e MSM não mudaram a passada nem a claudicação de cavalos idosos."
+      ],
+      "studies": [
+        {
+          "ref": "Leatherwood JL, Gehl KL et al. J Anim Sci 2016;94:3294-3302",
+          "pmid": "27695773",
+          "doi": "10.2527/jas.2016-0343",
+          "country": "não informado",
+          "n": 14,
+          "duration": "98 dias",
+          "design": "potros Quarter Horse de 1 ano, controle x glicosamina HCl, desafio intra-articular com LPS no dia 84",
+          "dose": "30 mg/kg PV de glicosamina HCl (99,6%) sobre o concentrado, oferecidos a cada 12 h",
+          "result": "glicosamina maior no plasma (dias 28 e 42) e no líquido sinovial (dias 28 e 84); após o LPS, PGE2 (P=0,04) e C2C (P=0,05) sinoviais menores e CPII maior (P≤0,01)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Caron JP, Peters TL et al. Am J Vet Res 2002;63:1106-10",
+          "pmid": "12171162",
+          "doi": "10.2460/ajvr.2002.63.1106",
+          "country": "EUA",
+          "n": 20,
+          "duration": "48 semanas",
+          "design": "Standardbreds de 16 a 20 meses no início do treino de corrida, glicosamina x glicose (placebo)",
+          "dose": "4 g de glicosamina HCl 2×/dia (8 g/dia)",
+          "result": "queratan sulfato, osteocalcina e piridinolina séricos sem efeito da glicosamina",
+          "access": "resumo"
+        },
+        {
+          "ref": "Fenton JI, Orth MW et al. Can J Vet Res 1999;63:288-91",
+          "pmid": "10534010",
+          "doi": "",
+          "country": "EUA",
+          "n": 21,
+          "duration": "8 semanas",
+          "design": "potros Quarter Horse de 1 ano, guia x caminhador, com e sem glicosamina",
+          "dose": "5,5 g 2×/dia nas semanas 1 a 4, 3,5 g 2×/dia nas 5 e 6, 2 g 2×/dia nas 7 e 8",
+          "result": "queratan sulfato e osteocalcina séricos sem mudança relevante; leve alta de queratan sulfato só nos caminhados com glicosamina (P=0,04)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Laverty S, Sandy JD et al. Arthritis Rheum 2005;52:181-91",
+          "pmid": "15641100",
+          "doi": "10.1002/art.20762",
+          "country": "Canadá",
+          "n": 8,
+          "design": "éguas adultas, farmacocinética: dose única por sonda x intravenosa",
+          "dose": "20 mg/kg PV de glicosamina HCl",
+          "result": "biodisponibilidade oral de 5,9%; líquido sinovial a 0,3 a 0,7 µM pela via oral, pelo menos 500 vezes abaixo do que muda condrócitos in vitro",
+          "access": "resumo"
+        },
+        {
+          "ref": "Meulyzer M, Vachon P et al. Osteoarthritis Cartilage 2008;16:973-9",
+          "pmid": "18295513",
+          "doi": "10.1016/j.joca.2008.01.006",
+          "country": "Canadá",
+          "n": 8,
+          "design": "éguas adultas, farmacocinética: sulfato x cloridrato de glicosamina, dose única por sonda e intravenosa",
+          "dose": "20 mg/kg PV",
+          "result": "biodisponibilidade de 9,4% (sulfato) x 6,1% (cloridrato); o sulfato deu líquido sinovial mais alto em 1 e 6 h e ainda acima do basal em 12 h",
+          "access": "resumo"
+        },
+        {
+          "ref": "Meulyzer M, Vachon P et al. Osteoarthritis Cartilage 2009;17:228-34",
+          "pmid": "18692410",
+          "doi": "10.1016/j.joca.2008.06.018",
+          "country": "Canadá",
+          "n": 8,
+          "design": "cavalos adultos, dose única por sonda, articulação normal x inflamada por LPS",
+          "dose": "20 mg/kg PV de glicosamina HCl",
+          "result": "pico sinovial de 422 ng/mL na articulação inflamada x 93 ng/mL na normal; sem efeito sobre leucócitos e proteína do líquido sinovial",
+          "access": "resumo"
+        },
+        {
+          "ref": "Du J, White N et al. Biopharm Drug Dispos 2004;25:109-16",
+          "pmid": "15083499",
+          "doi": "10.1002/bdd.392",
+          "country": "EUA",
+          "design": "farmacocinética: dose única oral e intravenosa",
+          "dose": "9 g de glicosamina HCl com 3 g de condroitina de baixo peso molecular (8 ou 16,9 kDa); e 125 mg/kg de glicosamina HCl por via oral",
+          "result": "glicosamina absorvida (Cmáx 10,6 µg/mL em 2 h); condroitina de baixo peso molecular também absorvida, mais a de 16,9 kDa em Cmáx e AUC (P<0,05)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Welch CA, Potter GD, Gibbs PG, Eller EM. J Equine Vet Sci 2012;32:60-4",
+          "doi": "10.1016/j.jevs.2011.08.004",
+          "country": "não informado",
+          "n": 6,
+          "design": "éguas adultas, quadrado latino 3×3, dieta controle x duas doses de glicosamina + condroitina",
+          "dose": "2,0 g de condroitina + 5,5 g de glicosamina, ou 3,5 g + 8,5 g, a cada refeição",
+          "duration": "3 períodos de 15 dias",
+          "result": "glicosamina e condroitina no plasma iguais às da dieta controle: sem sinal de absorção intacta",
+          "access": "resumo"
+        },
+        {
+          "ref": "Forsyth RK, Brigden CV et al. Equine Vet J Suppl 2006;(36):622-5",
+          "pmid": "17402494",
+          "doi": "10.1111/j.2042-3306.2006.tb05615.x",
+          "country": "Reino Unido",
+          "n": 20,
+          "duration": "12 semanas",
+          "design": "cavalos veteranos, duplo-cego, placebo (5) x glicosamina HCl + condroitina + N-acetil-glicosamina (15)",
+          "dose": "dose do fabricante (não informada no resumo)",
+          "result": "amplitude do cotovelo (P<0,05), da soldra e do boleto posterior (P<0,01) e comprimento da passada (P<0,05) maiores a partir da 8ª semana",
+          "access": "resumo"
+        },
+        {
+          "ref": "Hanson RR, Brawner WR et al. Vet Ther 2001;2:148-59",
+          "pmid": "19753708",
+          "doi": "",
+          "country": "EUA",
+          "n": 14,
+          "duration": "8 semanas",
+          "design": "síndrome do navicular, duplo-cego, placebo (6) x Cosequin (8)",
+          "dose": "16,5 g 2×/dia do produto; o resumo dá 9 g de glicosamina HCl, 3 g de condroitina de baixo peso molecular e 0,6 g de ascorbato de manganês",
+          "result": "índice de claudicação e condição geral melhores que o placebo (P=0,05; avaliação dos proprietários P=0,045); radiografia igual",
+          "access": "resumo"
+        },
+        {
+          "ref": "Gupta RC et al. J Vet Pharmacol Ther 2009;32:577-84",
+          "pmid": "20444013",
+          "doi": "10.1111/j.1365-2885.2009.01079.x",
+          "design": "cavalos com artrose, placebo x UC-II x glicosamina + condroitina",
+          "dose": "5,4 g de glicosamina + 1,8 g de condroitina 2×/dia no 1º mês, depois 1×/dia",
+          "result": "com glicosamina + condroitina a dor caiu em relação ao início (P<0,05), menos que com UC-II 480 ou 640 mg; fígado e rim normais",
+          "country": "EUA",
+          "access": "resumo",
+          "duration": "150 dias"
+        },
+        {
+          "ref": "Yamada ALM, do Prado Vendruscolo C, Marsiglia MF et al. BMC Vet Res 2022",
+          "doi": "10.1186/s12917-022-03323-3",
+          "country": "Brasil",
+          "n": 16,
+          "design": "16 éguas, osteoartrite induzida por artroscopia no boleto, tratado x controle sem tratamento",
+          "dose": "10 g 2×/dia do composto por 90 dias, depois 10 g/dia por 30 (cada 10 g: 1,9 g de condroitina, 4 g de glicosamina e 2 g de MSM)",
+          "duration": "120 dias",
+          "result": "claudicação visual, PGE2 sinovial e ultrassom melhores em alguns pontos; marcador de degradação do colágeno tipo II igual",
+          "access": "texto completo",
+          "pmid": "35681208"
+        },
+        {
+          "ref": "Baccarin RY, Machado TS et al. Res Vet Sci 2012;93:88-96",
+          "pmid": "21925689",
+          "doi": "10.1016/j.rvsc.2011.08.009",
+          "country": "Brasil",
+          "design": "47 cavalos atletas (20 sadios, 27 com osteoartrite); casos leves tratados com condroitina + glicosamina, sem grupo controle descrito",
+          "dose": "não informada no resumo",
+          "result": "GAGs urinários maiores na osteoartrite; com o tratamento subiram condroitina e queratan sulfato na urina e o teste de flexão do tarso e do boleto melhorou",
+          "access": "resumo"
+        },
+        {
+          "ref": "Higler MH, Brommer H et al. Equine Vet J 2014;46:611-7",
+          "pmid": "24011144",
+          "doi": "10.1111/evj.12182",
+          "country": "Países Baixos",
+          "n": 24,
+          "design": "equídeos geriátricos (29 anos em média), cego, placebo x glicosamina + condroitina + MSM",
+          "dose": "não informada no resumo",
+          "duration": "3 meses",
+          "result": "comprimento da passada e cinemática sem efeito do suplemento",
+          "access": "resumo"
+        },
+        {
+          "ref": "Much ML, Leatherwood JL et al. Transl Anim Sci 2020;4:txaa150",
+          "pmid": "32968713",
+          "doi": "10.1093/tas/txaa150",
+          "country": "EUA",
+          "n": 20,
+          "design": "cavalos de sela, placebo x suplemento articular (mistura com ácido hialurônico)",
+          "dose": "100 g/dia da mistura",
+          "duration": "28 dias",
+          "result": "maior amplitude do jarrete; biomarcadores iguais",
+          "access": "resumo"
+        },
+        {
+          "ref": "Coelho JM. Dissertação de mestrado, FMVZ-USP, 2009 (dados via Perplexity, teses.usp.br)",
+          "doi": "10.11606/d.10.2009.tde-05082009-111327",
+          "country": "Brasil",
+          "n": 6,
+          "design": "cavalos com osteoartrite, sem controle",
+          "dose": "0,1 g de ácido hialurônico + 2,8 g de condroitina + 3,1 g de glicosamina por dia",
+          "duration": "25 dias",
+          "result": "claudicação menor em 2 de 3 cavalos mancos",
+          "access": "resumo"
+        },
+        {
+          "ref": "Harbowy RM, Robison CI et al. Animals (Basel) 2026;16:10.3390/ani16081230",
+          "pmid": "42071996",
+          "doi": "10.3390/ani16081230",
+          "country": "EUA",
+          "n": 40,
+          "access": "texto completo",
+          "duration": "6 semanas",
+          "design": "capões de 18 anos (média) com claudicação crônica grau 2 a 4, placebo x suplemento articular (Cosequin ASU)",
+          "dose": "32,4 g/dia por 4 semanas e 16,2 g/dia por 2 (cavalos de 272 a 544 kg); cada 32,4 g: 14,4 g de glicosamina HCl, 2,4 g de condroitina, 10 g de MSM, 2,1 g de ASU e 0,56 g de boswellia",
+          "result": "comprimento da passada, grau de claudicação e simetria sem efeito do tratamento; só efeito do dia"
+        },
+        {
+          "ref": "Kirker-Head CA, Kirker-Head RP. Vet Ther 2001;2:345-53",
+          "pmid": "19746657",
+          "doi": "",
+          "country": "EUA",
+          "n": 6,
+          "duration": "35 dias",
+          "design": "éguas sadias, segurança: 5 vezes a dose mínima de manutenção de Cosequin (condroitina, glicosamina HCl e ascorbato de manganês)",
+          "dose": "5× a dose de manutenção (gramas não informados no resumo)",
+          "result": "sem alteração clínica; hemograma e bioquímica mudaram dentro da referência; CK um pouco acima (429 x 310 U/L)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Oke S, Aghazadeh-Habashi A et al. Equine Vet J 2006;38:93-5",
+          "pmid": "16411594",
+          "doi": "10.2746/042516406775374306",
+          "country": "Canadá",
+          "design": "análise por HPLC de 23 suplementos articulares comerciais para cavalos",
+          "dose": "-",
+          "result": "glicosamina medida de 0% a 221% do rótulo; 9 dos 23 abaixo do declarado (dados via Perplexity; o artigo não tem resumo no PubMed)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Pearson W, Lindinger M. Equine Vet J 2009;41:706-12",
+          "pmid": "19927591",
+          "doi": "10.2746/042516409x424153",
+          "country": "Canadá",
+          "design": "revisão dos 15 estudos in vivo com nutracêuticos à base de glicosamina em cavalos (Cosequin, Cortaflex, Synequin e outros)",
+          "dose": "-",
+          "result": "só 3 dos 15 atingiram o padrão mínimo de qualidade (60%); qualidade geral baixa, sem interpretação confiável",
+          "access": "resumo"
+        },
+        {
+          "ref": "Clegg DO, Reda DJ et al. N Engl J Med 2006;354:795-808",
+          "pmid": "16495392",
+          "doi": "10.1056/nejmoa052771",
+          "country": "EUA",
+          "species": "humano",
+          "n": 1583,
+          "duration": "24 semanas",
+          "design": "artrose de joelho, multicêntrico, duplo-cego, placebo e celecoxibe (GAIT)",
+          "dose": "1.500 mg/dia de glicosamina, 1.200 mg/dia de condroitina, ou as duas",
+          "result": "no geral nenhuma superou o placebo em reduzir a dor em 20% (glicosamina +3,9 pontos, P=0,30; condroitina +5,3, P=0,17; juntas +6,5, P=0,09); dor moderada a grave: juntas 79% x 54% (P=0,002)",
+          "access": "resumo"
+        }
+      ],
+      "safety": "Bem tolerada: 5 vezes a dose de manutenção de uma mistura com glicosamina por 35 dias sem alteração clínica (Kirker-Head 2001); fígado e rim normais em 150 dias (Gupta 2009). O teor real nos produtos pode ficar longe do rótulo (Oke 2006). No MAPA, hidrocloreto e sulfato de glicosamina são ingredientes (Anexo I), com garantia de glicosamina.",
+      "verdict": "Base de 30 mg/kg PV/dia de glicosamina HCl (≈15 g para 500 kg), de um estudo pequeno com inflamação induzida e desfecho só laboratorial. Pela boca só 6 a 9% é absorvido, e o líquido sinovial fica centenas de vezes abaixo do que age na cartilagem in vitro. Os ensaios clínicos são quase todos misturas com condroitina; a revisão de 2009 achou só 3 de 15 estudos com qualidade mínima.",
+      "extrapolation": "Glicosamina sozinha: potros Quarter Horse de 1 ano (30 mg/kg) e Standardbreds jovens em treino (8 g/dia, sem efeito), nos EUA; farmacocinética em éguas adultas (Canadá, EUA). Efeito clínico só com misturas: veteranos (Reino Unido), síndrome do navicular (EUA) e artrose (EUA, Brasil) a favor; geriátricos (Países Baixos) e capões idosos (EUA, 2026) sem efeito. Misturas não isolam a glicosamina. Nada em égua gestante, garanhão ou potro lactente. O sulfato chegou mais ao líquido sinovial que o cloridrato. Em gente (GAIT, EUA) 1,5 g/dia não reduziu a dor no geral.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 177,
+          "Europe PMC fora do MEDLINE": 12,
+          "J-STAGE": 8,
+          "Crossref": 11,
+          "Perplexity": 3
+        },
+        "terms": "glucosamine[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 197,
+        "kept": "21 mantidos: 3 ensaios com glicosamina sozinha (EUA), 5 de farmacocinética (Canadá 3, EUA 1, sem país 1), 9 misturas com condroitina (Reino Unido, EUA 4, Brasil 3, Países Baixos), 1 de segurança, 1 análise de produtos, 1 revisão e o GAIT em gente como contexto. Fora: 10 estudos in vitro com cartilagem equina (não dão dose oral), glicosamina ou N-acetil-glicosamina injetada na veia, no músculo ou na articulação, e anticorpos contra poli-N-acetil-glicosamina (R. equi)",
+        "notRead": [
+          "Hanson RR et al. Equine Pract 1997;19:16-20 (25 casos com composto de glicosamina e condroitina; sem resumo)",
+          "Oke SL, Weese JS. Proc AAEP 2006 (revisão de suplementos com glicosamina; sem resumo)",
+          "Dechant JE, Baxter GM. Equine Vet Educ 2007;19:90-6 (revisão; sem resumo)"
+        ]
+      }
+    },
+    {
+      "id": "condroitina",
+      "name": "Sulfato de condroitina",
+      "aliases": [
+        "condroitina",
+        "sulfato de condroitina",
+        "condroitin",
+        "chondroitin",
+        "condroitina sulfato"
+      ],
+      "group": "articular",
+      "claim": "proteção da cartilagem e conforto articular",
+      "evidence": "fraca",
+      "effectiveDose": {
+        "perDay": 2.5,
+        "unit": "g",
+        "duration": "30 dias",
+        "note": "2,5 g/dia pela boca (10 mL de solução a 25%) melhorou a claudicação a partir do dia 23 na artrite induzida por adjuvante de Freund, com 5 éguas por grupo. Dados vistos só via Perplexity, em página de fabricante: conferir no artigo."
+      },
+      "noEffect": [
+        "Welch 2012: 4 a 7 g/dia de condroitina com glicosamina não subiram a condroitina no plasma.",
+        "Higler 2014 e Harbowy 2026: misturas com condroitina, glicosamina e MSM sem efeito na passada e na claudicação de cavalos idosos."
+      ],
+      "studies": [
+        {
+          "ref": "Dorna IV, Guerrero RC. J Equine Vet Sci 1998;18:548-55 (dados via Perplexity, de página de fabricante)",
+          "doi": "10.1016/s0737-0806(98)80079-8",
+          "country": "não informado",
+          "n": 15,
+          "duration": "30 dias",
+          "design": "éguas de 5 a 10 anos, artrite asséptica induzida no carpo (adjuvante de Freund): condroitina oral x intramuscular x controle sem tratamento, 5 por grupo",
+          "dose": "10 mL/dia de solução a 25% (2,5 g/dia) pela boca",
+          "result": "claudicação do grupo oral melhor que o controle do dia 23 ao 30 (P<0,05); proteína do líquido sinovial menor que o controle nos dias 15 e 30 (P<0,05); oral igual à intramuscular",
+          "access": "resumo"
+        },
+        {
+          "ref": "Du J, White N et al. Biopharm Drug Dispos 2004;25:109-16",
+          "pmid": "15083499",
+          "doi": "10.1002/bdd.392",
+          "country": "EUA",
+          "design": "farmacocinética: dose única oral e intravenosa",
+          "dose": "9 g de glicosamina HCl com 3 g de condroitina de baixo peso molecular (8 ou 16,9 kDa); e 125 mg/kg de glicosamina HCl por via oral",
+          "result": "glicosamina absorvida (Cmáx 10,6 µg/mL em 2 h); condroitina de baixo peso molecular também absorvida, mais a de 16,9 kDa em Cmáx e AUC (P<0,05)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Welch CA, Potter GD, Gibbs PG, Eller EM. J Equine Vet Sci 2012;32:60-4",
+          "doi": "10.1016/j.jevs.2011.08.004",
+          "country": "não informado",
+          "n": 6,
+          "design": "éguas adultas, quadrado latino 3×3, dieta controle x duas doses de glicosamina + condroitina",
+          "dose": "2,0 g de condroitina + 5,5 g de glicosamina, ou 3,5 g + 8,5 g, a cada refeição",
+          "duration": "3 períodos de 15 dias",
+          "result": "glicosamina e condroitina no plasma iguais às da dieta controle: sem sinal de absorção intacta",
+          "access": "resumo"
+        },
+        {
+          "ref": "Forsyth RK, Brigden CV et al. Equine Vet J Suppl 2006;(36):622-5",
+          "pmid": "17402494",
+          "doi": "10.1111/j.2042-3306.2006.tb05615.x",
+          "country": "Reino Unido",
+          "n": 20,
+          "duration": "12 semanas",
+          "design": "cavalos veteranos, duplo-cego, placebo (5) x glicosamina HCl + condroitina + N-acetil-glicosamina (15)",
+          "dose": "dose do fabricante (não informada no resumo)",
+          "result": "amplitude do cotovelo (P<0,05), da soldra e do boleto posterior (P<0,01) e comprimento da passada (P<0,05) maiores a partir da 8ª semana",
+          "access": "resumo"
+        },
+        {
+          "ref": "Hanson RR, Brawner WR et al. Vet Ther 2001;2:148-59",
+          "pmid": "19753708",
+          "doi": "",
+          "country": "EUA",
+          "n": 14,
+          "duration": "8 semanas",
+          "design": "síndrome do navicular, duplo-cego, placebo (6) x Cosequin (8)",
+          "dose": "16,5 g 2×/dia do produto; o resumo dá 9 g de glicosamina HCl, 3 g de condroitina de baixo peso molecular e 0,6 g de ascorbato de manganês",
+          "result": "índice de claudicação e condição geral melhores que o placebo (P=0,05; avaliação dos proprietários P=0,045); radiografia igual",
+          "access": "resumo"
+        },
+        {
+          "ref": "Gupta RC et al. J Vet Pharmacol Ther 2009;32:577-84",
+          "pmid": "20444013",
+          "doi": "10.1111/j.1365-2885.2009.01079.x",
+          "design": "cavalos com artrose, placebo x UC-II x glicosamina + condroitina",
+          "dose": "5,4 g de glicosamina + 1,8 g de condroitina 2×/dia no 1º mês, depois 1×/dia",
+          "result": "com glicosamina + condroitina a dor caiu em relação ao início (P<0,05), menos que com UC-II 480 ou 640 mg; fígado e rim normais",
+          "country": "EUA",
+          "access": "resumo",
+          "duration": "150 dias"
+        },
+        {
+          "ref": "Yamada ALM, do Prado Vendruscolo C, Marsiglia MF et al. BMC Vet Res 2022",
+          "doi": "10.1186/s12917-022-03323-3",
+          "country": "Brasil",
+          "n": 16,
+          "design": "16 éguas, osteoartrite induzida por artroscopia no boleto, tratado x controle sem tratamento",
+          "dose": "10 g 2×/dia do composto por 90 dias, depois 10 g/dia por 30 (cada 10 g: 1,9 g de condroitina, 4 g de glicosamina e 2 g de MSM)",
+          "duration": "120 dias",
+          "result": "claudicação visual, PGE2 sinovial e ultrassom melhores em alguns pontos; marcador de degradação do colágeno tipo II igual",
+          "access": "texto completo",
+          "pmid": "35681208"
+        },
+        {
+          "ref": "Baccarin RY, Machado TS et al. Res Vet Sci 2012;93:88-96",
+          "pmid": "21925689",
+          "doi": "10.1016/j.rvsc.2011.08.009",
+          "country": "Brasil",
+          "design": "47 cavalos atletas (20 sadios, 27 com osteoartrite); casos leves tratados com condroitina + glicosamina, sem grupo controle descrito",
+          "dose": "não informada no resumo",
+          "result": "GAGs urinários maiores na osteoartrite; com o tratamento subiram condroitina e queratan sulfato na urina e o teste de flexão do tarso e do boleto melhorou",
+          "access": "resumo"
+        },
+        {
+          "ref": "Higler MH, Brommer H et al. Equine Vet J 2014;46:611-7",
+          "pmid": "24011144",
+          "doi": "10.1111/evj.12182",
+          "country": "Países Baixos",
+          "n": 24,
+          "design": "equídeos geriátricos (29 anos em média), cego, placebo x glicosamina + condroitina + MSM",
+          "dose": "não informada no resumo",
+          "duration": "3 meses",
+          "result": "comprimento da passada e cinemática sem efeito do suplemento",
+          "access": "resumo"
+        },
+        {
+          "ref": "Much ML, Leatherwood JL et al. Transl Anim Sci 2020;4:txaa150",
+          "pmid": "32968713",
+          "doi": "10.1093/tas/txaa150",
+          "country": "EUA",
+          "n": 20,
+          "design": "cavalos de sela, placebo x suplemento articular (mistura com ácido hialurônico)",
+          "dose": "100 g/dia da mistura",
+          "duration": "28 dias",
+          "result": "maior amplitude do jarrete; biomarcadores iguais",
+          "access": "resumo"
+        },
+        {
+          "ref": "Coelho JM. Dissertação de mestrado, FMVZ-USP, 2009 (dados via Perplexity, teses.usp.br)",
+          "doi": "10.11606/d.10.2009.tde-05082009-111327",
+          "country": "Brasil",
+          "n": 6,
+          "design": "cavalos com osteoartrite, sem controle",
+          "dose": "0,1 g de ácido hialurônico + 2,8 g de condroitina + 3,1 g de glicosamina por dia",
+          "duration": "25 dias",
+          "result": "claudicação menor em 2 de 3 cavalos mancos",
+          "access": "resumo"
+        },
+        {
+          "ref": "Harbowy RM, Robison CI et al. Animals (Basel) 2026;16:10.3390/ani16081230",
+          "pmid": "42071996",
+          "doi": "10.3390/ani16081230",
+          "country": "EUA",
+          "n": 40,
+          "access": "texto completo",
+          "duration": "6 semanas",
+          "design": "capões de 18 anos (média) com claudicação crônica grau 2 a 4, placebo x suplemento articular (Cosequin ASU)",
+          "dose": "32,4 g/dia por 4 semanas e 16,2 g/dia por 2 (cavalos de 272 a 544 kg); cada 32,4 g: 14,4 g de glicosamina HCl, 2,4 g de condroitina, 10 g de MSM, 2,1 g de ASU e 0,56 g de boswellia",
+          "result": "comprimento da passada, grau de claudicação e simetria sem efeito do tratamento; só efeito do dia"
+        },
+        {
+          "ref": "Kirker-Head CA, Kirker-Head RP. Vet Ther 2001;2:345-53",
+          "pmid": "19746657",
+          "doi": "",
+          "country": "EUA",
+          "n": 6,
+          "duration": "35 dias",
+          "design": "éguas sadias, segurança: 5 vezes a dose mínima de manutenção de Cosequin (condroitina, glicosamina HCl e ascorbato de manganês)",
+          "dose": "5× a dose de manutenção (gramas não informados no resumo)",
+          "result": "sem alteração clínica; hemograma e bioquímica mudaram dentro da referência; CK um pouco acima (429 x 310 U/L)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Pearson W, Lindinger M. Equine Vet J 2009;41:706-12",
+          "pmid": "19927591",
+          "doi": "10.2746/042516409x424153",
+          "country": "Canadá",
+          "design": "revisão dos 15 estudos in vivo com nutracêuticos à base de glicosamina em cavalos (Cosequin, Cortaflex, Synequin e outros)",
+          "dose": "-",
+          "result": "só 3 dos 15 atingiram o padrão mínimo de qualidade (60%); qualidade geral baixa, sem interpretação confiável",
+          "access": "resumo"
+        },
+        {
+          "ref": "Clegg DO, Reda DJ et al. N Engl J Med 2006;354:795-808",
+          "pmid": "16495392",
+          "doi": "10.1056/nejmoa052771",
+          "country": "EUA",
+          "species": "humano",
+          "n": 1583,
+          "duration": "24 semanas",
+          "design": "artrose de joelho, multicêntrico, duplo-cego, placebo e celecoxibe (GAIT)",
+          "dose": "1.500 mg/dia de glicosamina, 1.200 mg/dia de condroitina, ou as duas",
+          "result": "no geral nenhuma superou o placebo em reduzir a dor em 20% (glicosamina +3,9 pontos, P=0,30; condroitina +5,3, P=0,17; juntas +6,5, P=0,09); dor moderada a grave: juntas 79% x 54% (P=0,002)",
+          "access": "resumo"
+        }
+      ],
+      "safety": "Bem tolerada nas misturas estudadas (Kirker-Head 2001; Gupta 2009). No MAPA, sulfato de condroitina é ingrediente (Anexo I), com garantia de sulfato de condroitina mínimo.",
+      "verdict": "Base de 2,5 g/dia de condroitina sozinha, de um estudo pequeno com artrite induzida e dados vistos só via Perplexity. A absorção oral é discutida: a condroitina de baixo peso molecular apareceu no plasma (Du 2004), a comum não (Welch 2012). O resto são misturas com glicosamina, que não isolam a condroitina.",
+      "extrapolation": "Condroitina sozinha: éguas de 5 a 10 anos com artrite induzida no carpo (país não informado). Misturas: veteranos (Reino Unido), síndrome do navicular (EUA), artrose (EUA, Brasil), idosos sem efeito (Países Baixos, EUA). Nada em potro, égua gestante ou garanhão. Em gente (GAIT, EUA) 1,2 g/dia não reduziu a dor no geral.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "PubMed": 120,
+          "Europe PMC fora do MEDLINE": 16,
+          "J-STAGE": 5,
+          "Crossref": 8,
+          "Perplexity": 2
+        },
+        "terms": "chondroitin[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 140,
+        "kept": "15 mantidos: 1 ensaio com condroitina sozinha pela boca (Dorna 1998, via Perplexity), 2 de farmacocinética, 9 misturas com glicosamina, 1 de segurança, 1 revisão e o GAIT em gente como contexto. Fora: condroitina intramuscular (White 2003, EUA; Fiorin 2023, Brasil), intravenosa e intra-articular, e condroitina usada como biomarcador de doença articular",
+        "notRead": [
+          "Hanson RR et al. Equine Pract 1997;19:16-20 (25 casos com composto de glicosamina e condroitina; sem resumo)",
+          "Dechant JE, Baxter GM. Equine Vet Educ 2007;19:90-6 (revisão; sem resumo)"
         ]
       }
     },
@@ -8837,6 +9370,223 @@
         "terms": "BHT; butilhidroxitolueno; butylated hydroxytoluene feed additive",
         "unique": 4,
         "kept": "MAPA (150 mg/kg), registro da UE (150 mg/kg), parecer EFSA 2022 (Katyon); o parecer gêmeo da Lanxess (EFSA J 2022;20:7286) diz o mesmo"
+      },
+      "evidence": "não se aplica",
+      "effectiveDose": null,
+      "noEffect": [],
+      "status": "rascunho",
+      "extrapolation": "Não se aplica: aditivo ou veículo, sem efeito a extrapolar."
+    },
+    {
+      "id": "glicosideos-esteviol",
+      "name": "Glicosídeos de esteviol (estévia)",
+      "aliases": [
+        "glicosídeos de esteviol",
+        "glicosideos de esteviol",
+        "esteviosídeo",
+        "esteviosideo",
+        "estévia",
+        "estevia",
+        "stevia",
+        "rebaudiosídeo",
+        "rebaudiosideo"
+      ],
+      "group": "aditivo/veículo",
+      "claim": "adoçante (palatabilidade)",
+      "kind": "aditivo",
+      "role": "adoçante",
+      "studies": [
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos sensoriais), item 356",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Aditivo autorizado, função edulcorante (CAS 57817-89-7); garantia 'glicosídeos de esteviol, mín.'."
+        },
+        {
+          "ref": "Comissão Europeia. Registro de Aditivos para Alimentação Animal (Reg. (CE) 1831/2003): Stevia rebaudiana (Bertoni) Hemsl., extrato de estévia (CoE 552), grupo 2b",
+          "country": "União Europeia",
+          "access": "resumo",
+          "url": "https://ec.europa.eu/food/food-feed-portal/screen/feed-additives/search/details/POL-FEED-IMPORT-1184",
+          "design": "norma: registro oficial",
+          "dose": "sem limite máximo",
+          "result": "Glicosídeos de esteviol não constam como aditivo de ração. O extrato de estévia consta como aromatizante para todas as espécies, autorização antiga (Diretiva 70/524/CEE) com pedido de reavaliação."
+        }
+      ],
+      "safety": "MAPA: sem limite máximo. UE: como adoçante não tem autorização; o extrato de estévia é aromatizante permitido para todas as espécies.",
+      "verdict": "aditivo/veículo: adoçante para palatabilidade, permitido pelo MAPA sem limite. Não é ativo; não há efeito a provar.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "MAPA, lista de 19/11/2026": 1,
+          "Registro de Aditivos da UE": 1,
+          "EUR-Lex": 1,
+          "Perplexity": 1
+        },
+        "terms": "glicosídeos de esteviol; estévia; steviol glycosides; Stevia rebaudiana feed additive",
+        "unique": 3,
+        "kept": "MAPA (edulcorante), registro da UE (só o extrato de estévia, como aromatizante)"
+      },
+      "evidence": "não se aplica",
+      "effectiveDose": null,
+      "noEffect": [],
+      "status": "rascunho",
+      "extrapolation": "Não se aplica: aditivo ou veículo, sem efeito a extrapolar."
+    },
+    {
+      "id": "corante-caramelo",
+      "name": "Corante caramelo",
+      "aliases": [
+        "corante caramelo",
+        "corante de caramelo",
+        "caramelo i",
+        "caramelo simples",
+        "cor caramelo"
+      ],
+      "group": "aditivo/veículo",
+      "claim": "corante (aparência do produto)",
+      "kind": "aditivo",
+      "role": "corante",
+      "studies": [
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos sensoriais), item 319 a 322",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Caramelo I (simples, INS 150a), II (sulfito cáustico, 150b), III (amônia, 150c) e IV (sulfito-amônia, 150d) autorizados como corante; garantia 'caramelo, mín.'."
+        },
+        {
+          "ref": "UE. Regulamento de Execução (UE) 2023/1173 da Comissão, de 15/06/2023 (retira aditivos do mercado)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1173",
+          "design": "norma: retirada do registro",
+          "dose": "-",
+          "result": "Corantes caramelo E 150b, E 150c e E 150d retirados como aditivo de ração para todas as espécies; transição encerrada em 06/07/2025. O E 150a não consta do registro."
+        }
+      ],
+      "safety": "MAPA: sem limite máximo. UE: não autorizado em ração desde 2025; produto para exportação à UE não pode levar.",
+      "verdict": "aditivo/veículo: corante, permitido pelo MAPA sem limite. Não é ativo; não há efeito a provar: serve só à aparência do produto.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "MAPA, lista de 19/11/2026": 1,
+          "Registro de Aditivos da UE": 1,
+          "EUR-Lex": 1,
+          "Perplexity": 1
+        },
+        "terms": "caramelo; corante caramelo; caramel colours E 150 feed additive",
+        "unique": 3,
+        "kept": "MAPA (caramelo I a IV), registro da UE e Reg. (UE) 2023/1173 (retirada)"
+      },
+      "evidence": "não se aplica",
+      "effectiveDose": null,
+      "noEffect": [],
+      "status": "rascunho",
+      "extrapolation": "Não se aplica: aditivo ou veículo, sem efeito a extrapolar."
+    },
+    {
+      "id": "goma-xantana",
+      "name": "Goma xantana",
+      "aliases": [
+        "goma xantana",
+        "goma xantham",
+        "xantana",
+        "xanthan"
+      ],
+      "group": "aditivo/veículo",
+      "claim": "espessante e estabilizante",
+      "kind": "aditivo",
+      "role": "espessante e estabilizante",
+      "studies": [
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos tecnológicos), item 181",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Aditivo autorizado: emulsificante, espessante e estabilizante; garantia 'goma xantana, mín.'. Também consta do Anexo I como veículo ou excipiente. A lista traz CAS 1138-66-2; o correto é 11138-66-2."
+        },
+        {
+          "ref": "UE. Regulamento de Execução (UE) 2026/538 da Comissão, de 11/03/2026 (goma xantana, 1d415)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R0538",
+          "design": "norma: autorização",
+          "dose": "máximo de 220 mg/kg de ração completa (12% de umidade) para equídeos",
+          "result": "Estabilizante e espessante para todas as espécies, exceto gatos, cães e aquáticas, até 01/04/2036. A autorização antiga (E 415) sai até 01/04/2028."
+        }
+      ],
+      "safety": "MAPA: sem limite máximo. UE: até 220 mg/kg da ração completa para equídeos; um cavalo de 500 kg que come cerca de 10 kg por dia pode receber até 2,2 g por dia no total.",
+      "verdict": "aditivo/veículo: espessante e estabilizante, permitido pelo MAPA e pela UE (até 220 mg/kg da ração completa para equídeos). Não é ativo; não há efeito a provar.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "MAPA, lista de 19/11/2026": 1,
+          "Registro de Aditivos da UE": 1,
+          "EUR-Lex": 1,
+          "Perplexity": 1
+        },
+        "terms": "goma xantana; xanthan gum feed additive",
+        "unique": 3,
+        "kept": "MAPA (aditivo e veículo), registro da UE e Reg. (UE) 2026/538"
+      },
+      "evidence": "não se aplica",
+      "effectiveDose": null,
+      "noEffect": [],
+      "status": "rascunho",
+      "extrapolation": "Não se aplica: aditivo ou veículo, sem efeito a extrapolar."
+    },
+    {
+      "id": "sorbato-potassio",
+      "name": "Sorbato de potássio",
+      "aliases": [
+        "sorbato de potássio",
+        "sorbato de potassio",
+        "potassium sorbate"
+      ],
+      "group": "aditivo/veículo",
+      "claim": "conservante (contra fungos e leveduras)",
+      "kind": "aditivo",
+      "role": "conservante",
+      "studies": [
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos tecnológicos), item 343",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Aditivo autorizado, função conservante (CAS 24634-61-5); garantia 'sorbato de potássio, mín.'."
+        },
+        {
+          "ref": "UE. Regulamento de Execução (UE) 2022/415 da Comissão, de 11/03/2022 (ácido sórbico e sorbato de potássio, conservantes), corrigido pelo 2024/762",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R0415",
+          "design": "norma: autorização",
+          "dose": "máximo de 2.500 mg/kg de ração completa (12% de umidade), expresso como ácido sórbico, somando todas as fontes",
+          "result": "Conservante para todas as espécies, exceto ruminantes sem rúmen funcional, até 03/04/2032. Também autorizado como aditivo de silagem (Reg. (UE) 2016/2023)."
+        }
+      ],
+      "safety": "MAPA: sem limite máximo. UE: até 2.500 mg/kg da ração completa, como ácido sórbico; a dose de um suplemento fica muito abaixo.",
+      "verdict": "aditivo/veículo: conservante, permitido pelo MAPA e pela UE (até 2.500 mg/kg da ração completa). Não é ativo; não há efeito a provar.",
+      "searched": {
+        "date": "2026-12-04",
+        "bases": {
+          "MAPA, lista de 19/11/2026": 1,
+          "Registro de Aditivos da UE": 1,
+          "EUR-Lex": 1,
+          "Perplexity": 1
+        },
+        "terms": "sorbato de potássio; potassium sorbate feed additive preservative",
+        "unique": 3,
+        "kept": "MAPA (conservante), registro da UE e Reg. (UE) 2022/415"
       },
       "evidence": "não se aplica",
       "effectiveDose": null,

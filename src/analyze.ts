@@ -218,6 +218,12 @@ export function analyze(label: Label, ctxIn?: Ctx | null): Report {
     ...label.qualitative.map((name) => ({ it: { name, amount: null, unit: null } as Item, qual: true })),
   ].map((r) => ({ ...r, q: perDose(r.it, label), nut: nutrientOf(r.it.name), act: matchActive(r.it.name, productText) }));
 
+  // A max line whose min line is also declared is the same ingredient: count and judge it once, by the minimum.
+  const isMax = (it: Item) => it.kind === "max" || /\bmax(imo)?\b/.test(norm(it.name));
+  const base = (it: Item) => norm(it.name).replace(/\(?\b(min|max)(imo)?\b\.?\)?/g, "").trim();
+  const minNames = new Set(label.items.filter((it) => !isMax(it)).map(base));
+  const maxOfMin = (it: Item) => isMax(it) && minNames.has(base(it));
+
   const supp: Partial<Record<Nutrient, number>> = {};
   const present = new Set<string>();
   let mass = 0, activeMass = 0;
@@ -241,7 +247,7 @@ export function analyze(label: Label, ctxIn?: Ctx | null): Report {
     if (nut?.n === "ca") { caMin ||= it.kind === "min"; caMax ||= it.kind === "max"; }
 
     const pureElement = nut && MINERAL.has(nut.n) && nut.f == null && !nut.salt;
-    if (q?.u === "g" && !GUARANTEE.test(t) && !pureElement) {
+    if (q?.u === "g" && !GUARANTEE.test(t) && !pureElement && !maxOfMin(it)) {
       mass += q.v;
       if (!EXCIPIENT.test(t) && act?.kind !== "aditivo") activeMass += q.v;
     }
@@ -334,8 +340,11 @@ export function analyze(label: Label, ctxIn?: Ctx | null): Report {
   }
 
   // ---------- evidence for actives outside the NRC
-  for (const { it, q, nut, act } of rows) {
+  // One finding per active: a quantified line stands for the composition list.
+  const quantified = new Set(rows.filter((r) => !r.qual && r.act).map((r) => r.act!.id));
+  for (const { it, qual, q, nut, act } of rows) {
     if (!act) continue;
+    if ((qual && quantified.has(act.id)) || maxOfMin(it)) continue;
     if (act.kind === "aditivo") {
       const refs = act.studies.map(studyRef);
       refs.forEach((r) => sources.add(r));

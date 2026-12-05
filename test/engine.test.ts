@@ -219,6 +219,28 @@ describe("label names that had no entry (2026-12-04)", () => {
   });
 });
 
+describe("joint label names that had no entry (2026-12-04, round 3)", () => {
+  const items = [
+    { name: "Glicosamina (mín.)", amount: 15, unit: "g", kind: "min" },
+    { name: "Glicosamina (máx.)", amount: 18, unit: "g", kind: "max" },
+    { name: "Sulfato de condroitina (mín.)", amount: 3, unit: "g", kind: "min" },
+  ];
+  const qualitative = ["Hidrocloreto de Glicosamina", "Sulfato de Condroitina", "Glicosídeos de Esteviol", "Corante Caramelo", "Goma Xantana", "Sorbato de Potássio"];
+  const label: Label = { name: "T", species: "equino", category: "equino adulto (500 kg)", doseG: 30, basis: "dose", items, qualitative, claims: [] };
+  test("every name is recognized and each active gets one evidence finding", () => {
+    const f = analyze(label).findings;
+    expect(f.filter((x) => x.text.includes("sem registro")).map((x) => x.item)).toEqual([]);
+    expect(matchActive("Hidrocloreto de Glicosamina")?.id).toBe("glicosamina");
+    expect(matchActive("Sulfato de condroitina (mín.)")?.id).toBe("condroitina");
+    expect(matchActive("Aroma de caramelo")?.id).not.toBe("corante-caramelo");
+    expect(f.filter((x) => x.active === "glicosamina").map((x) => x.item)).toEqual(["Glicosamina (mín.)"]);
+    expect(f.filter((x) => x.active === "condroitina").map((x) => x.item)).toEqual(["Sulfato de condroitina (mín.)"]);
+    for (const id of ["glicosideos-esteviol", "corante-caramelo", "goma-xantana", "sorbato-potassio"])
+      expect(f.find((x) => x.active === id)?.bucket).toBe("correto");
+    expect(f.some((x) => x.text.includes("passa da dose"))).toBe(false); // 15 g + 3 g, the 18 g max line is the same glucosamine
+  });
+});
+
 describe("evidence review", () => {
   test("a study in another species is flagged in the reference, and findings carry the extrapolation", () => {
     const met = matchActive("DL-Metionina")!;
