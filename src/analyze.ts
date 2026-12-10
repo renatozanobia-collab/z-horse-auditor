@@ -104,6 +104,15 @@ export function nutrientOf(name: string): { n: Nutrient; f: number | null; salt:
   return null;
 }
 
+export type Recognized = { status: "ficha" | "aditivo" | "nutriente" | "sem ficha"; entry?: string };
+/** What the analysis does with an ingredient name: its evidence entry, an additive or vehicle, an NRC nutrient, or "sem registro". */
+export function recognize(name: string): Recognized {
+  const a = matchActive(name), t = norm(name);
+  if (a) return { status: a.kind === "aditivo" ? "aditivo" : "ficha", entry: a.id };
+  if (nutrientOf(name)) return { status: "nutriente" };
+  return EXCIPIENT.test(t) || GUARANTEE.test(t) ? { status: "aditivo" } : { status: "sem ficha" };
+}
+
 type Qty = { v: number; u: "g" | "UI" | "UFC" };
 const MASS: Record<string, number> = { kg: 1000, g: 1, mg: 1e-3, mcg: 1e-6, "µg": 1e-6, ug: 1e-6, mL: 1, ml: 1 };
 

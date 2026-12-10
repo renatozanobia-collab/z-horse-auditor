@@ -2,7 +2,8 @@
 // Locally it listens on 127.0.0.1 only; online (HOST=0.0.0.0, see Dockerfile) it refuses to start without AUDITOR_PASSWORD.
 import evidence from "./data/evidence.json";
 import labels from "./fixtures/labels.json";
-import { analyze, type Label } from "./src/analyze";
+import market from "./data/market.json";
+import { analyze, type Label, recognize } from "./src/analyze";
 import { denied } from "./src/auth";
 import type { Ctx } from "./src/nrc";
 import { reportPdf } from "./src/pdf";
@@ -17,6 +18,9 @@ const fail = (status: number, error: string) => Response.json({ error }, { statu
 const guard = (handler: (req: Request) => Response | Promise<Response>) => (req: Request) => denied(req, PASSWORD) ?? handler(req);
 const page = (name: string) => guard(() => new Response(Bun.file(`${import.meta.dir}/public/${name}.html`)));
 
+// The bank's answer for each market active, computed once per start so new evidence entries show up after a deploy.
+const marketView = { ...market, actives: market.actives.map((a) => ({ ...a, ...recognize(a.name) })) };
+
 const server = Bun.serve({
   port: Number(process.env.PORT ?? 3090),
   hostname: HOST,
@@ -24,7 +28,9 @@ const server = Bun.serve({
     "/": page("index"),
     "/evidencias": page("evidencias"),
     "/revisao": page("revisao"),
+    "/mercado": page("mercado"),
     "/api/labels": guard(() => Response.json(labels)),
+    "/api/market": guard(() => Response.json(marketView)),
     "/api/evidence": guard(() => Response.json(evidence)),
     "/api/read": {
       POST: guard(async (req) => {

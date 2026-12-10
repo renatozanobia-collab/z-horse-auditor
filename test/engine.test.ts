@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test";
 import labelsJson from "../fixtures/labels.json";
-import { analyze, matchActive, nutrientOf, qty, studyRef, type Bucket, type Label } from "../src/analyze";
+import { analyze, matchActive, nutrientOf, qty, recognize, studyRef, type Bucket, type Label } from "../src/analyze";
 import { bodyWeight, requirements } from "../src/nrc";
 
 const labels = labelsJson as unknown as Label[];
@@ -53,6 +53,17 @@ describe("ingredient reading", () => {
     expect(matchActive("Ômega-3 EPA/DHA")?.id).toBe("omega-3");
     expect(matchActive("DHA de microalga")?.id).toBe("dha-garanhao");
     expect(matchActive("Dimetilglicina (DMG)")?.id).toBe("dmg");
+  });
+  test("market inventory status (recognize)", () => {
+    expect(recognize("Biotina")).toEqual({ status: "ficha", entry: "biotina" });
+    expect(recognize("Citrato de magnésio")).toEqual({ status: "ficha", entry: "magnesio-calmante" });
+    expect(recognize("Cloro").status).toBe("nutriente");
+    expect(recognize("Maltodextrina").status).toBe("aditivo");
+    expect(recognize("Sorbato de potássio")).toEqual({ status: "aditivo", entry: "sorbato-potassio" });
+    expect(recognize("Ácido pantotênico (B5)")).toEqual({ status: "ficha", entry: "acido-pantotenico" });
+    expect(recognize("Dióxido de silício")).toEqual({ status: "aditivo", entry: "dioxido-silicio" });
+    expect(recognize("Silício (ácido ortosilícico)")).toEqual({ status: "ficha", entry: "silicio" });
+    expect(recognize("Espirulina").status).toBe("sem ficha");
   });
 });
 

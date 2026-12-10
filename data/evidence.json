@@ -383,6 +383,100 @@
       "extrapolation": "Cavalos adultos; o efeito anti-inflamatório vem de modelo de sobrecarga de oligofrutose. Nada em potro, égua ou atleta."
     },
     {
+      "id": "algas-marinhas",
+      "name": "Algas marinhas (kelp, Ascophyllum, laminária)",
+      "aliases": [
+        "algas marinhas",
+        "alga marinha",
+        "farinha de algas",
+        "farinha de alga",
+        "alga parda",
+        "algas pardas",
+        "kelp",
+        "laminaria",
+        "laminária",
+        "ascophyllum",
+        "ascophyllum nodosum",
+        "seaweed",
+        "fucus"
+      ],
+      "group": "mineral",
+      "claim": "fonte de minerais e iodo; digestão e crescimento",
+      "evidence": "fraca",
+      "effectiveDose": null,
+      "noEffect": [],
+      "studies": [
+        {
+          "ref": "Alferov I, Pak M et al. Siberian Herald of Agricultural Science 2025;55:82-91",
+          "doi": "10.26898/0370-8799-2025-6-8",
+          "country": "não informado",
+          "design": "potros jakutianos em crescimento, controle x laminária na dieta",
+          "dose": "não informada no resumo",
+          "result": "aproveitamento de Ca e P maior (+3,98% e +1,64%), digestibilidade da fibra +1,8% e da MS +1,4%; ganho de peso 5,20 x 3,67 kg no período (estatística informada como 'P ≥ 0,95')",
+          "access": "resumo"
+        },
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos tecnológicos), item 142",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Farinha de alga parda (Ascophyllum nodosum) autorizada como adsorvente de micotoxinas. Macroalgas também constam do Anexo I (item 13); algas calcárias são outra ficha (Lithothamnion)."
+        },
+        {
+          "ref": "UE. Regulamento (UE) 68/2013, Catálogo de matérias-primas para alimentação animal (consolidado em 24/07/2022)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0068-20220724",
+          "design": "norma: catálogo de matérias-primas",
+          "dose": "sem limite máximo",
+          "result": "Farinha de algas (7.1.6: macroalgas vermelhas, pardas ou verdes, secas e moídas) é matéria-prima para todas as espécies; o iodo deve ser declarado acima de 100 mg/kg."
+        },
+        {
+          "ref": "UE. Regulamento de Execução (UE) 2015/861 da Comissão, de 03/06/2015 (aditivos de iodo 3b201, 3b202 e 3b203)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32015R0861",
+          "design": "norma: autorização",
+          "dose": "iodo total até 4 mg/kg da ração completa",
+          "result": "Iodo total na ração completa de equinos: máximo de 4 mg/kg (recomendado 3 mg/kg). O máximo está na autorização dos aditivos de iodo; não conferido se vale para iodo que vem só da alga. O texto marca fim em 24/06/2025, mas o registro ainda lista os três como ativos."
+        },
+        {
+          "ref": "EUA. 21 CFR 582.30 (algas e extratos, GRAS em ração)",
+          "country": "EUA",
+          "access": "texto completo",
+          "url": "https://www.ecfr.gov/current/title-21/section-582.30",
+          "design": "norma: regulamento federal",
+          "dose": "sem limite máximo",
+          "result": "Alga parda (kelp: Laminaria e Nereocystis) consta entre os produtos naturais reconhecidos como seguros (GRAS) em ração."
+        }
+      ],
+      "safety": "Iodo: alga em excesso causou bócio em éguas e potros (Miyazawa 1978, Japão; só o título foi visto). Na UE o iodo total da ração completa de equinos não passa de 4 mg/kg. O rótulo deve declarar o iodo.",
+      "verdict": "Um único estudo (potros jakutianos, revista siberiana) viu melhor aproveitamento de Ca e P e mais ganho de peso com laminária, sem dose informada. O risco a vigiar é o excesso de iodo.",
+      "extrapolation": "Só potros jakutianos em crescimento (país não informado). Nada em adulto, égua gestante ou garanhão. Os ensaios com Ascophyllum nos EUA são misturas com minerais quelatados.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 32,
+          "Europe PMC fora do MEDLINE": 11,
+          "J-STAGE": 8,
+          "Crossref": 4,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1
+        },
+        "terms": "kelp[tiab] OR seaweed*[tiab] OR \"Ascophyllum nodosum\"[tiab] OR \"brown alga*\"[tiab] OR macroalga*[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 49,
+        "kept": "1 mantido (laminária) e 4 normas. Fora: algas calcárias (ficha Lithothamnion), beta-glucanos de alga (ficha beta-glucano), alginato como espessante e algas em ruminantes",
+        "notRead": [
+          "Miyazawa K, Motoyoshi S, Usui K. Nodular goiters of three mares and their foals, induced by feeding excessive amount of seaweed. Nihon Juigaku Zasshi 1978;40(6):749-53. PMID 723109 (sem resumo)",
+          "Boyd et al. J Anim Sci 2020, 2022 e 2024 (resumos de congresso: Ascophyllum com minerais quelatados em cavalos desnutridos; mistura)"
+        ]
+      }
+    },
+    {
       "id": "levedura-viva",
       "name": "Levedura viva (Saccharomyces cerevisiae)",
       "aliases": [
@@ -1223,6 +1317,131 @@
       }
     },
     {
+      "id": "inulina",
+      "name": "Inulina (raiz de chicória, tupinambo)",
+      "aliases": [
+        "inulina",
+        "inulin",
+        "inulina de chicória",
+        "inulina de chicoria",
+        "raiz de chicória",
+        "raiz de chicoria",
+        "chicória",
+        "chicoria",
+        "tupinambo",
+        "tupinambor",
+        "alcachofra-de-jerusalém",
+        "jerusalem artichoke"
+      ],
+      "group": "intestinal",
+      "claim": "prebiótico: microbiota intestinal",
+      "evidence": "fraca",
+      "effectiveDose": {
+        "perKgBW": 0.15,
+        "unit": "g",
+        "duration": "21 dias",
+        "note": "0,15 g/kg PV/dia de FOS + inulina (75 g para 500 kg), vindos de farinha de tupinambo, aumentaram Lactobacillus e a diversidade da microbiota (Alemanha, 12 cavalos). Desfecho só microbiano; o número soma FOS e inulina."
+      },
+      "noEffect": [
+        "Glatter 2017: a mesma dose por 3 semanas não mudou glicose nem insulina."
+      ],
+      "studies": [
+        {
+          "ref": "Glatter M, Borewicz K et al. PLoS One 2019;14:e0220553",
+          "pmid": "31393892",
+          "doi": "10.1371/journal.pone.0220553",
+          "country": "Alemanha",
+          "n": 12,
+          "duration": "21 dias",
+          "design": "cavalos adultos, placebo x farinha de tupinambo (FOS + inulina)",
+          "dose": "0,15 g/kg PV/dia de FOS + inulina",
+          "result": "Lactobacillus maior e Streptococcus menor no estômago (P<0,05); no intestino grosso Lactobacillus maior e fibrolíticas menores; diversidade maior",
+          "access": "resumo"
+        },
+        {
+          "ref": "Bachmann M, Glatter M et al. J Equine Vet Sci 2021;105:103731",
+          "pmid": "34607684",
+          "doi": "10.1016/j.jevs.2021.103731",
+          "country": "Alemanha",
+          "n": 12,
+          "duration": "20 dias",
+          "design": "mesmo modelo: farinha de tupinambo x placebo, digesta do estômago",
+          "dose": "dose prebiótica de FOS + inulina (o resumo não dá o número)",
+          "result": "açúcares e frutanos sumiram mais no estômago com o prebiótico, ligado a mais ácido butírico",
+          "access": "resumo"
+        },
+        {
+          "ref": "Glatter M, Bochnia M et al. J Anim Physiol Anim Nutr (Berl) 2017;101 Suppl 1:69-78",
+          "pmid": "28627061",
+          "doi": "10.1111/jpn.12669",
+          "country": "Alemanha",
+          "n": 6,
+          "duration": "3 semanas",
+          "design": "éguas, cruzado: farinha de tupinambo x placebo",
+          "dose": "0,15 g/kg PV/dia de FOS + inulina",
+          "result": "glicose e insulina sem mudança",
+          "access": "resumo"
+        },
+        {
+          "ref": "Crawford C, Sepulveda MF et al. J Anim Sci 2007;85:2949-58",
+          "pmid": "17591708",
+          "doi": "10.2527/jas.2006-600",
+          "country": "Reino Unido",
+          "n": 11,
+          "design": "pôneis, aumento moderado de frutano (inulina) imitando o pasto",
+          "dose": "3 g/kg PV/dia",
+          "result": "pH fecal de 6,89 para 6,18; triptamina e tiramina maiores (aminas ligadas à laminite)",
+          "access": "resumo"
+        },
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos zootécnicos), item 263",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Inulina autorizada como prebiótico (CAS 9005-80-5); solúveis de raiz de chicória também (270). Polpa, raiz, solúveis e sementes de chicória são ingredientes (Anexo I, 85 a 88)."
+        },
+        {
+          "ref": "UE. Regulamento (UE) 68/2013, Catálogo de matérias-primas para alimentação animal (consolidado em 24/07/2022)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0068-20220724",
+          "design": "norma: catálogo de matérias-primas",
+          "dose": "sem limite máximo",
+          "result": "Inulina (4.4.9: frutano de raiz de chicória, ênula ou tupinambo) é matéria-prima para todas as espécies; a bruta pode ter até 1% de sulfato e 0,5% de sulfito. Não consta como aditivo."
+        },
+        {
+          "ref": "EUA. 21 CFR 582.20 (óleos essenciais e extratos naturais, GRAS em ração)",
+          "country": "EUA",
+          "access": "texto completo",
+          "url": "https://www.ecfr.gov/current/title-21/section-582.20",
+          "design": "norma: regulamento federal",
+          "dose": "-",
+          "result": "Chicória (Cichorium intybus) consta como extrato natural seguro (GRAS); inulina não tem seção própria no 21 CFR."
+        }
+      ],
+      "safety": "Com 3 g/kg PV/dia a inulina acidificou as fezes e subiu aminas ligadas à laminite (Crawford 2007). Cuidado em pôneis e em cavalos com risco de laminite.",
+      "verdict": "Base de 0,15 g/kg PV/dia de FOS + inulina (≈75 g para 500 kg) por 21 dias, de estudos alemães com desfecho só de microbiota. Doses de rótulo de poucos gramas ficam muito abaixo. Em dose alta, risco de acidose do intestino grosso.",
+      "extrapolation": "Cavalos adultos e éguas (Alemanha) e pôneis (Reino Unido, 3 g/kg PV/dia). Nada em potro, égua gestante ou atleta. Para FOS isolado vale a ficha de FOS.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 86,
+          "Europe PMC fora do MEDLINE": 10,
+          "J-STAGE": 4,
+          "Crossref": 6,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1
+        },
+        "terms": "inulin[tiab] OR chicory[tiab] OR Cichorium[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 98,
+        "kept": "4 mantidos (Alemanha 3, Reino Unido) e 3 normas. Fora: Borer 2012 (inulina como teste diagnóstico de carboidrato em pôneis laminíticos), inulina como marcador de filtração renal (injetada) e estudos in vitro com fezes"
+      }
+    },
+    {
       "id": "fos-metabolico",
       "name": "Frutoligossacarídeos (scFOS) para cavalo obeso ou com resistência à insulina",
       "aliases": [
@@ -1672,7 +1891,11 @@
         "magnésio aspartato",
         "magnesio aspartato",
         "aspartato de magnésio",
-        "aspartato de magnesio"
+        "aspartato de magnesio",
+        "citrato de magnésio",
+        "citrato de magnesio",
+        "bisglicinato de magnésio",
+        "bisglicinato de magnesio"
       ],
       "group": "calmante",
       "claim": "reduzir reatividade e comportamento de estresse",
@@ -2799,6 +3022,498 @@
       }
     },
     {
+      "id": "yucca",
+      "name": "Yucca (Yucca schidigera)",
+      "aliases": [
+        "yucca",
+        "yucca schidigera",
+        "extrato de yucca",
+        "yucca em pó",
+        "mojave yucca"
+      ],
+      "group": "articular",
+      "claim": "conforto articular e muscular; menos amônia no esterco",
+      "evidence": "nenhuma",
+      "effectiveDose": null,
+      "noEffect": [
+        "Nenhum estudo testou a yucca sozinha em equinos; os achados são misturas (com feno-grego, ou com minerais, levedura e probiótico)."
+      ],
+      "studies": [
+        {
+          "ref": "Suagee-Bedore JK, Shen Y et al. J Equine Vet Sci 2021;101:103455",
+          "pmid": "33993938",
+          "doi": "10.1016/j.jevs.2021.103455",
+          "country": "EUA",
+          "n": 20,
+          "duration": "28 dias",
+          "design": "cavalos destreinados em início de treino, controle x DigestaWell NRG (Yucca schidigera + feno-grego): mistura",
+          "dose": "200 g/dia do produto (teor de yucca não informado no resumo)",
+          "result": "nos suplementados, TNF-α menor (P=0,016) e lactato com tendência (P=0,058) frente ao próprio período 1, não frente ao controle; dor muscular após o exercício menor (P=0,031); não isola a yucca",
+          "access": "resumo"
+        },
+        {
+          "ref": "Miller R, Bedore J, Thompson K. J Anim Sci 2019;97(Supl.):30 (resumo de congresso 93)",
+          "doi": "10.1093/jas/skz053.066",
+          "country": "não informado",
+          "n": 10,
+          "duration": "4 semanas",
+          "design": "cavalos em condicionamento (5) x cavalos parados com suplemento de yucca + feno-grego (5); sem placebo",
+          "dose": "não informada no resumo",
+          "result": "lactato 2 h após o exercício diferiu entre os grupos (P<0,001); sem grupo placebo, não isola a yucca",
+          "access": "resumo"
+        },
+        {
+          "ref": "Gordon ME, Edwards MS et al. J Anim Sci 2013;91:3899-908",
+          "pmid": "23908163",
+          "doi": "10.2527/jas.2013-6122",
+          "country": "EUA",
+          "design": "cavalos em manutenção; minerais quelatados, Se orgânico, cultura de levedura, microrganismos e yucca juntos (mistura)",
+          "dose": "não informada no resumo",
+          "duration": "não informada no resumo",
+          "result": "digestibilidade sem efeito; não isola a levedura",
+          "access": "resumo"
+        },
+        {
+          "ref": "Gordon ME, Edwards MS et al. J Anim Sci 2013;91:3909-16",
+          "pmid": "23881677",
+          "doi": "10.2527/jas.2012-6123",
+          "country": "EUA",
+          "design": "mesma mistura de Gordon 2013 (minerais quelatados, Se de levedura, cultura de levedura, microrganismos e yucca), balanço mineral",
+          "dose": "não informada no resumo",
+          "result": "Zn e Co fecais maiores, excreção de Se menor; não isola a yucca",
+          "access": "resumo"
+        },
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo I (ingredientes), item 285",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Yucca spp. in natura ou desidratada é ingrediente. Também consta como adsorvente de odor (tecnológicos 139 e 422) e aromatizante (sensoriais 192, 255 e 305); como zootécnico (252) só para aves e camarão."
+        },
+        {
+          "ref": "UE. Regulamento de Execução (UE) 2025/2575 da Comissão, de 18/12/2025 (retira aditivos aromatizantes)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502575",
+          "design": "norma: retirada do registro",
+          "dose": "retirada como aditivo",
+          "result": "Tintura de Yucca schidigera retirada como aditivo: estoque do aditivo até 08/01/2027, pré-misturas até 08/04/2027 e ração até 08/01/2028. Extrato, concentrado e resíduos já tinham saído pelo Reg. 2021/758 (transição até 30/05/2023)."
+        },
+        {
+          "ref": "UE. Regulamento (UE) 68/2013, Catálogo de matérias-primas para alimentação animal (consolidado em 24/07/2022)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0068-20220724",
+          "design": "norma: catálogo de matérias-primas",
+          "dose": "sem limite máximo",
+          "result": "Yucca Mojave (caule em pó, 7.12.1) e suco de yucca (7.12.2) seguem como matérias-primas para todas as espécies."
+        },
+        {
+          "ref": "EUA. 21 CFR 172.510 (aromatizantes naturais em alimento humano)",
+          "country": "EUA",
+          "access": "texto completo",
+          "url": "https://www.ecfr.gov/current/title-21/section-172.510",
+          "design": "norma: regulamento federal",
+          "dose": "-",
+          "result": "Yucca schidigera (Mohave) consta só como aromatizante natural de alimento humano; a busca no 21 CFR não achou seção de ração."
+        }
+      ],
+      "safety": "Nenhum efeito adverso relatado nas misturas. UE: tintura e extrato retirados como aditivo (2021 e 2025); a planta em pó e o suco seguem como matéria-prima. MAPA: como zootécnico só para aves e camarão.",
+      "verdict": "Sem estudo de yucca sozinha em equinos. As misturas com feno-grego reduziram TNF-α (frente ao período anterior dos mesmos cavalos) e dor muscular após exercício em cavalos destreinados, mas não isolam a yucca. O efeito sobre a amônia do esterco está num capítulo de livro de 2012 sem resumo, não lido.",
+      "extrapolation": "Só misturas, em cavalos adultos nos EUA (exercício e digestibilidade). Nada em potro, égua gestante ou garanhão. Dado de outra espécie não serve de referência.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 6,
+          "Europe PMC fora do MEDLINE": 4,
+          "J-STAGE": 4,
+          "Crossref": 8,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1
+        },
+        "terms": "yucca[tiab] OR schidigera[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 13,
+        "kept": "4 mantidos (todos misturas, EUA) e 4 normas. Fora: Williams 2008 (revisão já citada em gengibre) e yucca em ruminantes, suínos e aves",
+        "notRead": [
+          "Warren HE, Codner L. Effect of yucca (Yucca schidigera) on ammonia levels from equine excreta in the stable. In: Forages and grazing in horse nutrition. Wageningen Academic; 2012. p. 343-346. doi 10.3920/9789086867554_047 (sem resumo)",
+          "Resumo PSXVI-2, J Anim Sci 2018 (DigestaWell NRG e insulina; sem texto lido)"
+        ]
+      }
+    },
+    {
+      "id": "harpagofito",
+      "name": "Harpagófito (garra-do-diabo)",
+      "aliases": [
+        "harpagofito",
+        "harpagófito",
+        "harpagophytum",
+        "harpagophytum procumbens",
+        "garra do diabo",
+        "garra-do-diabo",
+        "devil's claw",
+        "devils claw",
+        "harpagosídeo",
+        "harpagosideo",
+        "harpagoside"
+      ],
+      "group": "articular",
+      "claim": "dor e inflamação articular",
+      "evidence": "nenhuma",
+      "effectiveDose": null,
+      "noEffect": [
+        "Nenhum estudo de eficácia em equinos; o único achado é de farmacocinética."
+      ],
+      "studies": [
+        {
+          "ref": "Axmann S, Hummel K et al. J Vet Pharmacol Ther 2019;42:37-44",
+          "pmid": "30242850",
+          "doi": "10.1111/jvp.12716",
+          "country": "Áustria",
+          "n": 6,
+          "design": "cavalos, farmacocinética: dose única de extrato por sonda nasogástrica",
+          "dose": "5 e 10 mg/kg de harpagosídeo",
+          "result": "harpagosídeo detectável no plasma até 9 h; Cmáx 25,59 e 55,46 ng/mL",
+          "access": "resumo"
+        },
+        {
+          "ref": "UE. Regulamento de Execução (UE) 2025/2575 da Comissão, de 18/12/2025 (retira aditivos aromatizantes)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502575",
+          "design": "norma: retirada do registro",
+          "dose": "extrato retirado",
+          "result": "Extrato de Harpagophytum procumbens retirado como aditivo aromatizante, com os mesmos prazos da yucca (ração até 08/01/2028). A tintura segue como 'produto existente', com reavaliação pendente."
+        }
+      ],
+      "safety": "Sem dado de segurança em equinos além da farmacocinética. Não consta da lista do MAPA nem do 21 CFR. UE: extrato retirado como aditivo (2025).",
+      "verdict": "Sem efeito demonstrado em equinos: só se sabe que o harpagosídeo é absorvido e fica no plasma por até 9 h. Não consta da lista de ingredientes e aditivos do MAPA.",
+      "extrapolation": "Sem estudo em equinos para esta alegação; nada a extrapolar. Dado de outra espécie não serve de referência.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 8,
+          "Europe PMC fora do MEDLINE": 1,
+          "J-STAGE": 6,
+          "Crossref": 6,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1
+        },
+        "terms": "\"devil's claw\"[tiab] OR \"devils claw\"[tiab] OR Harpagophytum[tiab] OR harpagoside[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 16,
+        "kept": "1 mantido (Áustria, farmacocinética) e 1 norma. MAPA e 21 CFR: sem registro. Fora: harpagófito em cães, ratos e gente"
+      }
+    },
+    {
+      "id": "asu",
+      "name": "ASU (insaponificáveis de abacate e soja)",
+      "aliases": [
+        "asu",
+        "insaponificáveis de abacate e soja",
+        "insaponificaveis de abacate e soja",
+        "insaponificáveis de abacate",
+        "insaponificaveis de abacate",
+        "avocado soybean unsaponifiables",
+        "avocado/soybean unsaponifiables",
+        "avocado soy unsaponifiables",
+        "piascledine"
+      ],
+      "group": "articular",
+      "claim": "proteção da cartilagem",
+      "evidence": "fraca",
+      "effectiveDose": null,
+      "noEffect": [
+        "Kawcak 2007: ASU não mudou dor nem claudicação na artrose induzida.",
+        "Harbowy 2026: mistura com 2,1 g de ASU (com glicosamina, condroitina e MSM) sem efeito na passada de capões idosos."
+      ],
+      "studies": [
+        {
+          "ref": "Kawcak CE, Frisbie DD et al. Am J Vet Res 2007;68:598-604",
+          "pmid": "17542691",
+          "doi": "10.2460/ajvr.68.6.598",
+          "country": "EUA",
+          "n": 16,
+          "duration": "70 dias",
+          "design": "osteoartrite induzida no carpo (fragmento osteocondral), placebo x ASU (abacate:soja 1:2) em 6 mL de melaço, 1×/dia",
+          "dose": "ASU Vetoquinol/Evsco; gramas não informadas nem no método (via Perplexity)",
+          "result": "dor e claudicação sem efeito; menos erosão da cartilagem e menos hemorragia sinovial; síntese de GAG da cartilagem maior",
+          "access": "resumo"
+        },
+        {
+          "ref": "Harbowy RM, Robison CI et al. Animals (Basel) 2026;16:10.3390/ani16081230",
+          "pmid": "42071996",
+          "doi": "10.3390/ani16081230",
+          "country": "EUA",
+          "n": 40,
+          "access": "texto completo",
+          "duration": "6 semanas",
+          "design": "capões de 18 anos (média) com claudicação crônica grau 2 a 4, placebo x suplemento articular (Cosequin ASU)",
+          "dose": "32,4 g/dia por 4 semanas e 16,2 g/dia por 2 (cavalos de 272 a 544 kg); cada 32,4 g: 14,4 g de glicosamina HCl, 2,4 g de condroitina, 10 g de MSM, 2,1 g de ASU e 0,56 g de boswellia",
+          "result": "comprimento da passada, grau de claudicação e simetria sem efeito do tratamento; só efeito do dia"
+        },
+        {
+          "ref": "Freitas MS, Pereira AHB et al. Toxicon 2022;219:106921",
+          "pmid": "36122667",
+          "doi": "10.1016/j.toxicon.2022.09.007",
+          "country": "Brasil",
+          "design": "suspeita de intoxicação natural por folhas e frutos de abacate em cavalos (Brasil)",
+          "dose": "-",
+          "result": "fibrose do coração; persina nas folhas, sementes e polpa; os autores dizem que a causa ainda precisa de experimento. Não é o ASU purificado",
+          "access": "resumo"
+        },
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo I (ingredientes), item 255",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "-",
+          "result": "Consta só o óleo da semente de abacate; insaponificáveis de abacate e soja (ASU) não constam da lista."
+        },
+        {
+          "ref": "Comissão Europeia. Registro de Aditivos para Alimentação Animal (Reg. (CE) 1831/2003) e UE. Regulamento (UE) 68/2013, Catálogo de matérias-primas para alimentação animal (consolidado em 24/07/2022)",
+          "country": "União Europeia",
+          "access": "resumo",
+          "url": "https://ec.europa.eu/food/food-feed-portal/screen/feed-additives/search",
+          "design": "norma: consulta ao registro",
+          "dose": "-",
+          "result": "ASU não consta do registro de aditivos nem do catálogo de matérias-primas."
+        }
+      ],
+      "safety": "Sem efeito adverso relatado com ASU em 70 dias. O abacate inteiro (folha e fruto) é suspeito de causar lesão do coração em cavalos (Freitas 2022, Brasil; causa ainda não provada); o ASU é fração purificada do óleo. Não consta das listas do MAPA e da UE.",
+      "verdict": "Um estudo (EUA) com artrose induzida mostrou menos dano na cartilagem, sem melhora de dor nem de claudicação, e sem dose em gramas publicada. Sem dose eficaz estabelecida.",
+      "extrapolation": "Cavalos adultos com artrose induzida (EUA) e capões idosos (EUA, mistura). Nada em potro, égua gestante ou garanhão. Dado de gente ou de coelho não serve de referência.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 15,
+          "Europe PMC fora do MEDLINE": 6,
+          "J-STAGE": 4,
+          "Crossref": 4,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1,
+          "Perplexity": 1
+        },
+        "terms": "avocado[tiab] OR unsaponifiable*[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 26,
+        "kept": "2 mantidos (EUA), 1 de intoxicação por abacate (Brasil) e 2 normas. Fora: óleo de abacate (não é ASU), revisões e ASU em coelho e gente",
+        "notRead": [
+          "Resumo de congresso de 2006 do mesmo grupo de Kawcak (sem texto lido)"
+        ]
+      }
+    },
+    {
+      "id": "mexilhao-verde",
+      "name": "Mexilhão-de-lábios-verdes (Perna canaliculus)",
+      "aliases": [
+        "mexilhão verde",
+        "mexilhao verde",
+        "mexilhão de lábios verdes",
+        "mexilhao de labios verdes",
+        "mexilhão-de-lábios-verdes",
+        "perna canaliculus",
+        "green lipped mussel",
+        "green-lipped mussel",
+        "glm",
+        "biolane"
+      ],
+      "group": "articular",
+      "claim": "conforto articular",
+      "evidence": "fraca",
+      "effectiveDose": {
+        "perKgBW": 0.025,
+        "unit": "g",
+        "duration": "56 dias",
+        "note": "25 mg/kg PV/dia de pó liofilizado (≈12,5 g para 500 kg) por 56 dias reduziu claudicação e dor na artrose do boleto (Nova Zelândia, 26 cavalos). Estudo único com o pó isolado."
+      },
+      "noEffect": [],
+      "studies": [
+        {
+          "ref": "Cayzer J, Hedderley D et al. Equine Vet J 2012;44:393-8",
+          "pmid": "21883418",
+          "doi": "10.1111/j.2042-3306.2011.00455.x",
+          "country": "Nova Zelândia",
+          "n": 26,
+          "duration": "56 dias",
+          "design": "cavalos com claudicação por artrose do boleto, placebo, duplo-cego, cruzado parcial",
+          "dose": "25 mg/kg PV/dia de pó liofilizado de mexilhão (Biolane LPPC)",
+          "result": "claudicação menor (P<0,001), flexão melhor (P<0,001) e dor articular menor (P=0,014) que o placebo",
+          "access": "resumo"
+        },
+        {
+          "ref": "Pearson W, Orth MW et al. Am J Vet Res 2009;70:848-61",
+          "pmid": "19566470",
+          "doi": "10.2460/ajvr.70.7.848",
+          "country": "Canadá",
+          "design": "mistura (mexilhão, cartilagem de tubarão, abalone e lipídio de Biota orientalis): segurança e desafio com IL-1β intra-articular",
+          "dose": "até 75 g/dia por 84 dias (segurança; o método do resumo diz mg, o resultado diz g); 15 g/dia no desafio",
+          "result": "sem efeito adverso; após IL-1β, PGE2 e GAG do líquido sinovial não subiram nos suplementados; não isola o mexilhão",
+          "access": "resumo"
+        },
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo I (ingredientes), item 174",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Carne de mexilhão de lábios verdes (Perna canaliculus) é ingrediente autorizado."
+        },
+        {
+          "ref": "Comissão Europeia. Registro de Aditivos para Alimentação Animal (Reg. (CE) 1831/2003) e UE. Regulamento (UE) 68/2013, Catálogo de matérias-primas para alimentação animal (consolidado em 24/07/2022)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0068-20220724",
+          "design": "norma: catálogo de matérias-primas",
+          "dose": "-",
+          "result": "Não consta como aditivo. O catálogo só tem o genérico 'farinha de moluscos' (10.8.1); Perna canaliculus não aparece pelo nome. Regras de subprodutos animais não conferidas."
+        }
+      ],
+      "safety": "Sem efeito adverso em 56 dias (Cayzer 2012) nem com até 75 g/dia de mistura por 84 dias (Pearson 2009). Pessoas e animais alérgicos a frutos do mar: cuidado no manuseio.",
+      "verdict": "Base de 25 mg/kg PV/dia (≈12,5 g para 500 kg) por 56 dias, de um ensaio controlado e cego na Nova Zelândia com melhora clínica. Estudo único; a outra prova é mistura.",
+      "extrapolation": "Cavalos adultos com artrose do boleto (Nova Zelândia) e cavalos sadios com mistura (Canadá). Nada em potro, égua gestante ou garanhão. Dado de cão ou de gente não serve de referência.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 83,
+          "Europe PMC fora do MEDLINE": 14,
+          "J-STAGE": 6,
+          "Crossref": 3,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1
+        },
+        "terms": "\"green-lipped mussel\"[tiab] OR \"green lipped mussel\"[tiab] OR \"Perna canaliculus\"[tiab] OR mussel[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 102,
+        "kept": "2 mantidos (Nova Zelândia, Canadá) e 2 normas. Fora: revisão de 2018 (Eason), mexilhão em cães e gente, e o mexilhão como alimento humano"
+      }
+    },
+    {
+      "id": "silicio",
+      "name": "Silício (ácido ortossilícico)",
+      "aliases": [
+        "silício",
+        "silicio",
+        "ácido ortossilícico",
+        "acido ortossilicico",
+        "ácido ortosilícico",
+        "acido ortosilicico",
+        "ortossilícico",
+        "ortossilicico",
+        "silício orgânico",
+        "silicio organico",
+        "silício biodisponível",
+        "monometilsilanotriol",
+        "orthosilicic acid",
+        "ch-osa",
+        "silicon"
+      ],
+      "group": "articular",
+      "claim": "ossos, articulações e casco",
+      "evidence": "contrária",
+      "effectiveDose": null,
+      "noEffect": [
+        "Pritchard 2020: silício com colágeno por 84 dias não melhorou claudicação, radiografia nem marcadores sinoviais.",
+        "Lang 2001: silício nas éguas subiu o Si do leite e do potro, sem efeito no metabolismo ósseo dos potros (P>0,36)."
+      ],
+      "studies": [
+        {
+          "ref": "Pritchard A, Nielsen BD et al. J Anim Sci 2020;98:10.1093/jas/skaa377",
+          "pmid": "33216909",
+          "doi": "10.1093/jas/skaa377",
+          "country": "EUA",
+          "n": 10,
+          "duration": "84 dias",
+          "design": "Standardbreds castrados adultos, controle x suplemento de silício com colágeno",
+          "dose": "0,3 g do suplemento/100 kg PV/dia",
+          "result": "claudicação, radiografia e marcadores de colágeno do líquido sinovial sem melhora",
+          "access": "resumo"
+        },
+        {
+          "ref": "O'Connor CI, Nielsen BD et al. J Anim Physiol Anim Nutr (Berl) 2008;92:173-81",
+          "pmid": "18336414",
+          "doi": "10.1111/j.1439-0396.2007.00724.x",
+          "country": "EUA",
+          "n": 8,
+          "design": "cavalos, balanço mineral: controle x silicato de sódio e alumínio (SA) x ácido ortossilícico (OSA)",
+          "dose": "SA 200 g/dia ou OSA 28,6 mL/dia",
+          "result": "OSA aumentou a retenção de Ca e de boro e o Si do plasma, com tendência de maior retenção de Si (P=0,054); SA aumentou a digestão de Ca e trouxe alumínio",
+          "access": "resumo"
+        },
+        {
+          "ref": "Lang KJ, Nielsen BD et al. J Anim Sci 2001;79:2627-33",
+          "pmid": "11721842",
+          "doi": "10.2527/2001.79102627x",
+          "country": "EUA",
+          "n": 12,
+          "design": "pares égua-potro árabes, controle x silício na dieta das éguas",
+          "dose": "não informada no trecho lido do resumo",
+          "result": "Si maior no plasma e no leite das éguas e no plasma dos potros (P<0,01); metabolismo ósseo dos potros sem efeito (P>0,36)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Nielsen BD. Animals (Basel) 2023;13:10.3390/ani13050789",
+          "pmid": "36899647",
+          "doi": "10.3390/ani13050789",
+          "country": "EUA",
+          "design": "revisão sobre osso de cavalos em treino de corrida e atletas",
+          "dose": "-",
+          "result": "no estudo com silício o conteúdo mineral ósseo caiu, efeito ligado ao confinamento em baia",
+          "access": "resumo"
+        },
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos nutricionais), item 149",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Óxido de silício autorizado com garantia de silício. Ácido ortossilícico não consta pelo nome."
+        },
+        {
+          "ref": "Comissão Europeia. Registro de Aditivos para Alimentação Animal (Reg. (CE) 1831/2003) e UE. Regulamento (UE) 68/2013, Catálogo de matérias-primas para alimentação animal (consolidado em 24/07/2022)",
+          "country": "União Europeia",
+          "access": "resumo",
+          "url": "https://ec.europa.eu/food/food-feed-portal/screen/feed-additives/search",
+          "design": "norma: consulta ao registro",
+          "dose": "-",
+          "result": "Ácido ortossilícico (inclusive estabilizado com colina) não consta como aditivo nem como matéria-prima; o catálogo só traz minerais de silício (atapulgita, quartzo, cristobalita, 11.7.1 a 11.7.3)."
+        }
+      ],
+      "safety": "Sem efeito adverso relatado. Silicatos de alumínio trazem alumínio à dieta (O'Connor 2008). UE: ácido ortossilícico precisaria de autorização nova.",
+      "verdict": "Contra a alegação: o silício chega ao sangue, ao leite e ao potro, mas não melhorou claudicação, osso nem marcadores articulares nos ensaios com cavalos.",
+      "extrapolation": "Standardbreds adultos (EUA), éguas árabes e potros (EUA) e cavalos em balanço mineral (EUA). Nada em atleta em prova ou casco. Dado de outra espécie não serve de referência.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 152,
+          "Europe PMC fora do MEDLINE": 13,
+          "J-STAGE": 18,
+          "Crossref": 6,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1
+        },
+        "terms": "silicon[tiab] OR \"silicic acid\"[tiab] OR \"orthosilicic\"[tiab] OR \"zeolite A\"[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 180,
+        "kept": "4 mantidos (EUA) e 2 normas. O dióxido de silício (veículo) tem ficha própria. Fora: silicose e pneumoconiose por sílica inalada, zeólita como adsorvente de micotoxina e silicone de implante",
+        "notRead": [
+          "Lang KJ et al. J Equine Vet Sci 2001 (zeólita A sódica em potros de 1 ano; sem resumo)",
+          "Nielsen BD et al. J Equine Vet Sci 1993 (zeólita A sódica em cavalos em treino; sem resumo)",
+          "Pritchard A, Nielsen B, Robison C. J Equine Vet Sci 2019;76:83-4 (resumo de congresso do mesmo ensaio de 2020)"
+        ]
+      }
+    },
+    {
       "id": "gengibre",
       "name": "Gengibre (Zingiber officinale)",
       "aliases": [
@@ -2865,6 +3580,258 @@
         "terms": "ginger[tiab] OR \"Zingiber officinale\"[tiab] OR gingerol*[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
         "unique": 39,
         "kept": "2 ensaios de dose única (EUA), 1 revisão"
+      }
+    },
+    {
+      "id": "hortela-mentol",
+      "name": "Hortelã, menta e mentol",
+      "aliases": [
+        "hortelã",
+        "hortela",
+        "hortelã-pimenta",
+        "hortela-pimenta",
+        "menta",
+        "mentol",
+        "l-mentol",
+        "peppermint",
+        "spearmint",
+        "mentha",
+        "mentha piperita",
+        "mentha spicata",
+        "óleo de hortelã",
+        "óleo essencial de menta",
+        "menthol"
+      ],
+      "group": "respiratório",
+      "claim": "respiração e palatabilidade",
+      "evidence": "nenhuma",
+      "effectiveDose": null,
+      "noEffect": [
+        "Nenhum estudo equino de hortelã ou mentol para respiração.",
+        "Pearson 2012: o efeito articular foi com uma menta especial rica em ácido rosmarínico (28 g/dia), não com hortelã comum."
+      ],
+      "studies": [
+        {
+          "ref": "Pearson W, Fletcher RS et al. J Vet Pharmacol Ther 2012;35:495-502",
+          "pmid": "22070392",
+          "doi": "10.1111/j.1365-2885.2011.01343.x",
+          "country": "Canadá",
+          "n": 8,
+          "duration": "24 dias",
+          "design": "cavalos, menta rica em ácido rosmarínico (HRAM, cultivar especial) x controle; LPS intra-articular",
+          "dose": "28,1 g/dia",
+          "result": "PGE2 e GAG do líquido sinovial menores; efeito articular, não respiratório",
+          "access": "resumo"
+        },
+        {
+          "ref": "Van Diest TJ, Kogan CJ et al. J Equine Vet Sci 2021;98:103361",
+          "pmid": "33663710",
+          "doi": "10.1016/j.jevs.2020.103361",
+          "country": "EUA",
+          "n": 40,
+          "duration": "72 h",
+          "design": "cavalos internados: água pura x água com sabor (ração doce, hortelã-pimenta ou eletrólito de maçã)",
+          "dose": "água aromatizada à vontade",
+          "result": "consumo total de água 1,85 vez maior com hortelã (P=0,04), evidência fraca",
+          "access": "resumo"
+        },
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo I (ingredientes), item 309",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Extrato aquoso de hortelã (Mentha spicata) é ingrediente. Aroma, extrato, óleo essencial, oleorresina de menta e mentol são aromatizantes (sensoriais 96, 179, 244, 294 e 509); L-mentol e óleo de Mentha arvensis como zootécnicos só para aves, suínos e bovinos."
+        },
+        {
+          "ref": "UE. Regulamento de Execução (UE) 2025/1400 da Comissão, de 16/07/2025 (óleo essencial de hortelã-pimenta 2b282-eo)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202501400",
+          "design": "norma: autorização",
+          "dose": "óleo: recomendado até 12 mg/kg da ração completa (sem máximo legal)",
+          "result": "Aromatizante para todas as espécies até 06/08/2035; proibido na água de bebida. A tintura (2b282-t, Reg. 2026/1822) tem máximo recomendado de 253 mg/kg para equídeos; o mentol (2b02015, Reg. 2018/245), 25 mg/kg."
+        },
+        {
+          "ref": "EUA. 21 CFR 582.10 (especiarias e aromatizantes naturais, GRAS em ração)",
+          "country": "EUA",
+          "access": "texto completo",
+          "url": "https://www.ecfr.gov/current/title-21/section-582.10",
+          "design": "norma: regulamento federal",
+          "dose": "sem limite máximo",
+          "result": "Hortelã-pimenta e hortelã (Mentha spicata) reconhecidas como seguras (GRAS) em ração como especiaria ou aromatizante; óleos essenciais no §582.20."
+        }
+      ],
+      "safety": "Sem efeito adverso relatado. UE: o óleo essencial não pode ir na água de bebida. Mentol e cânfora podem importar em controle de medicação de prova: conferir o regulamento da competição.",
+      "verdict": "Sem efeito demonstrado para respiração. Funciona como aromatizante: água com hortelã aumentou um pouco o consumo de cavalos internados. O efeito articular de uma menta especial (HRAM) não vale para hortelã comum.",
+      "extrapolation": "Cavalos internados (EUA, palatabilidade) e cavalos com inflamação articular induzida (Canadá, menta especial). Nada para vias aéreas. Dado de outra espécie não serve de referência.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 29,
+          "Europe PMC fora do MEDLINE": 9,
+          "J-STAGE": 6,
+          "Crossref": 1,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1
+        },
+        "terms": "peppermint[tiab] OR spearmint[tiab] OR Mentha[tiab] OR menthol[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 42,
+        "kept": "2 mantidos (Canadá, EUA) e 3 normas. Fora: mentol tópico e em pomadas, e menta em ruminantes",
+        "notRead": [
+          "Resumo PSII-15, J Anim Sci 2021 (palatabilizantes em potros desmamados; sem texto lido)"
+        ]
+      }
+    },
+    {
+      "id": "alho",
+      "name": "Alho (Allium sativum)",
+      "aliases": [
+        "alho",
+        "allium sativum",
+        "garlic",
+        "alicina",
+        "allicin",
+        "óleo de alho",
+        "oleo de alho",
+        "alho em pó",
+        "alho em po",
+        "extrato de alho",
+        "alho desidratado"
+      ],
+      "group": "respiratório",
+      "claim": "respiração (muco traqueal), repelente de insetos e vermífugo",
+      "evidence": "fraca",
+      "effectiveDose": {
+        "perKgBW": 0.032,
+        "unit": "g",
+        "duration": "83 dias",
+        "note": "32 mg/kg PV/dia de alho seco (16 g para 500 kg) por 83 dias reduziu sinais traqueais (Finlândia), com leve queda de Hb e hemácias. Como vermífugo, 40 g/dia não funcionou (Itália). Acima de ≈0,2 g/kg/dia causa anemia (Canadá)."
+      },
+      "noEffect": [
+        "Buono 2019: 40 g/dia de alho fresco ou seco por 15 dias não reduziu os ovos de estrôngilos (redução de −11,7% e −19,4%, isto é, a contagem não caiu): sem efeito anti-helmíntico.",
+        "Repelente: só há mistura de óleos (Equi-Shield), que não isola o alho."
+      ],
+      "studies": [
+        {
+          "ref": "Saastamoinen M, Särkijärvi S et al. Animals (Basel) 2019;9:10.3390/ani9010013",
+          "pmid": "30609743",
+          "doi": "10.3390/ani9010013",
+          "country": "Finlândia",
+          "duration": "83 dias",
+          "design": "cavalos, controle x alho seco",
+          "dose": "32 mg/kg PV/dia",
+          "result": "menos sinais traqueais e menos exsudato; neutrófilos do muco numericamente menores; Hb, Ht e hemácias caíram levemente",
+          "access": "resumo"
+        },
+        {
+          "ref": "Pearson W, Boermans HJ et al. Am J Vet Res 2005;66:457-65",
+          "pmid": "15822591",
+          "doi": "10.2460/ajvr.2005.66.457",
+          "country": "Canadá",
+          "n": 4,
+          "design": "cavalos, 2 com alho liofilizado em dose crescente até o máximo aceito e 2 controles",
+          "dose": "de 0,05 g/kg PV 2×/dia até 0,25 g/kg PV 2×/dia (máximo aceito voluntariamente)",
+          "duration": "71 dias",
+          "result": "anemia por corpúsculos de Heinz (hemácias e Hb menores, bilirrubina maior); recuperação quase completa 5 semanas após parar",
+          "access": "resumo"
+        },
+        {
+          "ref": "Gunter P, Willis V, Cook E. J Anim Sci 2022;100(Supl.):294-5 (resumo de congresso PSXV-15)",
+          "doi": "10.1093/jas/skac247.535",
+          "country": "não informado",
+          "n": 12,
+          "duration": "74 dias",
+          "design": "cavalos sem trabalho em pasto de festuca, controle x 3 doses de alho em pó",
+          "dose": "0,0625, 0,125 ou 0,1875 g/kg PV/dia",
+          "result": "hemácias menores com alho (P=0,028); corpúsculos de Heinz sem efeito (P=0,406); hemoglobina com tendência (P=0,074)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Buono F, Pacifico L et al. J Equine Vet Sci 2019;72:79-83",
+          "pmid": "30929787",
+          "doi": "10.1016/j.jevs.2018.10.025",
+          "country": "Itália",
+          "n": 15,
+          "duration": "15 dias",
+          "design": "éguas com estrôngilos: controle x alho fresco x alho seco em flocos",
+          "dose": "40 g/dia",
+          "result": "ovos nas fezes não caíram (redução de −11,7% e −19,4%): sem efeito anti-helmíntico; hemácias normais",
+          "access": "resumo"
+        },
+        {
+          "ref": "Horton G, Blethen D, Prasad B. Can J Anim Sci 1991;71:607-10",
+          "doi": "10.4141/cjas91-075",
+          "country": "não informado",
+          "design": "teste de preferência: ração com e sem alho",
+          "dose": "não informada no resumo",
+          "result": "o alho aumentou a palatabilidade da ração para cavalos",
+          "access": "resumo"
+        },
+        {
+          "ref": "Wagner A, Rowland R, Girard I. Impact of Equi-Shield as a nutraceutical fly protectant in adult horses. J Equine Vet Sci 2021;100:103564 (resumo de congresso 101)",
+          "doi": "10.1016/j.jevs.2021.103564",
+          "country": "EUA",
+          "n": 12,
+          "duration": "14 dias",
+          "design": "cavalos adultos na Virgínia: controle x Equi-Shield (óleos de eucalipto, citronela, hortelã, alho e anis), mistura",
+          "dose": "20 g/dia do produto",
+          "result": "menos moscas no total nos dias 1, 4, 5, 6 e 7 (P<0,05); cabeça e corpo só tendência (P=0,08); não isola o alho",
+          "access": "resumo"
+        },
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos sensoriais), item 144",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Aroma (21), extrato (144), óleo essencial (211) e oleorresina (263) de alho são aromatizantes. O óleo de alho (alicina) como zootécnico (936) só para peixes e camarão."
+        },
+        {
+          "ref": "Comissão Europeia. Registro de Aditivos para Alimentação Animal (Reg. (CE) 1831/2003)",
+          "country": "União Europeia",
+          "access": "resumo",
+          "url": "https://ec.europa.eu/food/food-feed-portal/screen/feed-additives/search",
+          "design": "norma: registro oficial",
+          "dose": "sem limite máximo",
+          "result": "Óleo, tintura e oleorresina de alho seguem como aromatizantes 'existentes' para todas as espécies, com reavaliação pendente (sem limite e sem data de fim). O extrato aquoso foi retirado pelo Reg. 2021/758. Alho em pó não achado."
+        },
+        {
+          "ref": "EUA. 21 CFR 582.10 (especiarias e aromatizantes naturais, GRAS em ração)",
+          "country": "EUA",
+          "access": "texto completo",
+          "url": "https://www.ecfr.gov/current/title-21/section-582.10",
+          "design": "norma: regulamento federal",
+          "dose": "sem limite máximo",
+          "result": "Alho reconhecido como seguro (GRAS) em ração como especiaria ou aromatizante."
+        }
+      ],
+      "safety": "Anemia por corpúsculos de Heinz com doses altas (Pearson 2005); hemácias já caíram com 0,06 a 0,19 g/kg/dia (Gunter 2022) e Hb com 32 mg/kg em 83 dias (Saastamoinen 2019). Uso longo pede hemograma. UE: só óleo, tintura e oleorresina seguem como aromatizantes.",
+      "verdict": "Base de 32 mg/kg PV/dia (16 g para 500 kg) por 83 dias, de um estudo finlandês que reduziu sinais traqueais mas baixou levemente o hemograma. Como vermífugo não funcionou; como repelente só há mistura. A margem entre a dose usada e a que dá anemia é estreita.",
+      "extrapolation": "Cavalos adultos (Finlândia, Canadá, Itália, EUA). Nada em potro, égua gestante ou garanhão; não usar em anemia. Dado de outra espécie não serve de referência.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 50,
+          "Europe PMC fora do MEDLINE": 19,
+          "J-STAGE": 8,
+          "Crossref": 7,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1
+        },
+        "terms": "garlic[tiab] OR \"Allium sativum\"[tiab] OR allicin[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 75,
+        "kept": "6 mantidos (Finlândia, Canadá, Itália, EUA 2, 1 sem país) e 3 normas. Fora: alho em ruminantes e aves, e alho contra carrapatos em cães",
+        "notRead": [
+          "Zibordi M. Efeito do óleo de alho na prevenção da hiperlipidemia em equinos. Dissertação, Universidade de São Paulo (ano não confirmado; o DOI traz 2020). doi 10.11606/d.10.2020.tde-28012021-213118 (sem resumo no Crossref; página não abriu)",
+          "Miyazawa K, Ito M, Ohsaki K. An equine case of urticaria associated with dry garlic feeding. J Vet Med Sci 1991;53(4):747-8. PMID 1834221 (sem resumo)"
+        ]
       }
     },
     {
@@ -5212,6 +6179,300 @@
       }
     },
     {
+      "id": "linhaca",
+      "name": "Linhaça (grão, farinha, farelo)",
+      "aliases": [
+        "linhaça",
+        "linhaca",
+        "semente de linhaça",
+        "farinha de linhaça",
+        "farelo de linhaça",
+        "torta de linhaça",
+        "linhaça moída",
+        "linhaça dourada",
+        "flocos de linhaça",
+        "linseed",
+        "flaxseed",
+        "linum usitatissimum"
+      ],
+      "group": "pele",
+      "claim": "pelagem e fonte de ômega-3 (ácido alfa-linolênico)",
+      "evidence": "fraca",
+      "effectiveDose": null,
+      "noEffect": [
+        "Hess 2012 e Vineyard 2010: linhaça quase não sobe EPA e DHA no sangue; só fonte marinha sobe.",
+        "Saastamoinen 2020: com ≈0,8 g/kg PV/dia de linhaça triturada a digestibilidade de proteína e gordura subiu, mas o concentrado tinha 10% de alho."
+      ],
+      "studies": [
+        {
+          "ref": "Saastamoinen M, Särkijärvi S. Animals (Basel) 2020;10:10.3390/ani10020272",
+          "pmid": "32050686",
+          "doi": "10.3390/ani10020272",
+          "country": "Finlândia",
+          "design": "cavalos em manutenção, dois quadrados latinos 3×3: feno + aveia x dois concentrados com 65 a 70% de linhaça triturada (groats), 15% de cenoura ou polpa de beterraba e 10% de alho seco",
+          "dose": "≈0,8 g/kg PV/dia de linhaça triturada (6,3 a 6,7% da MS da dieta)",
+          "result": "digestibilidade da proteína e da gordura maior; sem alteração adversa no sangue; mistura com alho",
+          "access": "resumo"
+        },
+        {
+          "ref": "Hess TM, Rexford JK et al. J Anim Sci 2012;90:3023-31",
+          "pmid": "22966078",
+          "doi": "10.2527/jas.2011-4412",
+          "country": "EUA",
+          "n": 21,
+          "design": "éguas: fonte marinha x linhaça x controle",
+          "dose": "38 g/dia de n-3",
+          "duration": "90 dias",
+          "result": "EPA e DHA no plasma, hemácias e músculo só com fonte marinha",
+          "access": "resumo"
+        },
+        {
+          "ref": "White-Springer SH, Vineyard KR et al. J Anim Sci 2021;99:10.1093/jas/skab177",
+          "pmid": "34228797",
+          "doi": "10.1093/jas/skab177",
+          "country": "EUA",
+          "n": 18,
+          "design": "cavalos em crescimento: controle x linhaça moída x óleo de peixe encapsulado",
+          "dose": "60 mg de n-3/kg PV/dia",
+          "result": "vitamina E não caiu; F2-isoprostanos menores com óleo de peixe",
+          "access": "resumo"
+        },
+        {
+          "ref": "Vineyard KR, Warren LK et al. J Anim Sci 2010;88:248-57",
+          "pmid": "19783695",
+          "doi": "10.2527/jas.2009-2253",
+          "country": "EUA",
+          "n": 18,
+          "design": "potros Quarter Horse de 1 ano: óleo de peixe encapsulado x linhaça x controle",
+          "dose": "linhaça para dar 6 g de n-3 total/100 kg PV, o mesmo n-3 do óleo de peixe",
+          "result": "linhaça subiu menos o n-3 do plasma e das hemácias que o óleo de peixe; após PHA na pele, espessura maior que no controle às 6 h (resposta inflamatória inicial maior)",
+          "access": "resumo"
+        },
+        {
+          "ref": "O'Neill W, McKee S et al. Can J Vet Res 2002;66:272-7",
+          "pmid": "12418783",
+          "doi": "",
+          "country": "Canadá",
+          "n": 6,
+          "design": "cavalos atópicos a Culicoides, cruzado, duplo-cego, placebo",
+          "dose": "linhaça (quantidade não informada no resumo)",
+          "duration": "42 dias",
+          "result": "área da reação ao teste cutâneo menor; sem efeito adverso",
+          "access": "resumo"
+        },
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo I (ingredientes), item 132 a 135",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Linhaça em grão ou moída (132), farelo (133), torta (134) e óleo de linhaça (135) são ingredientes autorizados."
+        },
+        {
+          "ref": "UE. Regulamento (UE) 68/2013, Catálogo de matérias-primas para alimentação animal (consolidado em 24/07/2022)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0068-20220724",
+          "design": "norma: catálogo de matérias-primas",
+          "dose": "sem limite máximo",
+          "result": "Linhaça (2.8.1, pureza botânica mínima de 93%), torta (2.8.2), farelo (2.8.3) e variantes (2.8.4, 2.8.5) são matérias-primas; o óleo entra como óleo vegetal (2.20.1). Todas as espécies."
+        },
+        {
+          "ref": "EUA. 21 CFR 501.110 (nomes coletivos de ingredientes de ração)",
+          "country": "EUA",
+          "access": "texto completo",
+          "url": "https://www.ecfr.gov/current/title-21/section-501.110",
+          "design": "norma: regulamento federal",
+          "dose": "-",
+          "result": "Farelo de linhaça (linseed meal) consta entre os 'produtos proteicos vegetais' de rotulagem de ração."
+        }
+      ],
+      "safety": "Sem efeito adverso relatado com linhaça em grão ou triturada nos estudos lidos. MAPA, UE e EUA: matéria-prima sem limite máximo.",
+      "verdict": "Fonte vegetal de ômega-3 (ALA) que o cavalo quase não converte em EPA e DHA. O único efeito de pele visto foi em 6 cavalos alérgicos a Culicoides, com quantidade não informada. Sem dose eficaz estabelecida.",
+      "extrapolation": "Éguas e potros de 1 ano (EUA), cavalos alérgicos (Canadá) e cavalos em manutenção (Finlândia, mistura com alho). Nada em garanhão ou égua gestante. Para EPA/DHA vale a ficha de ômega-3 de fonte marinha.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 54,
+          "Europe PMC fora do MEDLINE": 12,
+          "J-STAGE": 4,
+          "Crossref": 18,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1
+        },
+        "terms": "flaxseed*[tiab] OR linseed*[tiab] OR \"flax seed\"[tiab] OR \"Linum usitatissimum\"[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 80,
+        "kept": "7 mantidos: Saastamoinen 2020 (Finlândia), Hess 2012, Vineyard 2010 e White-Springer 2021 (EUA), O'Neill 2002 (Canadá) e 3 normas. O óleo de linhaça tem ficha própria. Fora: linhaça em cães, ruminantes e gente, e estudos só de composição do grão"
+      }
+    },
+    {
+      "id": "oleo-linhaca",
+      "name": "Óleo de linhaça",
+      "aliases": [
+        "óleo de linhaça",
+        "oleo de linhaca",
+        "óleo de linho",
+        "oleo de linho",
+        "linseed oil",
+        "flaxseed oil"
+      ],
+      "group": "antioxidante",
+      "claim": "fonte de ômega-3 (ALA); menos estresse oxidativo e melhor perfil de lipídios do sangue",
+      "evidence": "fraca",
+      "effectiveDose": {
+        "perKgBW": 0.23,
+        "unit": "g",
+        "duration": "60 dias",
+        "note": "25 mL/100 kg PV/dia (≈0,23 g/kg; 115 g para 500 kg) por 60 dias melhorou marcadores antioxidantes e lipídios do sangue frente ao óleo de soja (Polônia, 40 cavalos). Desfecho só de laboratório. Conversão com densidade ≈0,93 g/mL."
+      },
+      "noEffect": [
+        "Hansen 2002: 18 semanas de óleo de linhaça não mudaram a agregação de plaquetas.",
+        "Rodrigues 2017: com 150 mL do óleo por 60 dias o sêmen congelado de garanhões teve motilidade, vigor e teste osmótico piores que o controle, embora título e conclusão digam que o óleo melhora."
+      ],
+      "studies": [
+        {
+          "ref": "Sembratowicz I, Zięba G et al. Animals (Basel) 2020;10:10.3390/ani10122244",
+          "pmid": "33265987",
+          "doi": "10.3390/ani10122244",
+          "country": "Polônia",
+          "n": 40,
+          "duration": "60 dias",
+          "design": "cavalos de sela Małopolski (20 éguas e 20 garanhões), óleo de soja x óleo de linhaça",
+          "dose": "25 mL/100 kg PV/dia (≈0,23 g/kg PV; 125 mL para 500 kg)",
+          "result": "com linhaça, glicose, LDL, triglicerídeos, ALT e fosfatase alcalina menores; SOD e catalase maiores; malondialdeído menor (diferenças significativas x soja; P não informado no resumo)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Rodrigues PG, de Moura RS, Rocha LGP, Bottino MP, Nichi M, Maculan R, Bertechini AG, Souza JC. Dietary polyunsaturated fatty acid supplementation improves the quality of stallion cryopreserved semen. J Equine Vet Sci 2017;54:18-23",
+          "doi": "10.1016/j.jevs.2016.08.007",
+          "country": "não informado",
+          "n": 10,
+          "duration": "60 dias",
+          "design": "garanhões, cruzado: dieta normal x dieta + óleo à base de linhaça",
+          "dose": "150 mL do óleo (o resumo não diz se por dia)",
+          "result": "sêmen fresco e resfriado sem efeito; no congelado, motilidade, vigor e teste osmótico melhores no controle (P<0,05); TBARS subiu ao longo da suplementação. Resumo contraditório: título e conclusão dizem que o óleo melhora o sêmen congelado",
+          "access": "resumo"
+        },
+        {
+          "ref": "Morris DD, Henry MM et al. Am J Vet Res 1991;52:528-32",
+          "pmid": "1675843",
+          "doi": "",
+          "country": "EUA",
+          "duration": "8 semanas",
+          "design": "cavalos, ração rica em ácido alfa-linolênico (óleo de linhaça) x controle; macrófagos peritoneais desafiados com endotoxina in vitro",
+          "dose": "ração peletizada com 8% de óleo de linhaça",
+          "result": "macrófagos produziram menos TNF frente à endotoxina após 8 semanas",
+          "access": "resumo"
+        },
+        {
+          "ref": "Henry MM, Moore JN et al. Am J Vet Res 1991;52:523-7",
+          "pmid": "1675842",
+          "doi": "",
+          "country": "EUA",
+          "design": "cavalos com ração de óleo de linhaça x controle, infusão de endotoxina",
+          "dose": "ração peletizada com 8% de óleo de linhaça",
+          "result": "tempo de recalcificação e TTPa mais longos que no controle, antes e depois da endotoxina",
+          "access": "resumo"
+        },
+        {
+          "ref": "Hansen RA, Savage CJ et al. J Vet Intern Med 2002;16:457-63",
+          "pmid": "12141309",
+          "doi": "10.1892/0891-6640(2002)016<0457:eodfos>2.3.co;2",
+          "country": "EUA",
+          "duration": "18 semanas",
+          "design": "cavalos sadios, ração com óleo de linhaça",
+          "dose": "pélete completo com 10% de óleo de linhaça (80% da dieta)",
+          "result": "ALA do plasma subiu; agregação de plaquetas sem mudança",
+          "access": "resumo"
+        },
+        {
+          "ref": "Fayt J, Dotreppe O et al. J Anim Physiol Anim Nutr (Berl) 2008;92:303-9",
+          "pmid": "18477310",
+          "doi": "10.1111/j.1439-0396.2007.00772.x",
+          "country": "Bélgica",
+          "design": "cavalos, concentrado com óleo de linhaça de primeira prensagem no lugar de parte da cevada",
+          "dose": "óleo a 8% do concentrado",
+          "result": "insulina menor; C18:3 n-3 do plasma maior",
+          "access": "resumo"
+        },
+        {
+          "ref": "Mowry KC, Thomson-Parker TL et al. Animals (Basel) 2022;12:10.3390/ani12213006",
+          "pmid": "36359130",
+          "doi": "10.3390/ani12213006",
+          "country": "EUA",
+          "n": 12,
+          "design": "cavalos jovens em treino leve: controle, óleo de linhaça ou óleo bruto de arroz",
+          "dose": "óleo em 25% das calorias do concentrado",
+          "duration": "60 dias",
+          "result": "IL-1β subiu só no controle; CK após o exercício não baixou com óleo de arroz (baixou com linhaça)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Schumacher J, DeGraves FJ et al. J Vet Intern Med 1997;11:296-9",
+          "pmid": "9348497",
+          "doi": "10.1111/j.1939-1676.1997.tb00468.x",
+          "country": "EUA",
+          "n": 6,
+          "design": "cavalos, cruzado: óleo de linhaça cru x óleo mineral como laxante",
+          "dose": "2,5 mL/kg PV de óleo de linhaça cru, duas vezes com 12 h de intervalo (dose laxativa)",
+          "result": "todos com depressão e anorexia, 3 com cólica leve; fezes formadas só após 96 a 108 h",
+          "access": "resumo"
+        },
+        {
+          "ref": "Hess TM, Rexford JK et al. J Anim Sci 2012;90:3023-31",
+          "pmid": "22966078",
+          "doi": "10.2527/jas.2011-4412",
+          "country": "EUA",
+          "n": 21,
+          "design": "éguas: fonte marinha x linhaça x controle",
+          "dose": "38 g/dia de n-3",
+          "duration": "90 dias",
+          "result": "EPA e DHA no plasma, hemácias e músculo só com fonte marinha",
+          "access": "resumo"
+        },
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo I (ingredientes), item 132 a 135",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Linhaça em grão ou moída (132), farelo (133), torta (134) e óleo de linhaça (135) são ingredientes autorizados."
+        },
+        {
+          "ref": "UE. Regulamento (UE) 68/2013, Catálogo de matérias-primas para alimentação animal (consolidado em 24/07/2022)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0068-20220724",
+          "design": "norma: catálogo de matérias-primas",
+          "dose": "sem limite máximo",
+          "result": "Linhaça (2.8.1, pureza botânica mínima de 93%), torta (2.8.2), farelo (2.8.3) e variantes (2.8.4, 2.8.5) são matérias-primas; o óleo entra como óleo vegetal (2.20.1). Todas as espécies."
+        }
+      ],
+      "safety": "Em dose de laxante (2,5 mL/kg PV duas vezes em 12 h, ≈2,5 L no total para 500 kg) o óleo cru causou depressão, anorexia e cólica leve (Schumacher 1997). Nas doses de suplemento (25 mL/100 kg) sem efeito adverso. Óleo rico em poli-insaturados oxida: no sêmen congelado de garanhões subiu o TBARS. MAPA e UE: sem limite máximo.",
+      "verdict": "Base de 0,23 g/kg PV/dia (≈115 g para 500 kg) por 60 dias, de um estudo polonês com desfecho de laboratório (antioxidantes e lipídios do sangue). O ALA do óleo quase não vira EPA e DHA no cavalo. Em garanhões, o resumo de Rodrigues 2017 mostra sêmen congelado pior com 150 mL do óleo, mas a conclusão dos autores diz o contrário.",
+      "extrapolation": "Cavalos de sela adultos (Polônia), garanhões (país não informado), cavalos jovens em treino leve (EUA) e estudos de inflamação dos anos 1990 (EUA). Nada em égua gestante ou potro.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 54,
+          "Europe PMC fora do MEDLINE": 12,
+          "J-STAGE": 4,
+          "Crossref": 18,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1
+        },
+        "terms": "flaxseed*[tiab] OR linseed*[tiab] OR \"flax seed\"[tiab] OR \"Linum usitatissimum\"[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 80,
+        "kept": "11 mantidos: Sembratowicz 2020 (Polônia), Rodrigues 2017 (garanhões), 4 da Universidade da Geórgia e de outros grupos dos EUA, Fayt 2008 (Bélgica), Mowry 2022 (EUA), Schumacher 1997 (laxante) e 2 normas. Henry 1990 e Morris 1989 (mesmo grupo, mediadores in vitro) ficaram só como contexto. Fora: óleo de linhaça em diluente de sêmen e uso tópico"
+      }
+    },
+    {
       "id": "biotina",
       "name": "Biotina",
       "aliases": [
@@ -5694,6 +6955,142 @@
           "Mowry 2022, resumo ASAS (doi 10.1093/jas/skac028.025): mesmo ensaio do artigo",
           "Tese USP 2008 (doi 10.11606/d.10.2008.tde-23012009-155240), óleo de arroz para garanhões: sem resumo acessível"
         ]
+      }
+    },
+    {
+      "id": "mct-oleo-coco",
+      "name": "Óleo de coco e TCM (triglicerídeos de cadeia média)",
+      "aliases": [
+        "óleo de coco",
+        "oleo de coco",
+        "gordura de coco",
+        "farelo de coco",
+        "polpa de coco",
+        "coco ralado",
+        "copra",
+        "mct",
+        "tcm",
+        "triglicerídeos de cadeia média",
+        "triglicerideos de cadeia media",
+        "triglicérides de cadeia média",
+        "triglicerides de cadeia media",
+        "coconut oil",
+        "medium chain triglycerides",
+        "medium-chain triglycerides"
+      ],
+      "group": "desempenho",
+      "claim": "energia de rápida absorção",
+      "evidence": "fraca",
+      "effectiveDose": null,
+      "noEffect": [
+        "Meyer 1997: gordura de coco foi digerida antes do íleo tanto quanto óleo de soja (73 a 86%); sem vantagem de absorção.",
+        "Nenhum estudo equino mediu desempenho com TCM ou óleo de coco."
+      ],
+      "studies": [
+        {
+          "ref": "Meyer H, Flothow C et al. Arch Tierernahr 1997;50:63-74",
+          "pmid": "9205736",
+          "doi": "10.1080/17450399709386119",
+          "country": "Alemanha",
+          "n": 3,
+          "design": "cavalos com fístula no fim do jejuno: gordura de coco x óleo de soja, dois níveis",
+          "dose": "0,5 ou 1 g de gordura/kg PV por refeição (meio dia)",
+          "duration": "2 semanas de adaptação + 7 dias",
+          "result": "digestibilidade pré-ileal da gordura subiu de 30-38% para 73-86%, igual para coco e soja; ácido lático e AGCC do quimo menores",
+          "access": "resumo"
+        },
+        {
+          "ref": "Hallebeek JM, Beynen AC. Arch Tierernahr 2001;54:159-71",
+          "pmid": "11851023",
+          "doi": "10.1080/17450390109381974",
+          "country": "Países Baixos",
+          "n": 4,
+          "design": "cavalos, quadrado latino: óleo de soja x TCM",
+          "dose": "≈27% da energia líquida da dieta",
+          "duration": "21 dias",
+          "result": "triglicerídeos do plasma de 196,7 para 427,3 (unidade do resumo) e VLDL maior com TCM",
+          "access": "resumo"
+        },
+        {
+          "ref": "Hallebeek JM, Beynen AC. Arch Tierernahr 2001;55:147-59",
+          "pmid": "12068482",
+          "doi": "10.1080/17450390109386188",
+          "country": "Países Baixos",
+          "n": 6,
+          "design": "cavalos: TCM x amido ou celulose",
+          "dose": "22% da energia líquida",
+          "duration": "21 dias",
+          "result": "triglicerídeos, beta-hidroxibutirato e colesterol maiores; insulina após a refeição menor com TCM",
+          "access": "resumo"
+        },
+        {
+          "ref": "Hallebeek JM, Beynen AC. J Anim Physiol Anim Nutr (Berl) 2003;87:188-95",
+          "pmid": "12752824",
+          "doi": "10.1046/j.1439-0396.2003.00395.x",
+          "country": "Países Baixos",
+          "n": 6,
+          "design": "pôneis, cruzado: TCM x óleo de soja na mesma energia",
+          "dose": "≈13% da MS da dieta",
+          "duration": "3 semanas",
+          "result": "triglicerídeos 0,42 x 0,17 mmol/L; produção de triglicerídeos maior com TCM",
+          "access": "resumo"
+        },
+        {
+          "ref": "Indah SN, Sudarman A, Amrozi et al. Biotropia 2026;34:1-12",
+          "doi": "10.11598/btb.2027.34.1.2756",
+          "country": "não informado",
+          "n": 3,
+          "design": "éguas de 2 a 3 anos, cruzado em 3 períodos: controle, levedura ou óleo de coco",
+          "dose": "levedura (S. cerevisiae, forma não informada) a 5 g/kg da dieta",
+          "result": "triglicerídeos menores; menos E. coli e bactérias láticas no ceco",
+          "access": "resumo"
+        },
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo I (ingredientes), item 90 a 92",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Farelo de coco (90), óleo ou gordura de coco (91) e polpa de coco desidratada (92) são ingredientes. Aroma de coco é aditivo sensorial (55). TCM não consta pelo nome."
+        },
+        {
+          "ref": "UE. Regulamento (UE) 68/2013, Catálogo de matérias-primas para alimentação animal (consolidado em 24/07/2022)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02013R0068-20220724",
+          "design": "norma: catálogo de matérias-primas",
+          "dose": "sem limite máximo",
+          "result": "Torta e farelo de copra (2.4.1 a 2.4.3) são matérias-primas; o óleo de coco entra como óleo vegetal (2.20.1). TCM não tem entrada própria."
+        },
+        {
+          "ref": "EUA. 21 CFR 501.110 (nomes coletivos de ingredientes de ração)",
+          "country": "EUA",
+          "access": "texto completo",
+          "url": "https://www.ecfr.gov/current/title-21/section-501.110",
+          "design": "norma: regulamento federal",
+          "dose": "-",
+          "result": "Farelo de coco (copra) consta entre os 'produtos proteicos vegetais' de rotulagem de ração."
+        }
+      ],
+      "safety": "TCM subiu triglicerídeos e VLDL do plasma 2 a 2,5 vezes (Hallebeek 2001, 2003): cuidado em pôneis e em animais com risco de hiperlipemia. Óleo de coco intrauterino (uso reprodutivo) não entra aqui.",
+      "verdict": "Gordura de coco é digerida tão bem quanto óleo de soja, mas TCM não mostrou vantagem de desempenho em equinos e sobe muito os triglicerídeos do sangue. Sem dose eficaz estabelecida para 'energia rápida'.",
+      "extrapolation": "Cavalos e pôneis adultos (Países Baixos, Alemanha) e éguas (país não informado). Nada em atleta em prova, potro ou égua gestante.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 37,
+          "Europe PMC fora do MEDLINE": 7,
+          "J-STAGE": 7,
+          "Crossref": 19,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1
+        },
+        "terms": "\"medium chain triglyceride*\"[tiab] OR \"medium-chain triglyceride*\"[tiab] OR \"medium-chain fatty acid*\"[tiab] OR \"coconut oil\"[tiab] OR coconut[tiab] OR copra[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 58,
+        "kept": "5 mantidos (Alemanha, Países Baixos 3, e Indah 2026 já citado em levedura inativada) e 3 normas. Fora: óleo de coco intrauterino (via), mistura de coco com cebola contra vermes (Jatzlau 2014) e estudos brasileiros com óleo de soja (não é coco)"
       }
     },
     {
@@ -8191,6 +9588,230 @@
       }
     },
     {
+      "id": "vitamina-k",
+      "name": "Vitamina K (K1, K3/menadiona)",
+      "aliases": [
+        "vitamina k",
+        "vitamina k1",
+        "vitamina k3",
+        "menadiona",
+        "menadiona bissulfito de sódio",
+        "menadiona bissulfito de sodio",
+        "menadiona nicotinamida",
+        "menadiona bissulfito nicotinamida",
+        "filoquinona",
+        "fitomenadiona",
+        "menaquinona",
+        "mk-4",
+        "mk-7",
+        "vitamin k",
+        "menadione"
+      ],
+      "group": "vitamina",
+      "claim": "coagulação e saúde óssea",
+      "evidence": "nenhuma",
+      "effectiveDose": null,
+      "noEffect": [
+        "O NRC 2007 não fixa exigência de vitamina K: a síntese no ceco e no cólon é considerada suficiente (p. 109, via Perplexity).",
+        "Nenhum estudo equino mediu efeito clínico (coagulação, osso) da vitamina K pela boca."
+      ],
+      "studies": [
+        {
+          "ref": "Terachi T, Inoue Y et al. J Anim Sci 2011;89:1056-61",
+          "pmid": "21169510",
+          "doi": "10.2527/jas.2009-2759",
+          "country": "Japão",
+          "n": 16,
+          "duration": "7 dias",
+          "design": "Puro-Sangue Inglês adultos, 4 grupos de 4: controle, filoquinona (K1), menaquinona-4 (MK-4) ou menadiona",
+          "dose": "58 µmol/dia (≈26 mg de K1; ≈10 mg de menadiona)",
+          "result": "K1 do plasma subiu com K1; MK-4 do plasma subiu só com menadiona (P<0,001), não com MK-4",
+          "access": "resumo"
+        },
+        {
+          "ref": "Siciliano PD, Kawcak CE et al. J Anim Sci 2000;78:2353-8",
+          "pmid": "10985410",
+          "doi": "10.2527/2000.7892353x",
+          "country": "EUA",
+          "n": 12,
+          "design": "Quarter Horses de 18 a 24 meses sorteados em dois tratamentos de exercício por 180 dias; sem suplemento de vitamina K",
+          "dose": "-",
+          "result": "osteocalcina sérica sem correlação com densidade óssea nem com lesões articulares",
+          "access": "resumo"
+        },
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos nutricionais), item 93, 130 e 131",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Filoquinona (K1, 93), menadiona bissulfito nicotinamida (130) e menadiona bissulfito de sódio (K3, 131) autorizadas."
+        },
+        {
+          "ref": "UE. Regulamento de Execução (UE) 2026/2115 da Comissão, de 23/09/2026 (menadiona bissulfito de sódio 3a710 e menadiona nicotinamida bissulfito 3a711)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602115",
+          "design": "norma: autorização",
+          "dose": "sem limite máximo",
+          "result": "Aditivos nutricionais (vitaminas) para todas as espécies até 14/10/2036; entram só por pré-mistura. Revoga o Reg. 2015/2307."
+        },
+        {
+          "ref": "EUA. 21 CFR 573.620 (menadiona dimetilpirimidinol bissulfito)",
+          "country": "EUA",
+          "access": "texto completo",
+          "url": "https://www.ecfr.gov/current/title-21/section-573.620",
+          "design": "norma: regulamento federal",
+          "dose": "não aprovada para equinos",
+          "result": "Aprovada só em ração de frango e peru (até 2 g/t) e de suínos em crescimento (até 10 g/t). A menadiona nicotinamida bissulfito (§573.625) tem as mesmas espécies. Nenhuma das duas é aprovada para equinos nos EUA."
+        }
+      ],
+      "safety": "Há relato de toxicidade por menadiona (vitamina K3) em 6 cavalos (Maxie 1992, Can Vet J; sem resumo, via e dose não conferidas). Pela boca, em 7 dias (Terachi 2011), sem efeito adverso relatado. Feno com trevo-doce mofado (dicumarol) é causa de falta de vitamina K (NRC 2007, via Perplexity). EUA: menadiona não aprovada para equinos.",
+      "verdict": "Sem efeito demonstrado em equinos. Só se sabe que a menadiona eleva MK-4 no plasma (Terachi 2011). O NRC considera a síntese intestinal suficiente. Nos EUA, a menadiona não é aprovada para equinos.",
+      "extrapolation": "Só Puro-Sangue adultos (Japão, 7 dias) e Quarter Horses jovens em treino (EUA, sem suplemento de vitamina K). Nada em égua gestante, potro lactente ou garanhão. Dado de outra espécie não serve de referência.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 68,
+          "Europe PMC fora do MEDLINE": 2,
+          "J-STAGE": 25,
+          "Crossref": 97,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1,
+          "Perplexity": 1
+        },
+        "terms": "\"vitamin K\"[tiab] OR menadione[tiab] OR phylloquinone[tiab] OR menaquinone*[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 156,
+        "kept": "2 mantidos (Japão, EUA), o relato de toxicidade como segurança e 3 normas. Fora: vitamina K1 injetada como antídoto de varfarina e de raticidas, e registros de coagulação sem suplemento",
+        "notRead": [
+          "Maxie G, van Dreumel T, McMaster D, Baird J. Menadione (vitamin K3) toxicity in six horses. Can Vet J 1992;33(11):756-7. PMID 17424123 (sem resumo)"
+        ]
+      }
+    },
+    {
+      "id": "betacaroteno",
+      "name": "Betacaroteno",
+      "aliases": [
+        "betacaroteno",
+        "beta-caroteno",
+        "beta caroteno",
+        "β-caroteno",
+        "betacarotene",
+        "beta-carotene",
+        "beta carotene"
+      ],
+      "group": "reprodução",
+      "claim": "fertilidade da égua e fonte de vitamina A",
+      "evidence": "contrária",
+      "effectiveDose": null,
+      "noEffect": [
+        "Kuhl 2012: 1 g/dia no periparto não melhorou a fertilidade; mais éguas do controle ficaram prenhes no cio do potro (7/7 x 5/12, P<0,05).",
+        "Greiwe-Crandell 1997: betacaroteno no equivalente a 2 vezes a exigência de vitamina A, por 20 meses, não melhorou o estado de vitamina A (o palmitato de retinila melhorou)."
+      ],
+      "studies": [
+        {
+          "ref": "Kuhl J, Aurich JE et al. J Anim Physiol Anim Nutr (Berl) 2012;96:376-84",
+          "pmid": "21545547",
+          "doi": "10.1111/j.1439-0396.2011.01150.x",
+          "country": "Alemanha",
+          "n": 30,
+          "duration": "≈8 semanas",
+          "design": "éguas, controle x betacaroteno de 2 semanas antes a 6 semanas depois do parto",
+          "dose": "1.000 mg/dia",
+          "result": "betacaroteno maior no plasma, colostro e leite e no plasma do potro; vitamina A e α-tocoferol iguais; prenhez no cio do potro: controle 7/7 x betacaroteno 5/12 (P<0,05)",
+          "access": "resumo"
+        },
+        {
+          "ref": "Trombetta MF, Accorsi PA et al. J Equine Sci 2010;21:1-6",
+          "pmid": "24833972",
+          "doi": "10.1294/jes.21.1",
+          "country": "Itália",
+          "n": 60,
+          "duration": "15 dias após o parto",
+          "design": "éguas, controle x betacaroteno sintético",
+          "dose": "1 g/dia",
+          "result": "o tratamento alterou betacaroteno e 17β-estradiol do plasma (direção não dita no resumo); o resumo chama de significativo o efeito na volta da atividade ovariana, com P<0,052; prenhez não medida",
+          "access": "resumo"
+        },
+        {
+          "ref": "Kienzle E, Kaden C et al. J Anim Physiol Anim Nutr (Berl) 2003;87:174-80",
+          "pmid": "14511143",
+          "doi": "10.1046/j.1439-0396.2003.00430.x",
+          "country": "Alemanha",
+          "n": 4,
+          "design": "cavalos adultos, quadrado latino: betacaroteno de farinha de grama x microencapsulado, com e sem gordura",
+          "dose": "0,8 mg/kg PV/dia",
+          "result": "betacaroteno do soro ≈10 vezes maior em 4 semanas, sem diferença de fonte nem de gordura; 55 a 81% saem nas fezes",
+          "access": "resumo"
+        },
+        {
+          "ref": "Greiwe-Crandell KM, Kronfeld DS et al. J Anim Sci 1997;75:2684-90",
+          "pmid": "9331870",
+          "doi": "10.2527/1997.75102684x",
+          "country": "EUA",
+          "n": 45,
+          "duration": "20 meses",
+          "design": "éguas em três sistemas de forragem (feno em piquete seco; pasto + feno + concentrado; pasto + feno), betacaroteno dispersível em água x palmitato de retinila x controle",
+          "dose": "equivalente de vitamina A igual a 2 vezes o NRC",
+          "result": "betacaroteno não melhorou o estado de vitamina A; o palmitato de retinila sim",
+          "access": "resumo"
+        },
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos nutricionais), item 223 e 25",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Betacaroteno (223) e beta-caroteno oxidado (25) autorizados; o betacaroteno também como corante (sensoriais 324 e 347)."
+        },
+        {
+          "ref": "UE. Regulamento de Execução (UE) 2026/1148 da Comissão, de 28/05/2026 (betacaroteno 3a160 e preparação 3a160i)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601148",
+          "design": "norma: autorização",
+          "dose": "sem limite máximo para equinos",
+          "result": "Aditivo nutricional (vitaminas) para todas as espécies até 18/06/2036; máximo só para bezerros (50 mg/kg do sucedâneo de leite). Revoga o Reg. 2015/1103."
+        },
+        {
+          "ref": "EUA. 21 CFR 582.5245 (caroteno, GRAS em ração)",
+          "country": "EUA",
+          "access": "texto completo",
+          "url": "https://www.ecfr.gov/current/title-21/section-582.5245",
+          "design": "norma: regulamento federal",
+          "dose": "sem limite máximo",
+          "result": "Caroteno reconhecido como seguro (GRAS) em ração, nas boas práticas."
+        }
+      ],
+      "safety": "Sem efeito adverso relatado com 1 g/dia por até 8 semanas. MAPA, UE e EUA: sem limite máximo para cavalos.",
+      "verdict": "Contra a alegação: em éguas, 1 g/dia não melhorou a fertilidade (o controle teve mais prenhez) e o betacaroteno não supriu vitamina A em 20 meses. Um estudo italiano viu efeito na volta da atividade ovariana (P<0,052), sem medir prenhez. Ele chega ao plasma, ao colostro e ao potro, mas sem ganho demonstrado.",
+      "extrapolation": "Éguas no periparto (Alemanha, Itália), éguas em três sistemas de forragem (EUA) e cavalos adultos (Alemanha, absorção). Nada em garanhão nem em potro suplementado diretamente.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 45,
+          "Europe PMC fora do MEDLINE": 3,
+          "J-STAGE": 6,
+          "Crossref": 4,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1
+        },
+        "terms": "\"beta-carotene\"[tiab] OR \"beta carotene\"[tiab] OR betacarotene[tiab] OR \"β-carotene\"[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 56,
+        "kept": "4 mantidos (Alemanha 2, Itália, EUA) e 3 normas. Fora: betacaroteno injetado (Peltier 1997), revisão de 2022 e medições em leite e plasma sem suplemento",
+        "notRead": [
+          "Greiwe-Crandell KM, Kronfeld DS, Sklan D. Vitamin A and beta-carotene supplementation in horses on different forage systems. Ann Zootech 1995;44(Supl. 1):308. doi 10.1051/animres:199505273 (resumo de congresso sem texto no Crossref)",
+          "Kienzle E, Kaden C, Hoppe PP, Opitz B. Serum response of ponies to beta-carotene fed by grass meal or a synthetic beadlet preparation with and without added dietary fat. J Nutr 2002;132(6 Supl. 2):1774S-5S. PMID 12042524 (sem resumo)"
+        ]
+      }
+    },
+    {
       "id": "colostro-bovino",
       "name": "Colostro bovino",
       "aliases": [
@@ -9114,6 +10735,259 @@
       }
     },
     {
+      "id": "niacina",
+      "name": "Niacina (vitamina B3)",
+      "aliases": [
+        "niacina",
+        "nicotinamida",
+        "niacinamida",
+        "ácido nicotínico",
+        "acido nicotinico",
+        "vitamina b3",
+        "b3",
+        "nicotinic acid",
+        "niacinamide"
+      ],
+      "group": "vitaminas do complexo B",
+      "claim": "metabolismo energético e fertilidade da égua",
+      "evidence": "nenhuma",
+      "effectiveDose": null,
+      "noEffect": [
+        "O NRC 2007 não fixa exigência de niacina para equinos: a síntese a partir do triptofano e pela microbiota é considerada suficiente (via Perplexity).",
+        "Pollard 2021 e 2022: o ácido nicotínico sobe precursores de NAD+ no plasma e no folículo, mas nenhum desfecho clínico (fertilidade, desempenho) foi medido."
+      ],
+      "studies": [
+        {
+          "ref": "Pollard CL, Gibb Z et al. J Anim Physiol Anim Nutr (Berl) 2021;105:1154-1164",
+          "pmid": "34117670",
+          "doi": "10.1111/jpn.13589",
+          "country": "Austrália",
+          "n": 4,
+          "design": "éguas, farmacocinética de dose única oral",
+          "dose": "5 g de ácido nicotínico",
+          "duration": "22 h",
+          "result": "absorvido em 15 min; nicotinamida e NaAD no plasma 6 e 9 vezes o basal às 22 h; NAD+ fora das células não detectado",
+          "access": "resumo"
+        },
+        {
+          "ref": "Pollard CL, Gibb Z et al. Animals (Basel) 2022;12:10.3390/ani12111383",
+          "pmid": "35681847",
+          "doi": "10.3390/ani12111383",
+          "country": "Austrália",
+          "n": 7,
+          "design": "éguas na fase folicular, veículo x ácido nicotínico",
+          "dose": "3 g/dia por pelo menos 3 dias",
+          "result": "NMN no líquido folicular 10 vezes o das éguas com veículo; fertilidade não medida",
+          "access": "resumo"
+        },
+        {
+          "ref": "McGorum BC, Jago RC et al. Equine Vet J 2017;49:445-447",
+          "pmid": "27529289",
+          "doi": "10.1111/evj.12627",
+          "country": "Reino Unido",
+          "design": "observacional: cavalos com doença da grama (grass sickness) x controles",
+          "dose": "-",
+          "result": "estado de niacina igual nos dois grupos (mediana 2,1); a doença não vem de falta de niacina",
+          "access": "resumo"
+        },
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos nutricionais), item 141, 142 e 232",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Niacina (ácido nicotínico, 141), nicotinamida (142) e niacinamida (232) autorizadas; garantia 'vitamina B3, mín.'."
+        },
+        {
+          "ref": "UE. Regulamento de Execução (UE) 2024/1194 da Comissão, de 24/04/2024 (ácido nicotínico 3a314 e niacinamida 3a315)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401194",
+          "design": "norma: autorização",
+          "dose": "sem limite máximo",
+          "result": "Aditivos nutricionais (vitaminas) para todas as espécies, também na água de bebida, até 15/05/2034. Revoga o Reg. 642/2013."
+        },
+        {
+          "ref": "EUA. 21 CFR 582.5530 (niacina, GRAS em ração)",
+          "country": "EUA",
+          "access": "texto completo",
+          "url": "https://www.ecfr.gov/current/title-21/section-582.5530",
+          "design": "norma: regulamento federal",
+          "dose": "sem limite máximo",
+          "result": "Niacina reconhecida como segura (GRAS) em ração, nas boas práticas de fabricação. A niacinamida está no §582.5535, igual."
+        }
+      ],
+      "safety": "Ácido nicotínico de 3 a 5 g foi dado a éguas sem efeito adverso relatado nos resumos. MAPA, UE e EUA: sem limite máximo.",
+      "verdict": "Sem efeito demonstrado em equinos. Os estudos só mostram que o ácido nicotínico é absorvido e eleva precursores de NAD+; não há exigência dietética fixada nem desfecho clínico.",
+      "extrapolation": "Só farmacocinética em éguas (Austrália, 4 e 7 éguas) e um estudo observacional (Reino Unido). Nada sobre fertilidade, desempenho, potro ou garanhão. Dado de outra espécie não serve de referência.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 266,
+          "Europe PMC fora do MEDLINE": 12,
+          "J-STAGE": 6,
+          "Crossref": 1,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1,
+          "Perplexity": 1
+        },
+        "terms": "niacin[tiab] OR \"nicotinic acid\"[tiab] OR nicotinamide[tiab] OR niacinamide[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 284,
+        "kept": "3 mantidos (Austrália 2, Reino Unido 1) e 3 normas. Fora: niacina em diluente de sêmen e em cultivo de oócitos (in vitro), e as centenas de registros de bioquímica da álcool-desidrogenase de fígado de cavalo (enzima com NAD, não nutrição)",
+        "notRead": [
+          "Huff JW, Pearson PB, Perlzweig WA. Further studies on the metabolism of nicotinic acid and related compounds in the horse. Arch Biochem 1946;9:99-104. PMID 21009579 (sem resumo)"
+        ]
+      }
+    },
+    {
+      "id": "acido-pantotenico",
+      "name": "Ácido pantotênico (vitamina B5)",
+      "aliases": [
+        "ácido pantotênico",
+        "acido pantotenico",
+        "pantotenato de cálcio",
+        "pantotenato de calcio",
+        "d-pantotenato de cálcio",
+        "pantotenato",
+        "vitamina b5",
+        "b5",
+        "dexpantenol",
+        "d-pantenol",
+        "pantenol",
+        "pantothenic acid",
+        "calcium pantothenate"
+      ],
+      "group": "vitaminas do complexo B",
+      "claim": "metabolismo energético, pele e pelagem",
+      "evidence": "nenhuma",
+      "effectiveDose": null,
+      "noEffect": [
+        "O NRC 2007 não fixa exigência de ácido pantotênico para equinos: a síntese microbiana no intestino é considerada suficiente.",
+        "Nenhum estudo equino com ácido pantotênico pela boca foi achado com resumo; o de 1948 (Pearson) não tem resumo e não foi lido."
+      ],
+      "studies": [
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos nutricionais), item 17, 80, 85 e 262",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Ácido pantotênico (17), D-pantotenato de cálcio (80), DL-pantotenato de cálcio (85) e dexpantenol (262) autorizados; garantia 'vitamina B5, mín.'."
+        },
+        {
+          "ref": "UE. Regulamento de Execução (UE) 2025/2171 da Comissão, de 29/10/2025 (D-pantotenato de cálcio 3a841 e D-pantenol 3a842)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502171",
+          "design": "norma: autorização",
+          "dose": "sem limite máximo",
+          "result": "Aditivos nutricionais (vitaminas) para todas as espécies até 19/11/2035; o D-pantenol só na água de bebida. Revoga o Reg. 669/2014."
+        },
+        {
+          "ref": "EUA. 21 CFR 582.5212 (pantotenato de cálcio, GRAS em ração)",
+          "country": "EUA",
+          "access": "texto completo",
+          "url": "https://www.ecfr.gov/current/title-21/section-582.5212",
+          "design": "norma: regulamento federal",
+          "dose": "sem limite máximo",
+          "result": "Pantotenato de cálcio reconhecido como seguro (GRAS) em ração, nas boas práticas."
+        }
+      ],
+      "safety": "Sem relato de toxicidade em equinos. MAPA, UE e EUA: sem limite máximo.",
+      "verdict": "Sem efeito demonstrado em equinos e sem exigência dietética fixada. Ingrediente de rótulo sem base equina.",
+      "extrapolation": "Sem estudo em equinos para esta alegação; nada a extrapolar. Dado de outra espécie não serve de referência.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 10,
+          "Europe PMC fora do MEDLINE": 1,
+          "J-STAGE": 4,
+          "Crossref": 14,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1
+        },
+        "terms": "pantothenic[tiab] OR pantothenate[tiab] OR panthenol[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 29,
+        "kept": "nenhum estudo equino com resumo; 3 normas. Fora: metabolômica de égua no parto e de leite de égua, sêmen e soluções de reidratação (o ácido pantotênico só aparece medido)",
+        "notRead": [
+          "Pearson PB, Schmidt H. Pantothenic acid studies with the horse. J Anim Sci 1948;7(1):78-83. PMID 18906221 (sem resumo)"
+        ]
+      }
+    },
+    {
+      "id": "inositol",
+      "name": "Inositol (mio-inositol)",
+      "aliases": [
+        "inositol",
+        "mio-inositol",
+        "myo-inositol",
+        "meso-inositol"
+      ],
+      "group": "vitaminas do complexo B",
+      "claim": "metabolismo de gorduras e função do fígado",
+      "evidence": "nenhuma",
+      "effectiveDose": null,
+      "noEffect": [
+        "O NRC 2007 não lista exigência de inositol para equinos (via Perplexity).",
+        "Nenhum estudo de inositol pela boca em equinos; os achados são de cultivo de embriões e de ICSI (laboratório)."
+      ],
+      "studies": [
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos nutricionais), item 103",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Inositol autorizado como aditivo nutricional."
+        },
+        {
+          "ref": "UE. Regulamento de Execução (UE) 2026/1151 da Comissão, de 28/05/2026 (inositol 3a900)",
+          "country": "União Europeia",
+          "access": "texto completo",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601151",
+          "design": "norma: autorização",
+          "dose": "não autorizado para equinos",
+          "result": "Autorizado só para peixes e crustáceos até 18/06/2036. Não está autorizado como aditivo para equinos na UE."
+        },
+        {
+          "ref": "EUA. 21 CFR 582.5370 (inositol, GRAS em ração)",
+          "country": "EUA",
+          "access": "texto completo",
+          "url": "https://www.ecfr.gov/current/title-21/section-582.5370",
+          "design": "norma: regulamento federal",
+          "dose": "sem limite máximo",
+          "result": "Inositol reconhecido como seguro (GRAS) em ração, nas boas práticas."
+        }
+      ],
+      "safety": "Sem relato de toxicidade em equinos. UE: não autorizado em ração de equinos (só peixes e crustáceos); produto para exportação à UE não pode levar como aditivo.",
+      "verdict": "Sem efeito demonstrado em equinos. Na UE nem é permitido como aditivo para cavalos.",
+      "extrapolation": "Sem estudo em equinos para esta alegação; nada a extrapolar. Dado de outra espécie não serve de referência.",
+      "status": "rascunho",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "PubMed": 92,
+          "Europe PMC fora do MEDLINE": 4,
+          "J-STAGE": 4,
+          "Crossref": 1,
+          "MAPA, lista de 19/11/2026": 1,
+          "EUR-Lex e Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1,
+          "Perplexity": 1
+        },
+        "terms": "inositol[tiab] OR \"myo-inositol\"[tiab] AND (horse*, equine, pony, foal*, mare*, stallion*, thoroughbred*, gelding*)",
+        "unique": 99,
+        "kept": "nenhum estudo de inositol pela boca em equinos; 3 normas. Fora: mio-inositol em meio de cultivo de embriões, de oócitos e de congelamento de sêmen (in vitro)"
+      }
+    },
+    {
       "id": "amido-milho",
       "name": "Amido de milho",
       "aliases": [
@@ -9587,6 +11461,155 @@
         "terms": "sorbato de potássio; potassium sorbate feed additive preservative",
         "unique": 3,
         "kept": "MAPA (conservante), registro da UE e Reg. (UE) 2022/415"
+      },
+      "evidence": "não se aplica",
+      "effectiveDose": null,
+      "noEffect": [],
+      "status": "rascunho",
+      "extrapolation": "Não se aplica: aditivo ou veículo, sem efeito a extrapolar."
+    },
+    {
+      "id": "dioxido-silicio",
+      "name": "Dióxido de silício (sílica)",
+      "aliases": [
+        "dióxido de silício",
+        "dioxido de silicio",
+        "sílica",
+        "silica",
+        "sílica gel",
+        "silica gel",
+        "sílica precipitada",
+        "silica precipitada",
+        "sílica coloidal",
+        "silica coloidal",
+        "silicon dioxide",
+        "e551",
+        "e 551"
+      ],
+      "group": "aditivo/veículo",
+      "claim": "antiaglomerante e veículo",
+      "kind": "aditivo",
+      "role": "antiaglomerante e veículo",
+      "studies": [
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos tecnológicos), item 110",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Dióxido de silício (sílica) autorizado como antiaglomerante e antiumectante; também consta do Anexo I (item 14) como veículo."
+        },
+        {
+          "ref": "Comissão Europeia. Registro de Aditivos para Alimentação Animal (Reg. (CE) 1831/2003)",
+          "country": "União Europeia",
+          "access": "resumo",
+          "url": "https://ec.europa.eu/food/food-feed-portal/screen/feed-additives/search",
+          "design": "norma: registro oficial",
+          "dose": "máximo não confirmado",
+          "result": "Ácido silícico precipitado e seco (E 551a), sílica coloidal (E 551b) e kieselgur (E 551c) seguem como antiaglomerantes 'existentes' para todas as espécies, com reavaliação pendente; máximo não confirmado."
+        },
+        {
+          "ref": "EUA. 21 CFR 573.940 (dióxido de silício em ração)",
+          "country": "EUA",
+          "access": "texto completo",
+          "url": "https://www.ecfr.gov/current/title-21/section-573.940",
+          "design": "norma: regulamento federal",
+          "dose": "até 2% da ração completa",
+          "result": "Antiaglomerante, antiespumante, veículo e auxiliar de moagem em ração e suplementos; dióxido de silício de todas as fontes até 2% do peso da ração completa."
+        }
+      ],
+      "safety": "MAPA: sem limite máximo. EUA: até 2% da ração completa, somando todas as fontes. UE: autorização antiga em reavaliação.",
+      "verdict": "aditivo/veículo: antiaglomerante e veículo, permitido pelo MAPA, pela UE e pelos EUA. Não é ativo; não há efeito a provar. Não confundir com o silício 'biodisponível' (ácido ortossilícico), que tem ficha própria.",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "MAPA, lista de 19/11/2026": 1,
+          "Registro de Aditivos da UE": 1,
+          "eCFR (21 CFR)": 1
+        },
+        "terms": "dióxido de silício; sílica; silicon dioxide feed additive anticaking",
+        "unique": 3,
+        "kept": "MAPA (antiaglomerante e veículo), registro da UE (E 551a-c) e 21 CFR 573.940"
+      },
+      "evidence": "não se aplica",
+      "effectiveDose": null,
+      "noEffect": [],
+      "status": "rascunho",
+      "extrapolation": "Não se aplica: aditivo ou veículo, sem efeito a extrapolar."
+    },
+    {
+      "id": "silicatos",
+      "name": "Silicatos e talco (antiaglomerantes)",
+      "aliases": [
+        "silicato de cálcio",
+        "silicato de calcio",
+        "silicato de magnésio",
+        "silicato de magnesio",
+        "trissilicato de magnésio",
+        "trissilicato de magnesio",
+        "silicato de alumínio",
+        "silicato de aluminio",
+        "silicato de sódio",
+        "silicato de sodio",
+        "aluminossilicato de sódio",
+        "aluminossilicato de sodio",
+        "aluminossilicato de cálcio e sódio",
+        "aluminossilicato de calcio e sodio",
+        "aluminometassilicato de magnésio",
+        "talco",
+        "talc",
+        "calcium silicate",
+        "magnesium silicate",
+        "magnesium trisilicate",
+        "sodium aluminosilicate",
+        "sodium aluminium silicate"
+      ],
+      "group": "aditivo/veículo",
+      "claim": "antiaglomerante e veículo",
+      "kind": "aditivo",
+      "role": "antiaglomerante e veículo",
+      "studies": [
+        {
+          "ref": "MAPA. Lista de ingredientes, veículos e aditivos autorizados para uso na alimentação animal no Brasil (IN 110/2020), versão de 19/11/2026, Anexo II (aditivos tecnológicos), item 338, 339, 337, 340, 41, 42 e 350",
+          "country": "Brasil",
+          "access": "texto completo",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/insumos-agropecuarios/insumos-pecuarios/alimentacao-animal/copy8_of_listageral19112026ver20261119b.pdf",
+          "design": "norma: lista oficial",
+          "dose": "sem limite máximo",
+          "result": "Silicato de cálcio (338), de magnésio (339) e de alumínio/caulim (337) como antiaglomerantes; silicato de sódio (340) como regulador de acidez; aluminossilicatos de sódio (42) e de cálcio e sódio (41) como antiaglomerantes e adsorventes de micotoxinas; talco (350) como antiaglomerante. Silicato de magnésio e aluminometassilicato de magnésio também no Anexo I (29 e 56)."
+        },
+        {
+          "ref": "EUA. 21 CFR 573.260 (silicato de cálcio em ração)",
+          "country": "EUA",
+          "access": "texto completo",
+          "url": "https://www.ecfr.gov/current/title-21/section-573.260",
+          "design": "norma: regulamento federal",
+          "dose": "até 2% da ração",
+          "result": "Silicato de cálcio, inclusive sintético, como antiaglomerante em ração animal, até 2%. O silicato de magnésio (§582.2437) é GRAS só em sal de cozinha, até 2%."
+        },
+        {
+          "ref": "Comissão Europeia. Registro de Aditivos para Alimentação Animal (Reg. (CE) 1831/2003)",
+          "country": "União Europeia",
+          "access": "resumo",
+          "url": "https://ec.europa.eu/food/food-feed-portal/screen/feed-additives/search",
+          "design": "norma: consulta ao registro",
+          "dose": "não conferido",
+          "result": "Situação como aditivo de ração não conferida nesta rodada; a busca só achou o silicato de cálcio (E 552), os silicatos de magnésio (E 553a) e o talco (E 553b) como aditivos de alimento humano."
+        }
+      ],
+      "safety": "MAPA: sem limite máximo. EUA: silicato de cálcio até 2% da ração. UE: não conferido como aditivo de ração. Bentonita, zeólita e caulim usados como adsorventes ou antidiarreicos não entram aqui.",
+      "verdict": "aditivo/veículo: antiaglomerante, permitido pelo MAPA; nos EUA só o silicato de cálcio tem regra própria para ração. Não é ativo; não há efeito a provar.",
+      "searched": {
+        "date": "2026-12-10",
+        "bases": {
+          "MAPA, lista de 19/11/2026": 1,
+          "eCFR (21 CFR)": 1,
+          "busca na web (Firecrawl)": 1
+        },
+        "terms": "silicato; talco; calcium silicate; magnesium silicate; talc feed additive anticaking",
+        "unique": 3,
+        "kept": "MAPA (7 itens), 21 CFR 573.260 e 582.2437; registro de aditivos de ração da UE não conferido"
       },
       "evidence": "não se aplica",
       "effectiveDose": null,
